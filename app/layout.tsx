@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 import localFont from "next/font/local";
+import NavBar from "@/components/NavBar";
+import Footer from "@/components/Footer";
 
 // Font Declarations
 const tanTwinkle = localFont({
@@ -31,7 +33,9 @@ export default function RootLayout({
 		<html lang="en">
 			<body
 				className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
+				<NavBar />
 				{children}
+				<Footer />
 			</body>
 		</html>
 	);
