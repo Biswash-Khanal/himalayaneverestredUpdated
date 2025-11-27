@@ -37,6 +37,9 @@ body {
 h1 {
 	@apply text-4xl mb-4 font-twinkle leading-12 text-theme;
 }
+h2 {
+  @apply text-3xl md:text-5xl font-twinkle mb-10 text-center text-theme font-semibold;
+}
 
 @layer components {
 	.title-text {

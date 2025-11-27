@@ -1,5 +1,6 @@
 "use client";
 
+import SectionDividerLine from "@/components/SectionDividerLine";
 import { Images } from "@/public/assets/media";
 import Image from "next/image";
 import { useState } from "react";
@@ -84,6 +85,7 @@ const HeroSection = () => {
 					awe.
 				</p>
 			</div>
+			<SectionDividerLine />
 		</section>
 	);
 };

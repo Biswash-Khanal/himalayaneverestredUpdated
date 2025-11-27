@@ -1,17 +1,14 @@
 import HeroSection from "@/sections/HomePage/HeroSection";
+import OurLodgesSection from "@/sections/HomePage/OurLodgesSection";
 import React from "react";
 
 const HomePage = () => {
 	return (
-		// Hero Section
-		<HeroSection />
-		//Our Lodges
+		<>
+			<HeroSection />
 
-		//Experiences
-
-		//Instagram
-
-		//Gallery
+			<OurLodgesSection />
+		</>
 	);
 };
 
