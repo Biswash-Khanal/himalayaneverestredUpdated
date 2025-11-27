@@ -1,0 +1,91 @@
+"use client";
+
+import { Images } from "@/public/assets/media";
+import Image from "next/image";
+import { useState } from "react";
+
+const HeroSection = () => {
+	const heroImages = [Images.HeroImage, Images.HeroImage2];
+
+	const [index, setIndex] = useState(0);
+
+	const nextImage = () => {
+		setIndex((prev) => (prev + 1) % heroImages.length);
+	};
+
+	const prevImage = () => {
+		setIndex((prev) => (prev - 1 + heroImages.length) % heroImages.length);
+	};
+
+	return (
+		<section
+			id="hero"
+			className="w-dvw flex flex-col">
+			<div className="h-dvh w-full relative overflow-hidden">
+				{/* Crossfade Images */}
+				{heroImages.map((img, i) => (
+					<Image
+						key={i}
+						src={img}
+						alt="Hero"
+						fill
+						className={`
+              object-cover object-center absolute inset-0
+              transition-opacity duration-2000 ease-out
+              ${i === index ? "opacity-100" : "opacity-0"}
+            `}
+					/>
+				))}
+
+				{/* White gradient overlay */}
+				<div className="absolute inset-0 bg-linear-to-b from-white/50 via-white/10 to-white/5" />
+
+				{/* Buttons */}
+				<div className="absolute inset-0 flex items-center justify-between px-6">
+					<button
+						onClick={prevImage}
+						className="text-white/80 hover:text-white text-3xl font-bold select-none cursor-pointer">
+						‹
+					</button>
+
+					<button
+						onClick={nextImage}
+						className="text-white/80 hover:text-white text-3xl font-bold select-none cursor-pointer">
+						›
+					</button>
+				</div>
+
+				{/* Scroll Indicator */}
+				<div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3">
+					<div className="w-7 h-10 border border-background rounded-full flex items-start justify-center">
+						<div className="w-1.5 h-4 bg-background rounded-full animate-bounce mt-2" />
+					</div>
+					<p className="text-sm font text-background tracking-tight ">
+						scroll down
+					</p>
+				</div>
+			</div>
+
+			{/* Content Section */}
+			<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
+				<h1>
+					<p>The Himalayan</p>
+					<p className="text-2xl">
+						Where Journeys Become Experiences
+					</p>
+				</h1>
+				<p className="text-justify text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
+					<b>The Himalayan</b> invites you into a quieter world —{" "}
+					<b>two lodges</b> tucked along the Everest trails, where
+					comfort meets the wild. Peaks rise like ancient guardians,
+					forests breathe around you, and every window opens to a view
+					that feels almost unreal. Inside, warmth, stillness, and
+					gentle care create a refuge made for rest, reflection, and
+					awe.
+				</p>
+			</div>
+		</section>
+	);
+};
+
+export default HeroSection;

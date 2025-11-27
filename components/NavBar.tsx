@@ -18,18 +18,18 @@ const NavBar = () => {
 
 	// Lock scroll when menu is open
 	useEffect(() => {
-if (menuOpen) {
-    document.documentElement.style.overflow = "hidden"; // html
-    document.body.style.overflow = "hidden";            // body
-  } else {
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
-  }
+		if (menuOpen) {
+			document.documentElement.style.overflow = "hidden"; // html
+			document.body.style.overflow = "hidden"; // body
+		} else {
+			document.documentElement.style.overflow = "";
+			document.body.style.overflow = "";
+		}
 
-  return () => {
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
-  };
+		return () => {
+			document.documentElement.style.overflow = "";
+			document.body.style.overflow = "";
+		};
 	}, [menuOpen]);
 
 	const shrinkNav = isShrunk || menuOpen;
@@ -40,8 +40,8 @@ if (menuOpen) {
 			<nav
 				className={`
           fixed top-0 left-0 w-full z-50
-          grid grid-cols-3
-          px-5 rounded-b-sm
+          grid grid-cols-3 
+          px-5 
           transition-all duration-500
           ${shrinkNav ? "py-2 bg-theme" : "py-10 bg-transparent"}
         `}>
@@ -52,7 +52,7 @@ if (menuOpen) {
 							onClick={() => setMenuOpen(true)}
 							className={`
                 w-7 h-7 md:w-8 md:h-8 stroke-[1.5]
-                cursor-pointer hover:scale-110 transition-transform duration-300
+                cursor-pointer hover:scale-110 transition-transform duration-500
                 ${shrinkNav ? "text-background" : "text-theme"}
               `}
 						/>
@@ -61,7 +61,7 @@ if (menuOpen) {
 							onClick={() => setMenuOpen(false)}
 							className={`
                 w-7 h-7 md:w-8 md:h-8 stroke-[1.5]
-                cursor-pointer hover:scale-110 transition-transform duration-300
+                cursor-pointer hover:scale-110 transition-transform duration-500
                 ${shrinkNav ? "text-background" : "text-theme"}
               `}
 						/>
@@ -75,8 +75,8 @@ if (menuOpen) {
             text-center transition-all duration-500
             ${
 				shrinkNav
-					? "text-lg md:text-xl text-background"
-					: "text-2xl md:text-3xl text-theme"
+					? "text-sm md:text-xl text-background"
+					: "text-xl md:text-4xl md:leading- text-theme"
 			}
           `}>
 					<p>The</p>
