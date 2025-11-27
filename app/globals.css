@@ -31,6 +31,6 @@ body {
 
 	overflow-x: hidden;
 	scroll-behavior: smooth;
-	scrollbar-width: none; /* Firefox */
+	scrollbar-width: none;
 	-ms-overflow-style: none; /* IE 10+ */
 }
