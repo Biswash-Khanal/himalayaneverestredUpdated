@@ -1,5 +1,6 @@
 import LodgeCard from "@/components/LodgeCard";
 import SectionDividerLine from "@/components/SectionDividerLine";
+import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 import { Lodges } from "@/public/assets/data";
 import React from "react";
 
@@ -8,8 +9,9 @@ const OurLodgesSection = () => {
 		<section
 			id="our-lodges"
 			className="w-full flex flex-col py-20 gap-20 ">
-			<div className="max-w-7xl mx-auto ">
+			<div className="max-w-7xl mx-auto flex flex-col gap-5">
 				<h2 className="">Our Lodges</h2>
+				<SectionHeaderUnderline/>
 			</div>
 			<div className="flex w-full flex-wrap mx-auto ">
 				{Lodges.map((lodge) => (
