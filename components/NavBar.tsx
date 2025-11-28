@@ -77,7 +77,7 @@ const NavBar = () => {
             ${
 				shrinkNav
 					? "text-sm md:text-xl text-background"
-					: "text-xl md:text-4xl md:leading- text-theme"
+					: "text-xl md:text-2xl text-theme"
 			}
           `}>
 					<p>The</p>

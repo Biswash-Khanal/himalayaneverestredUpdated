@@ -4,14 +4,14 @@ import React from "react";
 
 const LodgeCard: React.FC<LodgeCardProps> = ({ name, description, image }) => {
 	return (
-		<div className="group relative w-full sm:w-1/2 h-dvh overflow-hidden shadow-lg ">
+		<div className="group relative w-full sm:w-1/2 h-[95dvh] overflow-hidden shadow-lg ">
 			{/* Image */}
 			<Image
 				src={image}
 				alt={name}
 				fill
 				priority
-				className="object-cover object-center transition-all duration-700 group-hover:scale-105"
+				className=" transition-all duration-700 group-hover:scale-105"
 			/>
 
 			{/* Overlay */}
