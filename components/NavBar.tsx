@@ -43,7 +43,7 @@ const NavBar = () => {
           grid grid-cols-3 
           px-5 
           transition-all duration-500
-          ${shrinkNav ? "py-2 bg-theme" : "py-10 bg-transparent"}
+          ${shrinkNav ? " bg-theme" : "py-10 bg-transparent"}
         `}>
 				{/* Hamburger / X */}
 				<div className="flex items-center justify-self-start px-4">

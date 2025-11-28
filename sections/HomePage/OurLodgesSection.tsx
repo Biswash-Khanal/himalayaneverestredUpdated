@@ -7,11 +7,11 @@ const OurLodgesSection = () => {
 	return (
 		<section
 			id="our-lodges"
-			className="w-full py-20 flex flex-col">
-			<div className="max-w-7xl mx-auto">
-				<h2 className="section-title">Our Lodges</h2>
+			className="w-full flex flex-col py-20 gap-20 ">
+			<div className="max-w-7xl mx-auto ">
+				<h2 className="">Our Lodges</h2>
 			</div>
-			<div className="flex w-full flex-wrap mx-auto py-20">
+			<div className="flex w-full flex-wrap mx-auto ">
 				{Lodges.map((lodge) => (
 					<LodgeCard
 						key={lodge.id}
