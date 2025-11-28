@@ -31,7 +31,7 @@ const HeroSection = () => {
 						alt="Hero"
 						fill
 						className={`
-              object-cover object-bottom absolute inset-0
+              object-cover object-center absolute inset-0
               transition-opacity duration-2000 ease-out
               ${i === index ? "opacity-100" : "opacity-0"}
             `}
