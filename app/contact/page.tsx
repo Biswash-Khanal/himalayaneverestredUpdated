@@ -1,6 +1,5 @@
 import { contactInfo } from "@/public/assets/data";
 import { Images } from "@/public/assets/media";
-import { MailIcon, MessageCircleIcon, MessageSquareIcon } from "lucide-react";
 import Image from "next/image";
 
 const ContactPage = () => {
@@ -10,10 +9,12 @@ const ContactPage = () => {
 				{/* Header */}
 				<div className=" h-[10dvh]  flex flex-col items-center justify-between">
 					<h1 className="">
-						<p className="font-bold text-6xl">Contact Us</p>
+						<p className="font-bold md:text-6xl">Contact Us</p>
 					</h1>
-					<hr className="border-t-6 w-[30dvw] border-theme rounded-2xl " />
-					<hr className="border-t-2 w-dvw border-theme " />
+					<div className="flex flex-col items-center justify-center">
+						<hr className="border-t-6 w-[30dvw] border-theme rounded-2xl " />
+						<hr className="border-t-2 w-dvw border-theme " />
+					</div>
 				</div>
 
 				{/* Image */}
@@ -27,7 +28,7 @@ const ContactPage = () => {
 				</div>
 			</section>
 			<section className="w-full pb-20">
-				<div className="mx-auto max-w-[600px] border-l border-r border-theme py-10 flex flex-col items-center gap-6">
+				<div className="mx-auto max-w-[600px] border-l border-r border-theme py-10 flex flex-col items-center gap-8">
 					{contactInfo.map((item) => (
 						<div
 							key={item.name}
