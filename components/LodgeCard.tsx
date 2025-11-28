@@ -33,9 +33,10 @@ const LodgeCard: React.FC<LodgeCardProps> = ({ name, description, image }) => {
 				{/* CENTER — Name + Description together */}
 				<div className="flex flex-col items-center justify-center px-6 text-center gap-4">
 					<h4 className="text-3xl md:text-4xl font-bold tracking-widest">
-						{`${name} Lodge`}
+						{name}
+						<span> <br />Lodge</span>
 					</h4>
-					<p className="text-xs md:text-sm max-w-lg font-light">
+					<p className="text-xs md:text-sm max-w-lg font-light min-h-20">
 						{description}
 					</p>
 				</div>
