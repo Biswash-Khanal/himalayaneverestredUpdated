@@ -3,7 +3,7 @@ import { Facebook, Instagram } from "lucide-react";
 
 const Footer = () => {
 	return (
-		<footer className="bg-theme text-background tracking-wider w-full">
+		<footer className="bg-theme text-background tracking-wider w-full ">
 			<div className="max-w-7xl mx-auto">
 				{/* Top Links */}
 				<nav className="flex flex-col items-center gap-1 py-3 text-sm font-extralight px-6 md:flex-row md:justify-around">

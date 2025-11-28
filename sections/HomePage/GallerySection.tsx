@@ -1,0 +1,20 @@
+import SectionDividerLine from "@/components/SectionDividerLine";
+import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
+import React from "react";
+
+const GallerySection = () => {
+	return (
+		<section
+			id="instagram"
+			className="w-full flex flex-col pt-20 gap-10 ">
+			<div className="max-w-7xl mx-auto flex flex-col gap-3">
+				<h2 className="">Gallery</h2>
+				<SectionHeaderUnderline />
+			</div>
+
+			<SectionDividerLine />
+		</section>
+	);
+};
+
+export default GallerySection;
