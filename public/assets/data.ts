@@ -1,3 +1,4 @@
+import { ClockCheck, MailIcon, MapPin, PhoneCall } from "lucide-react";
 import { Images } from "./media";
 
 export const navLinks = [
@@ -21,23 +22,44 @@ export const navLinks = [
 	},
 ];
 
-
 export const Lodges = [
-  {
-    id: "tyangboche",
-    name: "Tyangboche",
-    description: `Situated beside the iconic Tyangboche Monastery,
+	{
+		id: "tyangboche",
+		name: "Tyangboche",
+		description: `Situated beside the iconic Tyangboche Monastery,
       our retreat blends luxury, culture, and adventure.
       The perfect haven before or after your Himalayan journey.`,
-    image: Images.TyangbocheBase,
-  },
-  {
-    id: "phakding",
-    name: "Phakding",
-    description: `Set amid the quiet beauty of Phakding village,
+		image: Images.TyangbocheBase,
+	},
+	{
+		id: "phakding",
+		name: "Phakding",
+		description: `Set amid the quiet beauty of Phakding village,
       our lodge offers refined comfort and a touch of tradition,
       creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
-    image: Images.PhakdingBase,
-  },
+		image: Images.PhakdingBase,
+	},
+];
 
+export const contactInfo = [
+	{
+		name: "mail",
+		icon: MailIcon,
+		text: "Email: info@himalayaneverest.com",
+	},
+	{
+		name: "phone",
+		icon: PhoneCall,
+		text: "Phone/WhatsApp: +977-9768908355",
+	},
+	{
+		ame: "location",
+		icon: MapPin,
+		text: "Location: Astrek Complex Thamel, Kathmandu, Nepal",
+	},
+	{
+		ame: "time",
+		icon: ClockCheck,
+		text: "Time: 2 PM Check in\n12 Noon Check out time",
+	},
 ];

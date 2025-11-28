@@ -1,28 +1,48 @@
+import { contactInfo } from "@/public/assets/data";
 import { Images } from "@/public/assets/media";
+import { MailIcon, MessageCircleIcon, MessageSquareIcon } from "lucide-react";
 import Image from "next/image";
 
 const ContactPage = () => {
-  return (
-    <section className="flex flex-col items-center justify-center">
-      {/* Header */}
-      <div className="h-[40dvh] pt-50 flex flex-col items-center">
-        <h1 className="">
-			<p className="font-normal text-5xl">Contact Us</p>
-		</h1>
-        <hr className="border-t-2 w-[20dvw] border-theme " />
-      </div>
+	return (
+		<>
+			<section className="flex flex-col items-center justify-center h-dvh mt-10 ">
+				{/* Header */}
+				<div className=" h-[10dvh]  flex flex-col items-center justify-between">
+					<h1 className="">
+						<p className="font-bold text-6xl">Contact Us</p>
+					</h1>
+					<hr className="border-t-6 w-[30dvw] border-theme rounded-2xl " />
+					<hr className="border-t-2 w-dvw border-theme " />
+				</div>
 
-      {/* Image */}
-      <div className="h-[60dvh] w-full relative">
-        <Image
-          src={Images.ContactUsImage}
-          alt="Contact Hero"
-          fill
-           // ensures the image covers the div
-        />
-      </div>
-    </section>
-  );
+				{/* Image */}
+				<div className="w-dvw h-[70dvh] relative ">
+					<Image
+						src={Images.ContactUsImage}
+						alt="Contact Hero"
+						fill
+						className="object-cover object-bottom"
+					/>
+				</div>
+			</section>
+			<section className="w-full pb-20">
+				<div className="mx-auto max-w-[600px] border-l border-r border-theme py-10 flex flex-col items-center gap-6">
+					{contactInfo.map((item) => (
+						<div
+							key={item.name}
+							className="flex flex-col items-center">
+							<item.icon className="text-theme w-10 h-10" />
+							<p className="text-center font-light whitespace-pre-line">
+								{item.text}
+							</p>
+						</div>
+					))}
+				</div>
+			</section>
+			<hr className="border-t-2 w-[90dvw] mx-auto border-theme pb-10 " />
+		</>
+	);
 };
 
 export default ContactPage;
