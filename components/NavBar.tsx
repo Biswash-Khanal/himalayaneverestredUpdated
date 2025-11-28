@@ -12,6 +12,7 @@ const NavBar = () => {
 	// Shrink navbar on scroll
 	useEffect(() => {
 		const handleScroll = () => setIsShrunk(window.scrollY > 20);
+		handleScroll();
 		window.addEventListener("scroll", handleScroll);
 		return () => window.removeEventListener("scroll", handleScroll);
 	}, []);
