@@ -95,7 +95,7 @@ const Footer = () => {
 				<hr className="h-px bg-background/20 border-0" />
 
 				{/* Copyright */}
-				<div className="flex flex-col items-center gap-2 py-5 text-sm font-extralight text-center md:flex-row md:justify-between">
+				<div className="flex flex-col items-center gap-2 py-5 text-sm font-extralight text-center md:flex-row md:justify-between md:px-2 ">
 					<Link href="mailto:support@himalayaneverest.com">
 						support@himalayaneverest.com
 					</Link>
