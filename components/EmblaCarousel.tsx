@@ -1,10 +1,10 @@
 "use client";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
-import { useCallback } from "react";
 import CarouselCardExperience from "./CarouselCardExperience";
-import { CircleArrowLeft, CircleArrowRight } from "lucide-react";
 
+import { useCallback } from "react";
+import { CircleArrowLeft, CircleArrowRight } from "lucide-react";
 import { EmblaCarouselProps } from "@/public/assets/definitions";
 
 const EmblaCarousel = ({ imageArray }: EmblaCarouselProps) => {

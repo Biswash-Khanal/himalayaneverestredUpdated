@@ -45,16 +45,6 @@ body {
 	background: var(--theme);
 }
 
-/* .embla {
-	overflow: hidden;
-}
-.embla__container {
-	display: flex;
-}
-.embla__slide {
-	flex: 0 0 100%;
-	min-width: 0;
-} */
 
 h1 {
 	@apply text-4xl mb-4 font-bold font-twinkle leading-12 text-theme;
