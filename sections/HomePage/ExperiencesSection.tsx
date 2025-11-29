@@ -1,6 +1,7 @@
-import ExperiencesCorousel from "@/components/ExperiencesCorousel";
+import ExperiencesCorousel from "@/components/EmblaCarousel";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
+import { ExperiencesImages } from "@/public/assets/media";
 import React from "react";
 
 const ExperiencesSection = () => {
@@ -13,7 +14,7 @@ const ExperiencesSection = () => {
 				<SectionHeaderUnderline/>
 			</div>
 			<div className="flex justify-center">
-				<ExperiencesCorousel />
+				<ExperiencesCorousel imageArray={ExperiencesImages} />
 			</div>
 			<SectionDividerLine />
 		</section>

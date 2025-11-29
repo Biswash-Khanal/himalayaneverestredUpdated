@@ -7,3 +7,12 @@ export interface LodgeCardProps {
 	description: string;
 	image: string | StaticImageData;
 }
+
+export interface ExperienceSlide {
+	image: StaticImageData;
+	experienceName: string;
+}
+
+export interface EmblaCarouselProps {
+	imageArray: ExperienceSlide[];
+}

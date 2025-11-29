@@ -1,5 +1,5 @@
 import { ClockCheck, MailIcon, MapPin, PhoneCall } from "lucide-react";
-import { Images } from "./media";
+import { LodgesBaseImages } from "./media";
 
 export const navLinks = [
 	{
@@ -29,7 +29,7 @@ export const Lodges = [
 		description: `Situated beside the iconic Tyangboche Monastery,
       our retreat blends luxury, culture, and adventure.
       The perfect haven before or after your Himalayan journey.`,
-		image: Images.TyangbocheBase,
+		image: LodgesBaseImages.PhakdingLodgeBaseImage,
 	},
 	{
 		id: "phakding",
@@ -37,7 +37,7 @@ export const Lodges = [
 		description: `Set amid the quiet beauty of Phakding village,
       our lodge offers refined comfort and a touch of tradition,
       creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
-		image: Images.PhakdingBase,
+		image: LodgesBaseImages.TyangbocheLodgeBaseImage,
 	},
 ];
 

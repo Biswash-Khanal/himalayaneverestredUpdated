@@ -1,21 +1,22 @@
 "use client";
 
 import SectionDividerLine from "@/components/SectionDividerLine";
-import { Images } from "@/public/assets/media";
+import {HomePageHeroImages } from "@/public/assets/media";
+
 import Image from "next/image";
 import { useState } from "react";
 
 const HeroSection = () => {
-	const heroImages = [Images.HeroImage, Images.HeroImage2];
-
+	
+	
 	const [index, setIndex] = useState(0);
 
 	const nextImage = () => {
-		setIndex((prev) => (prev + 1) % heroImages.length);
+		setIndex((prev) => (prev + 1) % HomePageHeroImages.length);
 	};
 
 	const prevImage = () => {
-		setIndex((prev) => (prev - 1 + heroImages.length) % heroImages.length);
+		setIndex((prev) => (prev - 1 + HomePageHeroImages.length) % HomePageHeroImages.length);
 	};
 
 	return (
@@ -24,7 +25,7 @@ const HeroSection = () => {
 			className="w-dvw flex flex-col">
 			<div className="h-dvh w-full relative overflow-hidden">
 				{/* Crossfade Images */}
-				{heroImages.map((img, i) => (
+				{HomePageHeroImages.map((img, i) => (
 					<Image
 						key={i}
 						src={img}

@@ -1,0 +1,54 @@
+"use client";
+import useEmblaCarousel from "embla-carousel-react";
+import Autoplay from "embla-carousel-autoplay";
+import { useCallback } from "react";
+import CarouselCardExperience from "./CarouselCardExperience";
+import { CircleArrowLeft, CircleArrowRight } from "lucide-react";
+
+import { EmblaCarouselProps } from "@/public/assets/definitions";
+
+const EmblaCarousel = ({ imageArray }: EmblaCarouselProps) => {
+	const [emblaRef, emblaApi] = useEmblaCarousel(
+		{ loop: true, align: "start" },
+		[Autoplay()]
+	);
+	const scrollPrev = useCallback(() => {
+		if (emblaApi) emblaApi.scrollPrev();
+	}, [emblaApi]);
+	const scrollNext = useCallback(() => {
+		if (emblaApi) emblaApi.scrollNext();
+	}, [emblaApi]);
+
+	return (
+		<div className="embla overflow-hidden relative">
+			<div
+				className="embla__viewport "
+				ref={emblaRef}>
+				<div className="embla__container flex ">
+					{imageArray.map((slide, index) => (
+						<div
+							key={index}
+							className="embla__slide grow-0 shrink-0 basis-full sm:basis-[50%] md:basis-1/3 lg:basis-1/4 h-[70dvh] w-100">
+							<CarouselCardExperience
+								image={slide.image}
+								experienceName={slide.experienceName}
+							/>
+						</div>
+					))}
+				</div>
+			</div>
+			<button
+				className="embla__prev absolute top-1/2 left-1"
+				onClick={scrollPrev}>
+				<CircleArrowLeft className="stroke-1 text-background" />
+			</button>
+			<button
+				className="embla__next absolute top-1/2 right-1"
+				onClick={scrollNext}>
+				<CircleArrowRight className="stroke-1 text-background" />
+			</button>
+		</div>
+	);
+};
+
+export default EmblaCarousel;
