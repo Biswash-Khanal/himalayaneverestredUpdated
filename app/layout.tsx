@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ReactLenis } from "@/utils/lenis";
 
 import "./globals.css";
 
@@ -31,12 +32,14 @@ export default function RootLayout({
 }>) {
 	return (
 		<html lang="en">
-			<body
-				className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
-				<NavBar />
-				{children}
-				<Footer />
-			</body>
+			<ReactLenis root>
+				<body
+					className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
+					<NavBar />
+					{children}
+					<Footer />
+				</body>
+			</ReactLenis>
 		</html>
 	);
 }
