@@ -38,14 +38,14 @@ const EmblaCarousel = ({ imageArray }: EmblaCarouselProps) => {
 				</div>
 			</div>
 			<button
-				className="embla__prev absolute top-1/2 left-1"
+				className="embla__prev absolute top-1/2 -translate-y-1/2 left-1 cursor-pointer"
 				onClick={scrollPrev}>
-				<CircleArrowLeft className="stroke-1 text-background" />
+				<CircleArrowLeft className="stroke-1 text-background/70 hover:text-background w-10 h-10" />
 			</button>
 			<button
-				className="embla__next absolute top-1/2 right-1"
+				className="embla__next absolute top-1/2 -translate-y-1/2 right-1 cursor-pointer"
 				onClick={scrollNext}>
-				<CircleArrowRight className="stroke-1 text-background" />
+				<CircleArrowRight className="stroke-1 text-background/70 hover:text-background w-10 h-10" />
 			</button>
 		</div>
 	);

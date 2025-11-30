@@ -86,16 +86,16 @@ const NavBar = () => {
 				</Link>
 
 				{/* Right Section */}
-				<div className="flex items-center justify-self-end gap-3 px-4 cursor-pointer">
+				<div className="flex items-center justify-self-end gap-3 px-4 ">
 					<Phone
 						className={`
-              w-6 h-6 stroke-[1.5]
+              w-6 h-6 stroke-[1.5] cursor-pointer
               ${shrinkNav ? "text-background" : "text-theme"}
             `}
 					/>
 					<button
 						className={`
-              hidden md:block px-4 py-2 text-sm font-light transition
+              hidden md:block px-4 py-2 text-sm font-light transition cursor-pointer
               ${
 					shrinkNav
 						? "bg-background text-theme hover:bg-background/80"

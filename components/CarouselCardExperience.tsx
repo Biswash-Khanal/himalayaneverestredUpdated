@@ -13,7 +13,7 @@ const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
 			{/* IMAGE */}
 			<Image
 				src={image}
-        sizes="100dvw"
+				sizes="100dvw"
 				alt={`Photo showing ${experienceName}`}
 				fill
 				className="
@@ -28,7 +28,7 @@ const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
 				className="
     absolute inset-0
     bg-linear-to-b 
-    from-white via-white/0 to-white/10
+    from-black/0 via-black/50 to-black/0
     transition-opacity duration-500
     group-hover:opacity-0
   "
