@@ -2,23 +2,23 @@
 
 html.lenis,
 html.lenis body {
-  height: auto;
+	height: auto;
 }
 
 .lenis.lenis-smooth {
-  scroll-behavior: auto !important;
+	scroll-behavior: auto !important;
 }
 
 .lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
+	overscroll-behavior: contain;
 }
 
 .lenis.lenis-stopped {
-  overflow: hidden;
+	overflow: hidden;
 }
 
 .lenis.lenis-smooth iframe {
-  pointer-events: none;
+	pointer-events: none;
 }
 
 :root {
@@ -51,6 +51,9 @@ body {
 	color: var(--foreground); /*Text Color black*/
 
 	overflow-x: hidden;
+}
+
+body {
 	scroll-behavior: smooth;
 }
 
@@ -65,7 +68,6 @@ body {
 *::-webkit-scrollbar-thumb {
 	background: var(--theme);
 }
-
 
 h1 {
 	@apply text-4xl mb-4 font-bold font-twinkle leading-12 text-theme;

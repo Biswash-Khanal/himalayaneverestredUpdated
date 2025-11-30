@@ -53,6 +53,7 @@ const HeroSection = ({ lodge }: { lodge: LodgesData }) => {
 					</div>
 				))}
 			</div>
+
 		</section>
 	);
 };

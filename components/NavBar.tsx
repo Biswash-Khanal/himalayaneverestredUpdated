@@ -93,8 +93,9 @@ const NavBar = () => {
               ${shrinkNav ? "text-background" : "text-theme"}
             `}
 					/>
-					<button
-						className={`
+					<Link href={"/contact"}>
+						<button
+							className={`
               hidden md:block px-4 py-2 text-sm font-light transition cursor-pointer
               ${
 					shrinkNav
@@ -102,8 +103,9 @@ const NavBar = () => {
 						: "bg-theme text-white hover:bg-theme/80"
 				}
             `}>
-						Enquire
-					</button>
+							Enquire
+						</button>
+					</Link>
 				</div>
 			</nav>
 

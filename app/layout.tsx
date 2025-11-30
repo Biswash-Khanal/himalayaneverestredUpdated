@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { ReactLenis } from "@/utils/lenis";
 
 import "./globals.css";
 
 import localFont from "next/font/local";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
+import SmoothScroll from "@/utils/ScrollToTop";
 
 // Font Declarations
 const tanTwinkle = localFont({
@@ -31,15 +31,17 @@ export default function RootLayout({
 	children: React.ReactNode;
 }>) {
 	return (
-		<html lang="en">
-			<ReactLenis root>
+		<html
+			lang="en"
+			data-scroll-behavior="smooth">
+			<SmoothScroll>
 				<body
 					className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
 					<NavBar />
 					{children}
 					<Footer />
 				</body>
-			</ReactLenis>
+			</SmoothScroll>
 		</html>
 	);
 }

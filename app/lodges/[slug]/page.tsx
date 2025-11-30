@@ -1,9 +1,7 @@
 import { LodgesData } from "@/public/assets/data";
 import HeroSection from "@/sections/LodgesPage/BasePage/HeroSection";
 
-
-// only if you use client-side hooks; optional otherwise
-// adjust path if needed
+import ScrollToTop from "@/utils/ScrollToTop";
 
 interface LodgePageProps {
 	params: Promise<{ slug: string }>;
@@ -20,7 +18,10 @@ const LodgeSpecificPage = async ({ params }: LodgePageProps) => {
 	}
 
 	return (
-		<HeroSection lodge={lodge}/>
+		<>
+			<ScrollToTop />
+			<HeroSection lodge={lodge} />
+		</>
 	);
 };
 
