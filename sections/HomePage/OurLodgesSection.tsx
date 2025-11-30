@@ -11,7 +11,7 @@ const OurLodgesSection = () => {
 			className="w-full flex flex-col pt-20 gap-10 ">
 			<div className="max-w-7xl mx-auto flex flex-col gap-3">
 				<h2 className="">Our Lodges</h2>
-				<SectionHeaderUnderline/>
+				<SectionHeaderUnderline />
 			</div>
 			<div className="flex w-full flex-wrap mx-auto ">
 				{Lodges.map((lodge) => (
@@ -20,6 +20,7 @@ const OurLodgesSection = () => {
 						name={lodge.name}
 						description={lodge.description}
 						image={lodge.image}
+						url={lodge.url}
 					/>
 				))}
 			</div>

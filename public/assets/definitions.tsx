@@ -7,6 +7,7 @@ export interface LodgeCardProps {
 	name: string;
 	description: string;
 	image: string | StaticImageData;
+	url: string;
 }
 
 export interface ExperienceSlide {
@@ -32,6 +33,7 @@ export interface DiscoverItem {
 export interface LodgesData {
 	name: string;
 	slug: string;
+	heroImages: StaticImageData[];
 	description: string;
 	wellness: WellnessItem[];
 	discover: DiscoverItem[];

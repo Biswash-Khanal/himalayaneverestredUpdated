@@ -7,12 +7,13 @@ const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
 			className="
         group relative 
         w-full h-full
-        
+        select-none
         overflow-hidden
       ">
 			{/* IMAGE */}
 			<Image
 				src={image}
+        sizes="100dvw"
 				alt={`Photo showing ${experienceName}`}
 				fill
 				className="

@@ -72,6 +72,21 @@ export const TyangbocheDiscoverImages = {
 };
 /****************************************************************************** */
 
+//Tyangboche Hero Images***********************************************/
+//Requires very high quality Portrait images, preferably more than 4k res
+import TyangbocheHeroImage1 from "@/public/images/Lodges/TyangbocheLodge/HeroImages/1.webp";
+import TyangbocheHeroImage2 from "@/public/images/Lodges/TyangbocheLodge/HeroImages/2.webp";
+import TyangbocheHeroImage3 from "@/public/images/Lodges/TyangbocheLodge/HeroImages/3.webp";
+import TyangbocheHeroImage4 from "@/public/images/Lodges/TyangbocheLodge/HeroImages/4.webp";
+
+export const TyangbocheHeroImages = [
+	TyangbocheHeroImage1,
+	TyangbocheHeroImage2,
+	TyangbocheHeroImage3,
+	TyangbocheHeroImage4,
+];
+/****************************************************************************** */
+
 //Phakding Lodge Discover Images***********************************************/
 //Requires very high quality Portrait images, preferably more than 4k res
 import PhakdingDiscoverImage1 from "@/public/images/Lodges/PhakdingLodge/Discover/1.webp";
@@ -90,3 +105,20 @@ export const PhakdingDiscoverImages = {
 	PhakdingDiscoverImage6,
 };
 /****************************************************************************** */
+//Phakding Hero Images***********************************************/
+//Requires very high quality Portrait images, preferably more than 4k res
+import PhakdingHeroImage1 from "@/public/images/Lodges/PhakdingLodge/HeroImages/1.webp";
+import PhakdingHeroImage2 from "@/public/images/Lodges/PhakdingLodge/HeroImages/2.webp";
+import PhakdingHeroImage3 from "@/public/images/Lodges/PhakdingLodge/HeroImages/3.webp";
+import PhakdingHeroImage4 from "@/public/images/Lodges/PhakdingLodge/HeroImages/4.webp";
+
+export const PhakdingHeroImages = [
+	PhakdingHeroImage1,
+	PhakdingHeroImage2,
+	PhakdingHeroImage3,
+	PhakdingHeroImage4,
+];
+/****************************************************************************** */
+
+import HotelLogo from "@/public/assets/logos/Group 49.svg";
+export const logo = HotelLogo;

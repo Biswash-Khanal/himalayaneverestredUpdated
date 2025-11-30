@@ -26,6 +26,9 @@ const HeroSection = ({
 					alt="Contact Hero"
 					fill
 					className="object-cover object-center"
+					priority
+					loading="eager"
+					sizes="100dvw"
 				/>
 			</div>
 		</section>

@@ -70,7 +70,8 @@ const NavBar = () => {
 				</div>
 
 				{/* Logo */}
-				<div
+				<Link
+					href={"/"}
 					className={`
             title-text font-twinkle uppercase cursor-pointer
             text-center transition-all duration-500
@@ -82,7 +83,7 @@ const NavBar = () => {
           `}>
 					<p>The</p>
 					<p>Himalayan</p>
-				</div>
+				</Link>
 
 				{/* Right Section */}
 				<div className="flex items-center justify-self-end gap-3 px-4 cursor-pointer">

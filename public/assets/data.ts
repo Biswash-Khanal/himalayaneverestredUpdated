@@ -12,7 +12,12 @@ import {
 	Waves,
 	WineIcon,
 } from "lucide-react";
-import { LodgesBaseImages, TyangbocheDiscoverImages } from "./media";
+import {
+	LodgesBaseImages,
+	PhakdingHeroImages,
+	TyangbocheDiscoverImages,
+	TyangbocheHeroImages,
+} from "./media";
 import { PhakdingDiscoverImages } from "./media";
 
 export const navLinks = [
@@ -40,6 +45,7 @@ export const Lodges = [
 	{
 		id: "tyangboche",
 		name: "Tyangboche",
+		url: "/lodges/tyangboche",
 		description: `Situated beside the iconic Tyangboche Monastery,
       our retreat blends luxury, culture, and adventure.
       The perfect haven before or after your Himalayan journey.`,
@@ -48,6 +54,7 @@ export const Lodges = [
 	{
 		id: "phakding",
 		name: "Phakding",
+		url: "/lodges/phakding",
 		description: `Set amid the quiet beauty of Phakding village,
       our lodge offers refined comfort and a touch of tradition,
       creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
@@ -81,7 +88,8 @@ export const contactInfo = [
 export const LodgesData = [
 	{
 		name: "Tyangboche",
-		slug:"tyangboche",
+		slug: "tyangboche",
+		heroImages: TyangbocheHeroImages,
 		description: `Situated beside the iconic Tyangboche Monastery,
 			 our retreat blends luxury, culture, and adventure.
 			  The perfect haven before or after your Himalayan journey.`,
@@ -116,10 +124,11 @@ export const LodgesData = [
 	},
 	{
 		name: "Phakding",
-		slug:"phakding",
+		slug: "phakding",
 		description: `Set amid the quiet beauty of Phakding village,
       our lodge offers refined comfort and a touch of tradition,
       creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
+		heroImages: PhakdingHeroImages,
 		wellness: [
 			{ icon: SofaIcon, name: "23 Luxurious Rooms" },
 			{ icon: ToiletIcon, name: "Ensuite Bathrooms" },
