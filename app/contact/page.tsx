@@ -1,5 +1,6 @@
 import { contactInfo } from "@/public/assets/data";
-import { Images } from "@/public/assets/media";
+import { ContactPageImages } from "@/public/assets/media";
+
 import Image from "next/image";
 
 const ContactPage = () => {
@@ -20,7 +21,7 @@ const ContactPage = () => {
 				{/* Image */}
 				<div className="w-dvw h-[70dvh] relative ">
 					<Image
-						src={Images.ContactUsImage}
+						src={ContactPageImages.ContactImage1}
 						alt="Contact Hero"
 						fill
 						className="object-cover object-bottom"

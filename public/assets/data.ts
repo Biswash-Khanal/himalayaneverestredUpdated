@@ -1,5 +1,19 @@
-import { ClockCheck, MailIcon, MapPin, PhoneCall } from "lucide-react";
-import { LodgesBaseImages } from "./media";
+import {
+	BathIcon,
+	ClockCheck,
+	Layers2Icon,
+	LibraryBigIcon,
+	MailIcon,
+	MapPin,
+	MountainSnowIcon,
+	PhoneCall,
+	SofaIcon,
+	ToiletIcon,
+	Waves,
+	WineIcon,
+} from "lucide-react";
+import { LodgesBaseImages, TyangbocheDiscoverImages } from "./media";
+import { PhakdingDiscoverImages } from "./media";
 
 export const navLinks = [
 	{
@@ -61,5 +75,78 @@ export const contactInfo = [
 		ame: "time",
 		icon: ClockCheck,
 		text: "Time: 2 PM Check in\n12 Noon Check out time",
+	},
+];
+
+export const LodgesData = [
+	{
+		name: "Tyangboche",
+		slug:"tyangboche",
+		description: `Situated beside the iconic Tyangboche Monastery,
+			 our retreat blends luxury, culture, and adventure.
+			  The perfect haven before or after your Himalayan journey.`,
+		wellness: [
+			{ icon: SofaIcon, name: "23 Luxurious Rooms" },
+			{ icon: ToiletIcon, name: "Ensuite Bathrooms" },
+			{ icon: Waves, name: "UnderFloor Heating" },
+			{ icon: WineIcon, name: "Dining and Lounge with Fireplace" },
+			{ icon: BathIcon, name: "Heated Onsen and Spa" },
+			{ icon: MountainSnowIcon, name: "Everest View Suites" },
+			{ icon: Layers2Icon, name: "Double Glazed Insulated Rooms" },
+			{ icon: LibraryBigIcon, name: "Library with Fireplace" },
+		],
+
+		discover: [
+			{
+				name: "Tyangboche Monastery",
+				description: `Tyangboche Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Tyangboche is both a cultural and spiritual highlight of the Khumbu region.`,
+				image: TyangbocheDiscoverImages.TyangbocheDiscoverImage1,
+			},
+			{
+				name: "Tyangboche Monastery",
+				description: `Tyangboche Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Tyangboche is both a cultural and spiritual highlight of the Khumbu region.`,
+				image: TyangbocheDiscoverImages.TyangbocheDiscoverImage2,
+			},
+			{
+				name: "Tyangboche Monastery",
+				description: `Tyangboche Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Tyangboche is both a cultural and spiritual highlight of the Khumbu region.`,
+				image: TyangbocheDiscoverImages.TyangbocheDiscoverImage3,
+			},
+		],
+	},
+	{
+		name: "Phakding",
+		slug:"phakding",
+		description: `Set amid the quiet beauty of Phakding village,
+      our lodge offers refined comfort and a touch of tradition,
+      creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
+		wellness: [
+			{ icon: SofaIcon, name: "23 Luxurious Rooms" },
+			{ icon: ToiletIcon, name: "Ensuite Bathrooms" },
+			{ icon: Waves, name: "UnderFloor Heating" },
+			{ icon: WineIcon, name: "Dining and Lounge with Fireplace" },
+			{ icon: BathIcon, name: "Heated Onsen and Spa" },
+			{ icon: MountainSnowIcon, name: "Everest View Suites" },
+			{ icon: Layers2Icon, name: "Double Glazed Insulated Rooms" },
+			{ icon: LibraryBigIcon, name: "Library with Fireplace" },
+		],
+
+		discover: [
+			{
+				name: "Phakding Monastery",
+				description: `Phakding Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Phakding is both a cultural and spiritual highlight of the Khumbu region.`,
+				image: PhakdingDiscoverImages.PhakdingDiscoverImage1,
+			},
+			{
+				name: "Phakding Monastery",
+				description: `Phakding Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Phakding is both a cultural and spiritual highlight of the Khumbu region.`,
+				image: PhakdingDiscoverImages.PhakdingDiscoverImage2,
+			},
+			{
+				name: "Phakding Monastery",
+				description: `Phakding Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Phakding is both a cultural and spiritual highlight of the Khumbu region.`,
+				image: PhakdingDiscoverImages.PhakdingDiscoverImage3,
+			},
+		],
 	},
 ];

@@ -45,3 +45,50 @@ export const ExperiencesImages = [
 	{ image: ExperienceImage6, experienceName: "Experience6" },
 ];
 /****************************************************************************** */
+
+//Contact Page Images***********************************************/
+//Requires very high quality Portrait images, preferably more than 4k res
+import ContactImage1 from "@/public/images/ContactPageImages/1.webp";
+
+export const ContactPageImages = {
+	ContactImage1,
+};
+/****************************************************************************** */
+
+//Tyangboche Lodge Discover Images***********************************************/
+//Requires very high quality Portrait images, preferably more than 4k res
+import TyangbocheDiscoverImage1 from "@/public/images/Lodges/TyangbocheLodge/Discover/1.webp";
+import TyangbocheDiscoverImage2 from "@/public/images/Lodges/TyangbocheLodge/Discover/2.webp";
+import TyangbocheDiscoverImage3 from "@/public/images/Lodges/TyangbocheLodge/Discover/3.webp";
+import TyangbocheDiscoverImage4 from "@/public/images/Lodges/TyangbocheLodge/Discover/4.webp";
+import TyangbocheDiscoverImage5 from "@/public/images/Lodges/TyangbocheLodge/Discover/5.webp";
+import TyangbocheDiscoverImage6 from "@/public/images/Lodges/TyangbocheLodge/Discover/6.webp";
+
+export const TyangbocheDiscoverImages = {
+	TyangbocheDiscoverImage1,
+	TyangbocheDiscoverImage2,
+	TyangbocheDiscoverImage3,
+	TyangbocheDiscoverImage4,
+	TyangbocheDiscoverImage5,
+	TyangbocheDiscoverImage6,
+};
+/****************************************************************************** */
+
+//Phakding Lodge Discover Images***********************************************/
+//Requires very high quality Portrait images, preferably more than 4k res
+import PhakdingDiscoverImage1 from "@/public/images/Lodges/PhakdingLodge/Discover/1.webp";
+import PhakdingDiscoverImage2 from "@/public/images/Lodges/PhakdingLodge/Discover/2.webp";
+import PhakdingDiscoverImage3 from "@/public/images/Lodges/PhakdingLodge/Discover/3.webp";
+import PhakdingDiscoverImage4 from "@/public/images/Lodges/PhakdingLodge/Discover/4.webp";
+import PhakdingDiscoverImage5 from "@/public/images/Lodges/PhakdingLodge/Discover/5.webp";
+import PhakdingDiscoverImage6 from "@/public/images/Lodges/PhakdingLodge/Discover/6.webp";
+
+export const PhakdingDiscoverImages = {
+	PhakdingDiscoverImage1,
+	PhakdingDiscoverImage2,
+	PhakdingDiscoverImage3,
+	PhakdingDiscoverImage4,
+	PhakdingDiscoverImage5,
+	PhakdingDiscoverImage6,
+};
+/****************************************************************************** */
