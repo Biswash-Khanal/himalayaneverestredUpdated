@@ -67,12 +67,12 @@ export const contactInfo = [
 		text: "Phone/WhatsApp: +977-9768908355",
 	},
 	{
-		ame: "location",
+		name: "location",
 		icon: MapPin,
 		text: "Location: Astrek Complex Thamel, Kathmandu, Nepal",
 	},
 	{
-		ame: "time",
+		name: "time",
 		icon: ClockCheck,
 		text: "Time: 2 PM Check in\n12 Noon Check out time",
 	},

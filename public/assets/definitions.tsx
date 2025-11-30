@@ -1,7 +1,6 @@
 //types, interfaces and enums used across the project
 import { LucideIcon } from "lucide-react"; // assuming you're using lucide-react icons
 
-
 import { StaticImageData } from "next/image";
 
 export interface LodgeCardProps {
@@ -19,23 +18,27 @@ export interface EmblaCarouselProps {
 	imageArray: ExperienceSlide[];
 }
 
-
-
 export interface WellnessItem {
-  icon: LucideIcon;
-  name: string;
+	icon: LucideIcon;
+	name: string;
 }
 
 export interface DiscoverItem {
-  name: string;
-  description: string;
-  image: StaticImageData; // from next/image import
+	name: string;
+	description: string;
+	image: StaticImageData; // from next/image import
 }
 
 export interface LodgesData {
-  name: string;
-  slug: string;
-  description: string;
-  wellness: WellnessItem[];
-  discover: DiscoverItem[];
+	name: string;
+	slug: string;
+	description: string;
+	wellness: WellnessItem[];
+	discover: DiscoverItem[];
+}
+
+export interface ContactInfoItem {
+	name: string;
+	icon: LucideIcon;
+	text: string;
 }

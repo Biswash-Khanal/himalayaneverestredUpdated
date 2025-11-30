@@ -50,9 +50,7 @@ export const ExperiencesImages = [
 //Requires very high quality Portrait images, preferably more than 4k res
 import ContactImage1 from "@/public/images/ContactPageImages/1.webp";
 
-export const ContactPageImages = {
-	ContactImage1,
-};
+export const ContactPageImages = [ContactImage1];
 /****************************************************************************** */
 
 //Tyangboche Lodge Discover Images***********************************************/
