@@ -3,10 +3,10 @@ import useEmblaCarousel from "embla-carousel-react";
 
 import { useCallback } from "react";
 import { CircleArrowLeft, CircleArrowRight } from "lucide-react";
-import { DiscoverCarouselProps } from "@/public/assets/definitions";
+import { DiscoverItem } from "@/public/assets/definitions";
 import CarouselCardDiscover from "./CarouselCardDiscover";
 
-const DiscoverCarousel = ({ imageArray }: DiscoverCarouselProps) => {
+const DiscoverCarousel = ({ imageArray }: { imageArray: DiscoverItem[] }) => {
 	const [emblaRef, emblaApi] = useEmblaCarousel(
 		{ loop: true, align: "center" },
 		[]

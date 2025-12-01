@@ -27,24 +27,45 @@ export const LodgesBaseImages = {
 };
 //**************************************************************************/
 
-//Home Page ExperiencesImages***********************************************/
+//Tyangboche ExperiencesImages***********************************************/
 //Requires very high quality Portrait images, preferably more than 4k res
-import ExperienceImage1 from "@/public/images/HomePageExperiencesImages/1.webp";
-import ExperienceImage2 from "@/public/images/HomePageExperiencesImages/2.webp";
-import ExperienceImage3 from "@/public/images/HomePageExperiencesImages/3.webp";
-import ExperienceImage4 from "@/public/images/HomePageExperiencesImages/4.webp";
-import ExperienceImage5 from "@/public/images/HomePageExperiencesImages/5.webp";
-import ExperienceImage6 from "@/public/images/HomePageExperiencesImages/6.webp";
+import TyangbocheExperienceImage1 from "@/public/images/Lodges/TyangbocheLodge/Experiences/1.webp";
+import TyangbocheExperienceImage2 from "@/public/images/Lodges/TyangbocheLodge/Experiences/2.webp";
+import TyangbocheExperienceImage3 from "@/public/images/Lodges/TyangbocheLodge/Experiences/3.webp";
+import TyangbocheExperienceImage4 from "@/public/images/Lodges/TyangbocheLodge/Experiences/4.webp";
+import TyangbocheExperienceImage5 from "@/public/images/Lodges/TyangbocheLodge/Experiences/5.webp";
+import TyangbocheExperienceImage6 from "@/public/images/Lodges/TyangbocheLodge/Experiences/6.webp";
 
-export const ExperiencesImages = [
-	{ image: ExperienceImage1, experienceName: "Experience1" },
-	{ image: ExperienceImage2, experienceName: "Experience2" },
-	{ image: ExperienceImage3, experienceName: "Experience3" },
-	{ image: ExperienceImage4, experienceName: "Experience4" },
-	{ image: ExperienceImage5, experienceName: "Experience5" },
-	{ image: ExperienceImage6, experienceName: "Experience6" },
-];
+export const TyangbocheExperiencesImages = {
+	TyangbocheExperienceImage1,
+	TyangbocheExperienceImage2,
+	TyangbocheExperienceImage3,
+	TyangbocheExperienceImage4,
+	TyangbocheExperienceImage5,
+	TyangbocheExperienceImage6,
+};
 /****************************************************************************** */
+
+//Phakding ExperiencesImages***********************************************/
+//Requires very high quality Portrait images, preferably more than 4k res
+import PhakdingExperienceImage1 from "@/public/images/Lodges/PhakdingLodge/Experiences/1.webp";
+import PhakdingExperienceImage2 from "@/public/images/Lodges/PhakdingLodge/Experiences/2.webp";
+import PhakdingExperienceImage3 from "@/public/images/Lodges/PhakdingLodge/Experiences/3.webp";
+import PhakdingExperienceImage4 from "@/public/images/Lodges/PhakdingLodge/Experiences/4.webp";
+import PhakdingExperienceImage5 from "@/public/images/Lodges/PhakdingLodge/Experiences/5.webp";
+import PhakdingExperienceImage6 from "@/public/images/Lodges/PhakdingLodge/Experiences/6.webp";
+
+export const PhakdingExperiencesImages = {
+	PhakdingExperienceImage1,
+	PhakdingExperienceImage2,
+	PhakdingExperienceImage3,
+	PhakdingExperienceImage4,
+	PhakdingExperienceImage5,
+	PhakdingExperienceImage6,
+};
+/****************************************************************************** */
+
+
 
 //Contact Page Images***********************************************/
 //Requires very high quality Portrait images, preferably more than 4k res

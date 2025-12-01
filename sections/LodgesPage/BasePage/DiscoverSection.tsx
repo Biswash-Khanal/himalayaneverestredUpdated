@@ -2,10 +2,10 @@ import DiscoverCarousel from "@/components/DiscoverCarousel";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 
-import {  LodgesDataType } from "@/public/assets/definitions";
+import {  Lodge } from "@/public/assets/definitions";
 import React from "react";
 
-const DiscoverSection = ({ lodge }: { lodge: LodgesDataType }) => {
+const DiscoverSection = ({ lodge }: { lodge: Lodge }) => {
 	return (
 		<section
 			id="lodges-discover"

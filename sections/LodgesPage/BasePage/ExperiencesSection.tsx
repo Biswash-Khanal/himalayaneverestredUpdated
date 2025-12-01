@@ -1,11 +1,11 @@
 import ExperiencesCorousel from "@/components/EmblaCarousel";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
-import { LodgesDataType } from "@/public/assets/definitions";
-import { ExperiencesImages } from "@/public/assets/media";
+import { Lodge } from "@/public/assets/definitions";
+
 import React from "react";
 
-const ExperiencesSection = ({ lodge }: { lodge: LodgesDataType }) => {
+const ExperiencesSection = ({ lodge }: { lodge: Lodge }) => {
 	return (
 		<section
 			id="lodges-experiences"
@@ -15,7 +15,7 @@ const ExperiencesSection = ({ lodge }: { lodge: LodgesDataType }) => {
 				<SectionHeaderUnderline/>
 			</div>
 			<div className="flex justify-center">
-				<ExperiencesCorousel imageArray={ExperiencesImages} />
+				<ExperiencesCorousel imageArray={[]} />
 			</div>
 			<SectionDividerLine />
 		</section>

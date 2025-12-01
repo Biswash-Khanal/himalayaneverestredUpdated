@@ -1,3 +1,4 @@
+// ICONS
 import {
 	BathIcon,
 	ClockCheck,
@@ -12,19 +13,21 @@ import {
 	Waves,
 	WineIcon,
 } from "lucide-react";
+
+// MEDIA
 import {
 	LodgesBaseImages,
+	PhakdingExperiencesImages,
 	PhakdingHeroImages,
-	TyangbocheDiscoverImages,
+	PhakdingDiscoverImages,
 	TyangbocheHeroImages,
+	TyangbocheDiscoverImages,
+	TyangbocheExperiencesImages,
 } from "./media";
-import { PhakdingDiscoverImages } from "./media";
 
+// NAV LINKS
 export const navLinks = [
-	{
-		name: "Home",
-		url: "#home",
-	},
+	{ name: "Home", url: "#home" },
 	{
 		name: "Tyangboche Lodge",
 		subtitles: ["Services", "Discover", "Wellness"],
@@ -33,46 +36,15 @@ export const navLinks = [
 	{
 		name: "Phakding Lodge",
 		subtitles: ["Services", "Discover", "Wellness"],
-		url: "#tyangboche-link",
+		url: "#phakding-link",
 	},
-	{
-		name: "Contact",
-		url: "#contact",
-	},
+	{ name: "Contact", url: "#contact" },
 ];
 
-export const Lodges = [
-	{
-		id: "tyangboche",
-		name: "Tyangboche",
-		url: "/lodges/tyangboche",
-		description: `Situated beside the iconic Tyangboche Monastery,
-      our retreat blends luxury, culture, and adventure.
-      The perfect haven before or after your Himalayan journey.`,
-		image: LodgesBaseImages.PhakdingLodgeBaseImage,
-	},
-	{
-		id: "phakding",
-		name: "Phakding",
-		url: "/lodges/phakding",
-		description: `Set amid the quiet beauty of Phakding village,
-      our lodge offers refined comfort and a touch of tradition,
-      creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
-		image: LodgesBaseImages.TyangbocheLodgeBaseImage,
-	},
-];
-
+// CONTACT INFO
 export const contactInfo = [
-	{
-		name: "mail",
-		icon: MailIcon,
-		text: "Email: info@himalayaneverest.com",
-	},
-	{
-		name: "phone",
-		icon: PhoneCall,
-		text: "Phone/WhatsApp: +977-9768908355",
-	},
+	{ name: "mail", icon: MailIcon, text: "Email: info@himalayaneverest.com" },
+	{ name: "phone", icon: PhoneCall, text: "Phone/WhatsApp: +977-9768908355" },
 	{
 		name: "location",
 		icon: MapPin,
@@ -85,76 +57,157 @@ export const contactInfo = [
 	},
 ];
 
+// LODGES DATA
 export const LodgesData = [
 	{
 		name: "Tyangboche",
 		slug: "tyangboche",
+		url: "/lodges/tyangboche",
+		baseImage: LodgesBaseImages.TyangbocheLodgeBaseImage,
 		heroImages: TyangbocheHeroImages,
-		description: `Situated beside the iconic Tyangboche Monastery,
-			 our retreat blends luxury, culture, and adventure.
-			  The perfect haven before or after your Himalayan journey.`,
+		description: `
+      Situated beside the iconic Tyangboche Monastery,
+      our retreat blends luxury, culture, and adventure.
+      The perfect haven before or after your Himalayan journey.
+    `,
 		wellness: [
 			{ icon: SofaIcon, name: "23 Luxurious \nRooms" },
 			{ icon: ToiletIcon, name: "Ensuite \nBathrooms" },
 			{ icon: Waves, name: "UnderFloor \nHeating" },
-			{ icon: WineIcon, name: "Dining and Lounge \nwith Fireplace" },
+			{ icon: WineIcon, name: "Dining & Lounge \nwith Fireplace" },
 			{ icon: BathIcon, name: "Heated Onsen \nand Spa" },
 			{ icon: MountainSnowIcon, name: "Everest View \nSuites" },
 			{ icon: Layers2Icon, name: "Double Glazed \nInsulated Rooms" },
 			{ icon: LibraryBigIcon, name: "Library \nwith Fireplace" },
 		],
-
 		discover: [
 			{
 				name: "Tyangboche Monastery",
-				description: `Tyangboche Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Tyangboche is both a cultural and spiritual highlight of the Khumbu region.`,
+				description: `
+          Tyangboche Monastery is one of the most sacred and picturesque monasteries in Nepal.
+          Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks,
+          it offers travelers a serene spiritual retreat along their journey.
+          Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival,
+          Tyangboche is both a cultural and spiritual highlight of the Khumbu region.
+        `,
 				image: TyangbocheDiscoverImages.TyangbocheDiscoverImage1,
 			},
 			{
-				name: "Tyangboche Monastery",
-				description: `Tyangboche Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Tyangboche is both a cultural and spiritual highlight of the Khumbu region.`,
+				name: "Everest Viewpoint",
+				description: `
+          A breathtaking vantage point offering panoramic views of Mount Everest and surrounding peaks.
+          Perfect for sunrise photography and quiet contemplation.
+        `,
 				image: TyangbocheDiscoverImages.TyangbocheDiscoverImage2,
 			},
 			{
-				name: "Tyangboche Monastery",
-				description: `Tyangboche Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Tyangboche is both a cultural and spiritual highlight of the Khumbu region.`,
+				name: "Sherpa Cultural Tour",
+				description: `
+          Immerse yourself in Sherpa traditions and lifestyle with guided cultural tours,
+          exploring local villages, monasteries, and handicraft workshops.
+        `,
 				image: TyangbocheDiscoverImages.TyangbocheDiscoverImage3,
+			},
+		],
+		experiences: [
+			{
+				name: "Guided Hiking",
+				image: TyangbocheExperiencesImages.TyangbocheExperienceImage1,
+			},
+			{
+				name: "Mountain Photography",
+				image: TyangbocheExperiencesImages.TyangbocheExperienceImage2,
+			},
+			{
+				name: "Cultural Workshops",
+				image: TyangbocheExperiencesImages.TyangbocheExperienceImage3,
+			},
+			{
+				name: "Wellness & Spa",
+				image: TyangbocheExperiencesImages.TyangbocheExperienceImage4,
+			},
+			{
+				name: "Local Cuisine Tasting",
+				image: TyangbocheExperiencesImages.TyangbocheExperienceImage5,
+			},
+			{
+				name: "Evening Bonfire",
+				image: TyangbocheExperiencesImages.TyangbocheExperienceImage6,
 			},
 		],
 	},
 	{
 		name: "Phakding",
 		slug: "phakding",
-		description: `Set amid the quiet beauty of Phakding village,
-      our lodge offers refined comfort and a touch of tradition,
-      creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
+		url: "/lodges/phakding",
+		baseImage: LodgesBaseImages.PhakdingLodgeBaseImage,
 		heroImages: PhakdingHeroImages,
+		description: `
+      Set amid the quiet beauty of Phakding village,
+      our lodge offers refined comfort and a touch of tradition,
+      creating the perfect place to pause and rejuvenate along your Himalayan adventure.
+    `,
 		wellness: [
 			{ icon: SofaIcon, name: "23 Luxurious \nRooms" },
 			{ icon: ToiletIcon, name: "Ensuite \nBathrooms" },
 			{ icon: Waves, name: "UnderFloor \nHeating" },
-			{ icon: WineIcon, name: "Dining and Lounge \nwith Fireplace" },
+			{ icon: WineIcon, name: "Dining & Lounge \nwith Fireplace" },
 			{ icon: BathIcon, name: "Heated Onsen \nand Spa" },
 			{ icon: MountainSnowIcon, name: "Everest View \nSuites" },
 			{ icon: Layers2Icon, name: "Double Glazed \nInsulated Rooms" },
 			{ icon: LibraryBigIcon, name: "Library \nwith Fireplace" },
 		],
-
 		discover: [
 			{
 				name: "Phakding Monastery",
-				description: `Phakding Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Phakding is both a cultural and spiritual highlight of the Khumbu region.`,
+				description: `
+          Phakding Monastery is one of the most sacred and picturesque monasteries in Nepal.
+          Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks,
+          it offers travelers a serene spiritual retreat along their journey.
+        `,
 				image: PhakdingDiscoverImages.PhakdingDiscoverImage1,
 			},
 			{
-				name: "Phakding Monastery",
-				description: `Phakding Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Phakding is both a cultural and spiritual highlight of the Khumbu region.`,
+				name: "River Trekking",
+				description: `
+          Follow scenic river trails through lush landscapes, experiencing local flora, fauna,
+          and peaceful picnic spots along the way.
+        `,
 				image: PhakdingDiscoverImages.PhakdingDiscoverImage2,
 			},
 			{
-				name: "Phakding Monastery",
-				description: `Phakding Monastery is one of the most sacred and picturesque monasteries in Nepal. Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks, it offers travelers a serene spiritual retreat along their journey. Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival, Phakding is both a cultural and spiritual highlight of the Khumbu region.`,
+				name: "Village Exploration",
+				description: `
+          Wander through traditional Sherpa villages, visit local markets,
+          and engage with the community to learn about everyday life in the Khumbu region.
+        `,
 				image: PhakdingDiscoverImages.PhakdingDiscoverImage3,
+			},
+		],
+		experiences: [
+			{
+				name: "Guided Trekking",
+				image: PhakdingExperiencesImages.PhakdingExperienceImage1,
+			},
+			{
+				name: "Bird Watching",
+				image: PhakdingExperiencesImages.PhakdingExperienceImage2,
+			},
+			{
+				name: "Local Cooking Classes",
+				image: PhakdingExperiencesImages.PhakdingExperienceImage3,
+			},
+			{
+				name: "Wellness & Spa",
+				image: PhakdingExperiencesImages.PhakdingExperienceImage4,
+			},
+			{
+				name: "Evening Cultural Show",
+				image: PhakdingExperiencesImages.PhakdingExperienceImage5,
+			},
+			{
+				name: "Mountain Photography",
+				image: PhakdingExperiencesImages.PhakdingExperienceImage6,
 			},
 		],
 	},

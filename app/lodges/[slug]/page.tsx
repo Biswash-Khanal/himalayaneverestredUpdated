@@ -26,7 +26,7 @@ const LodgeSpecificPage = async ({ params }: LodgePageProps) => {
 			<HeroSection lodge={lodge} />
 			<WellnessSection lodge={lodge} />
 			<DiscoverSection lodge={lodge} />
-			<ExperiencesSection lodge={lodge}/>
+			<ExperiencesSection lodge={lodge} />
 		</>
 	);
 };

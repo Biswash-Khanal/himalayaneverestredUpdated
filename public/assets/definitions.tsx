@@ -1,54 +1,46 @@
-//types, interfaces and enums used across the project
-import { LucideIcon } from "lucide-react"; // assuming you're using lucide-react icons
-
+import { LucideIcon } from "lucide-react";
 import { StaticImageData } from "next/image";
 
-export interface LodgeCardProps {
-	name: string;
-	description: string;
-	image: string | StaticImageData;
-	url: string;
-}
-
-export interface ExperienceSlide {
-	image: StaticImageData;
-	experienceName: string;
-}
-
-export interface EmblaCarouselProps {
-	imageArray: ExperienceSlide[];
-}
-
-export interface DiscoverSlide {
-	name: string;
-	description: string;
-	image: StaticImageData;
-}
-
-export interface DiscoverCarouselProps {
-	imageArray: DiscoverSlide[];
-}
-
-export interface WellnessItem {
+// Each wellness feature of a lodge
+export interface WellnessFeature {
 	icon: LucideIcon;
 	name: string;
 }
 
+// Each discoverable point/attraction in a lodge
 export interface DiscoverItem {
 	name: string;
 	description: string;
-	image: StaticImageData; // from next/image import
+	image: StaticImageData; // or StaticImageData if using Next.js Image import type
 }
 
-export interface LodgesDataType {
+// Each experience offered by a lodge
+export interface Experience {
+	name: string;
+	image: StaticImageData; // or StaticImageData
+}
+
+// Lodges data structure
+export interface Lodge {
 	name: string;
 	slug: string;
-	heroImages: StaticImageData[];
+	url: string;
+	baseImage: StaticImageData; // or StaticImageData
+	heroImages: StaticImageData[]; // or StaticImageData[]
 	description: string;
-	wellness: WellnessItem[];
+	wellness: WellnessFeature[];
 	discover: DiscoverItem[];
+	experiences: Experience[];
 }
 
+// Nav link structure
+export interface NavLink {
+	name: string;
+	url: string;
+	subtitles?: string[];
+}
+
+// Contact info structure
 export interface ContactInfoItem {
 	name: string;
 	icon: LucideIcon;

@@ -1,9 +1,10 @@
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
-import { LodgesDataType } from "@/public/assets/definitions";
+import { Lodge } from "@/public/assets/definitions";
+
 import React from "react";
 
-const WellnessSection = ({ lodge }: { lodge: LodgesDataType }) => {
+const WellnessSection = ({ lodge }: { lodge: Lodge }) => {
 	return (
 		<section
 			id="lodges-wellness"

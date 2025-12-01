@@ -1,7 +1,7 @@
-import { DiscoverSlide } from "@/public/assets/definitions";
+import { DiscoverItem} from "@/public/assets/definitions";
 import Image from "next/image";
 
-const CarouselCardDiscover = ({ image, name, description }: DiscoverSlide) => {
+const CarouselCardDiscover = ({ image, name, description }: DiscoverItem) => {
   return (
     <div className="group relative w-full h-full select-none overflow-hidden">
       {/* IMAGE */}

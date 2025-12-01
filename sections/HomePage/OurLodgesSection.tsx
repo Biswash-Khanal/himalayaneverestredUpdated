@@ -1,7 +1,8 @@
 import LodgeCard from "@/components/LodgeCard";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
-import { Lodges } from "@/public/assets/data";
+import { LodgesData } from "@/public/assets/data";
+
 import React from "react";
 
 const OurLodgesSection = () => {
@@ -14,12 +15,12 @@ const OurLodgesSection = () => {
 				<SectionHeaderUnderline />
 			</div>
 			<div className="flex w-full flex-wrap mx-auto ">
-				{Lodges.map((lodge) => (
+				{LodgesData.map((lodge) => (
 					<LodgeCard
-						key={lodge.id}
+						key={lodge.slug}
 						name={lodge.name}
 						description={lodge.description}
-						image={lodge.image}
+						image={lodge.baseImage}
 						url={lodge.url}
 					/>
 				))}

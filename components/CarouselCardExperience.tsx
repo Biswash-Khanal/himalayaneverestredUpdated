@@ -1,7 +1,8 @@
-import { ExperienceSlide } from "@/public/assets/definitions";
+
+import { Experience } from "@/public/assets/definitions";
 import Image from "next/image";
 
-const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
+const CarouselCardExperience = ({ image, name }: Experience) => {
 	return (
 		<div
 			className="
@@ -14,7 +15,7 @@ const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
 			<Image
 				src={image}
 				sizes="100dvw"
-				alt={`Photo showing ${experienceName}`}
+				alt={`Photo showing ${name}`}
 				fill
 				className="
           object-cover object-center
@@ -23,7 +24,7 @@ const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
         "
 			/>
 
-			{/* DARK OVERLAY (desktop only) */}
+		
 			<div
 				className="
     absolute inset-0
@@ -34,7 +35,7 @@ const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
   "
 			/>
 
-			{/* TEXT */}
+			
 			<p
 				className="
           absolute top-1/2 left-1/2
@@ -44,9 +45,9 @@ const CarouselCardExperience = ({ image, experienceName }: ExperienceSlide) => {
 
           /* Mobile readability (no overlay) */
           drop-shadow-[0_0_8px_rgba(0,0,0,0.8)]
-          md:drop-shadow-none
+          md:drop-shadow-none text-center
         ">
-				{experienceName}
+				{name}
 			</p>
 		</div>
 	);
