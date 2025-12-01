@@ -7,7 +7,7 @@ const WellnessSection = ({ lodge }: { lodge: LodgesData }) => {
 	return (
 		<section
 			id="our-lodges"
-			className="w-full flex flex-col mt-30 gap-10 ">
+			className="w-full flex flex-col mt-20 gap-10 ">
 			<div className="max-w-7xl mx-auto flex flex-col gap-3">
 				<h2 className="">Wellness</h2>
 				<SectionHeaderUnderline />
