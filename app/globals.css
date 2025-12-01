@@ -70,10 +70,10 @@ body {
 }
 
 h1 {
-	@apply text-4xl mb-4 font-bold font-twinkle leading-12 text-theme;
+	@apply text-4xl md:text-5xl mb-4 font-bold font-twinkle leading-loose text-theme;
 }
 h2 {
-	@apply text-3xl md:text-4xl font-twinkle  text-center text-theme font-semibold tracking-widest;
+	@apply text-4xl md:text-5xl font-twinkle  text-center text-theme font-semibold tracking-widest;
 }
 
 @layer components {

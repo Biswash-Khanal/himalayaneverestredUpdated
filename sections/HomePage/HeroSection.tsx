@@ -78,11 +78,11 @@ const HeroSection = () => {
 			<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
 				<h1>
 					<p>The Himalayan</p>
-					<p className="text-2xl">
+					<p className="text-xl md:text-2xl">
 						Where Journeys Become Experiences
 					</p>
 				</h1>
-				<p className="text-justify text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
+				<p className="text-center text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
 					<b>The Himalayan</b> invites you into a quieter world —{" "}
 					<b>two lodges</b> tucked along the Everest trails, where
 					comfort meets the wild. Peaks rise like ancient guardians,

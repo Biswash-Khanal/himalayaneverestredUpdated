@@ -9,7 +9,7 @@ const HeroSection = ({ lodge }: { lodge: LodgesData }) => {
 	const rightImages = lodge.heroImages.slice(2, 4);
 
 	return (
-		<section className="flex flex-col mt-45 gap-10">
+		<section id="lodges-hero" className="flex flex-col mt-45 gap-10">
 			{/* Header and subtitle */}
 			<div className="flex flex-col items-center justify-between">
 				<h1 className="w-md md:w-3xl">

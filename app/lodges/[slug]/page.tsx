@@ -1,4 +1,5 @@
 import { LodgesData } from "@/public/assets/data";
+import DiscoverSection from "@/sections/LodgesPage/BasePage/DiscoverSection";
 import HeroSection from "@/sections/LodgesPage/BasePage/HeroSection";
 import WellnessSection from "@/sections/LodgesPage/BasePage/WellnessSection";
 
@@ -22,7 +23,8 @@ const LodgeSpecificPage = async ({ params }: LodgePageProps) => {
 		<>
 			{/* <ScrollToTop /> */}
 			<HeroSection lodge={lodge} />
-			<WellnessSection lodge={lodge}/>
+			<WellnessSection lodge={lodge} />
+			<DiscoverSection lodge={lodge} />
 		</>
 	);
 };
