@@ -1,10 +1,11 @@
 import ExperiencesCorousel from "@/components/EmblaCarousel";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
+import { LodgesDataType } from "@/public/assets/definitions";
 import { ExperiencesImages } from "@/public/assets/media";
 import React from "react";
 
-const ExperiencesSection = () => {
+const ExperiencesSection = ({ lodge }: { lodge: LodgesDataType }) => {
 	return (
 		<section
 			id="lodges-experiences"
