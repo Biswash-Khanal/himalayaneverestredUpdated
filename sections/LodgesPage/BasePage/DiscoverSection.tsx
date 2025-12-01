@@ -1,9 +1,11 @@
+import DiscoverCarousel from "@/components/DiscoverCarousel";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
-import { LodgesData } from "@/public/assets/definitions";
+
+import {  LodgesDataType } from "@/public/assets/definitions";
 import React from "react";
 
-const DiscoverSection = ({ lodge }: { lodge: LodgesData }) => {
+const DiscoverSection = ({ lodge }: { lodge: LodgesDataType }) => {
 	return (
 		<section
 			id="lodges-discover"
@@ -13,7 +15,9 @@ const DiscoverSection = ({ lodge }: { lodge: LodgesData }) => {
 				<SectionHeaderUnderline />
 			</div>
 
-			<div className="grid grid-cols-2 md:grid-cols-4 mx-auto gap-10 md:gap-15 max-w-[80dvw] md:max-w-[60dvw]"></div>
+			<div>
+                <DiscoverCarousel imageArray={lodge.discover} />
+            </div>
 
 			<SectionDividerLine />
 		</section>

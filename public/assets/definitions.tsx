@@ -19,6 +19,16 @@ export interface EmblaCarouselProps {
 	imageArray: ExperienceSlide[];
 }
 
+export interface DiscoverSlide {
+	name: string;
+	description: string;
+	image: StaticImageData;
+}
+
+export interface DiscoverCarouselProps {
+	imageArray: DiscoverSlide[];
+}
+
 export interface WellnessItem {
 	icon: LucideIcon;
 	name: string;
@@ -30,7 +40,7 @@ export interface DiscoverItem {
 	image: StaticImageData; // from next/image import
 }
 
-export interface LodgesData {
+export interface LodgesDataType {
 	name: string;
 	slug: string;
 	heroImages: StaticImageData[];

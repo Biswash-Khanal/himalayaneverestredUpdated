@@ -1,10 +1,10 @@
 import HotelLogo from "@/components/HotelLogo";
 import SectionDividerLine from "@/components/SectionDividerLine";
-import { LodgesData } from "@/public/assets/definitions";
+import {LodgesDataType } from "@/public/assets/definitions";
 import Image from "next/image";
 import React from "react";
 
-const HeroSection = ({ lodge }: { lodge: LodgesData }) => {
+const HeroSection = ({ lodge }: { lodge: LodgesDataType }) => {
 	const leftImages = lodge.heroImages.slice(0, 2);
 	const rightImages = lodge.heroImages.slice(2, 4);
 
