@@ -8,7 +8,7 @@ import ScrollToTop from "@/utils/ScrollToTop";
 const HomePage = () => {
 	return (
 		<>
-			<ScrollToTop />
+			{/* <ScrollToTop /> */}
 
 			<HeroSection />
 

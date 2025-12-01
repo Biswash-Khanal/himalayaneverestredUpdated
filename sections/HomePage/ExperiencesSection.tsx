@@ -8,7 +8,7 @@ const ExperiencesSection = () => {
 	return (
 		<section
 			id="experiences"
-			className="w-full flex flex-col gap-10 pt-20">
+			className="w-full flex flex-col gap-10 mt-20">
 			<div className="max-w-7xl mx-auto flex flex-col gap-3">
 				<h2 className="">Experiences</h2>
 				<SectionHeaderUnderline/>
