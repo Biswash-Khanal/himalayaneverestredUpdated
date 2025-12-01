@@ -3,6 +3,9 @@ import {
 	TyangbocheDiscoverImages,
 	TyangbocheExperiencesImages,
 	TyangbocheHeroImages,
+	TyangbocheRoom1Images,
+	TyangbocheRoom2Images,
+	TyangbocheRoom3Images,
 } from "../media";
 
 export const TyangbocheImages = {
@@ -10,4 +13,11 @@ export const TyangbocheImages = {
 	hero: TyangbocheHeroImages,
 	discover: TyangbocheDiscoverImages,
 	experiences: TyangbocheExperiencesImages,
+	accomodations: {
+		room1: TyangbocheRoom1Images,
+
+		room2: TyangbocheRoom2Images,
+
+		room3: TyangbocheRoom3Images,
+	},
 };

@@ -1,6 +1,7 @@
 import { PhakdingDiscover } from "./discover";
 import { PhakdingExperiences } from "./experiences";
 import { PhakdingImages } from "./images";
+import { PhakdingRooms } from "./rooms";
 import { PhakdingWellness } from "./wellness";
 
 export const PhakdingLodge = {
@@ -17,4 +18,5 @@ export const PhakdingLodge = {
 	wellness: PhakdingWellness,
 	discover: PhakdingDiscover,
 	experiences: PhakdingExperiences,
+	rooms: PhakdingRooms,
 };

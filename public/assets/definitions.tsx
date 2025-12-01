@@ -1,6 +1,10 @@
 import { LucideIcon } from "lucide-react";
 import { StaticImageData } from "next/image";
 
+export interface LodgePageProps {
+	params: Promise<{ slug: string }>;
+}
+
 // Each wellness feature of a lodge
 export interface WellnessFeature {
 	icon: LucideIcon;
@@ -20,6 +24,21 @@ export interface Experience {
 	image: StaticImageData; // or StaticImageData
 }
 
+export interface RoomInformation {
+	bedding: string[];
+	amenities: string[];
+	wellness: string[];
+}
+
+export interface Room {
+	id: string;
+	slug: string;
+	name: string;
+	description: string | null;
+	images: StaticImageData[];
+	information: RoomInformation;
+}
+
 // Lodges data structure
 export interface Lodge {
 	name: string;
@@ -31,6 +50,7 @@ export interface Lodge {
 	wellness: WellnessFeature[];
 	discover: DiscoverItem[];
 	experiences: Experience[];
+	rooms:Room[]
 }
 
 // Nav link structure

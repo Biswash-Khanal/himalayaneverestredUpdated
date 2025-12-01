@@ -20,7 +20,7 @@ const HotelLogo = ({width, height, slug}:{width:number, height:number, slug:stri
 				fill="#692B3A"
 			/>
 			<Link
-				href={`/${slug}/accomodations`}
+				href={`/lodges/${slug}/accomodations`}
 				className="cursor-pointer">
 				<svg
 					width={200}

@@ -1,4 +1,5 @@
 import { LodgesData } from "@/public/assets/data";
+import { LodgePageProps } from "@/public/assets/definitions";
 import DiscoverSection from "@/sections/LodgesPage/BasePage/DiscoverSection";
 import ExperiencesSection from "@/sections/LodgesPage/BasePage/ExperiencesSection";
 import HeroSection from "@/sections/LodgesPage/BasePage/HeroSection";
@@ -6,9 +7,7 @@ import WellnessSection from "@/sections/LodgesPage/BasePage/WellnessSection";
 
 import ScrollToTop from "@/utils/ScrollToTop";
 
-interface LodgePageProps {
-	params: Promise<{ slug: string }>;
-}
+
 
 const LodgeSpecificPage = async ({ params }: LodgePageProps) => {
 	const { slug } = await params;
