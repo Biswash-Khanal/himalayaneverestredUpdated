@@ -1,11 +1,14 @@
-//Home Page Hero SectionImages**********************************************/
-//Requires very high quality landscape images, preferably more than 6K res
+//==============================================================//
+//==================== HOME PAGE HERO IMAGES ==================//
+//==============================================================//
+// Requires very high quality landscape images (6K+ recommended)
 import HeroImage1 from "@/public/images/HomePageExperiencesImages/1.webp";
 import HeroImage2 from "@/public/images/HomePageExperiencesImages/2.webp";
 import HeroImage3 from "@/public/images/HomePageExperiencesImages/3.webp";
 import HeroImage4 from "@/public/images/HomePageExperiencesImages/4.webp";
 import HeroImage5 from "@/public/images/HomePageExperiencesImages/5.webp";
 import HeroImage6 from "@/public/images/HomePageExperiencesImages/6.webp";
+
 export const HomePageHeroImages = [
 	HeroImage1,
 	HeroImage2,
@@ -14,10 +17,11 @@ export const HomePageHeroImages = [
 	HeroImage5,
 	HeroImage6,
 ];
-//**************************************************************************/
 
-//Home Page OurLodgesImages*************************************************/
-//Requires high quality Square images, preferably more than 4k res
+//==============================================================//
+//==================== HOME PAGE LODGES BASE ==================//
+//==============================================================//
+// Requires high quality square images (4K+ recommended)
 import PhakdingLodgeBaseImage from "@/public/images/Lodges/PhakdingLodge/phakding-base.webp";
 import TyangbocheLodgeBaseImage from "@/public/images/Lodges/TyangbocheLodge/tyangboche-base.webp";
 
@@ -25,10 +29,11 @@ export const LodgesBaseImages = {
 	PhakdingLodgeBaseImage,
 	TyangbocheLodgeBaseImage,
 };
-//**************************************************************************/
 
-//Tyangboche ExperiencesImages***********************************************/
-//Requires very high quality Portrait images, preferably more than 4k res
+//==============================================================//
+//================= TYANGBOCHE EXPERIENCES ====================//
+//==============================================================//
+// Requires high quality portrait images (4K+ recommended)
 import TyangbocheExperienceImage1 from "@/public/images/Lodges/TyangbocheLodge/Experiences/1.webp";
 import TyangbocheExperienceImage2 from "@/public/images/Lodges/TyangbocheLodge/Experiences/2.webp";
 import TyangbocheExperienceImage3 from "@/public/images/Lodges/TyangbocheLodge/Experiences/3.webp";
@@ -36,18 +41,18 @@ import TyangbocheExperienceImage4 from "@/public/images/Lodges/TyangbocheLodge/E
 import TyangbocheExperienceImage5 from "@/public/images/Lodges/TyangbocheLodge/Experiences/5.webp";
 import TyangbocheExperienceImage6 from "@/public/images/Lodges/TyangbocheLodge/Experiences/6.webp";
 
-export const TyangbocheExperiencesImages = {
+export const TyangbocheExperiencesImages = [
 	TyangbocheExperienceImage1,
 	TyangbocheExperienceImage2,
 	TyangbocheExperienceImage3,
 	TyangbocheExperienceImage4,
 	TyangbocheExperienceImage5,
 	TyangbocheExperienceImage6,
-};
-/****************************************************************************** */
+];
 
-//Phakding ExperiencesImages***********************************************/
-//Requires very high quality Portrait images, preferably more than 4k res
+//==============================================================//
+//================== PHAKDING EXPERIENCES =====================//
+//==============================================================//
 import PhakdingExperienceImage1 from "@/public/images/Lodges/PhakdingLodge/Experiences/1.webp";
 import PhakdingExperienceImage2 from "@/public/images/Lodges/PhakdingLodge/Experiences/2.webp";
 import PhakdingExperienceImage3 from "@/public/images/Lodges/PhakdingLodge/Experiences/3.webp";
@@ -55,25 +60,25 @@ import PhakdingExperienceImage4 from "@/public/images/Lodges/PhakdingLodge/Exper
 import PhakdingExperienceImage5 from "@/public/images/Lodges/PhakdingLodge/Experiences/5.webp";
 import PhakdingExperienceImage6 from "@/public/images/Lodges/PhakdingLodge/Experiences/6.webp";
 
-export const PhakdingExperiencesImages = {
+export const PhakdingExperiencesImages = [
 	PhakdingExperienceImage1,
 	PhakdingExperienceImage2,
 	PhakdingExperienceImage3,
 	PhakdingExperienceImage4,
 	PhakdingExperienceImage5,
 	PhakdingExperienceImage6,
-};
-/****************************************************************************** */
+];
 
-//Contact Page Images***********************************************/
-//Requires very high quality Portrait images, preferably more than 4k res
+//==============================================================//
+//===================== CONTACT PAGE IMAGES ===================//
+//==============================================================//
 import ContactImage1 from "@/public/images/ContactPageImages/1.webp";
 
 export const ContactPageImages = [ContactImage1];
-/****************************************************************************** */
 
-//Tyangboche Lodge Discover Images***********************************************/
-//Requires very high quality Portrait images, preferably more than 4k res
+//==============================================================//
+//==================== TYANGBOCHE DISCOVER ====================//
+//==============================================================//
 import TyangbocheDiscoverImage1 from "@/public/images/Lodges/TyangbocheLodge/Discover/1.webp";
 import TyangbocheDiscoverImage2 from "@/public/images/Lodges/TyangbocheLodge/Discover/2.webp";
 import TyangbocheDiscoverImage3 from "@/public/images/Lodges/TyangbocheLodge/Discover/3.webp";
@@ -81,18 +86,18 @@ import TyangbocheDiscoverImage4 from "@/public/images/Lodges/TyangbocheLodge/Dis
 import TyangbocheDiscoverImage5 from "@/public/images/Lodges/TyangbocheLodge/Discover/5.webp";
 import TyangbocheDiscoverImage6 from "@/public/images/Lodges/TyangbocheLodge/Discover/6.webp";
 
-export const TyangbocheDiscoverImages = {
+export const TyangbocheDiscoverImages = [
 	TyangbocheDiscoverImage1,
 	TyangbocheDiscoverImage2,
 	TyangbocheDiscoverImage3,
 	TyangbocheDiscoverImage4,
 	TyangbocheDiscoverImage5,
 	TyangbocheDiscoverImage6,
-};
-/****************************************************************************** */
+];
 
-//Tyangboche Hero Images***********************************************/
-//Requires very high quality Portrait images, preferably more than 4k res
+//==============================================================//
+//==================== TYANGBOCHE HERO ========================//
+//==============================================================//
 import TyangbocheHeroImage1 from "@/public/images/Lodges/TyangbocheLodge/HeroImages/1.webp";
 import TyangbocheHeroImage2 from "@/public/images/Lodges/TyangbocheLodge/HeroImages/2.webp";
 import TyangbocheHeroImage3 from "@/public/images/Lodges/TyangbocheLodge/HeroImages/3.webp";
@@ -104,10 +109,10 @@ export const TyangbocheHeroImages = [
 	TyangbocheHeroImage3,
 	TyangbocheHeroImage4,
 ];
-/****************************************************************************** */
 
-//Phakding Lodge Discover Images***********************************************/
-//Requires very high quality Portrait images, preferably more than 4k res
+//==============================================================//
+//==================== PHAKDING DISCOVER ======================//
+//==============================================================//
 import PhakdingDiscoverImage1 from "@/public/images/Lodges/PhakdingLodge/Discover/1.webp";
 import PhakdingDiscoverImage2 from "@/public/images/Lodges/PhakdingLodge/Discover/2.webp";
 import PhakdingDiscoverImage3 from "@/public/images/Lodges/PhakdingLodge/Discover/3.webp";
@@ -115,17 +120,18 @@ import PhakdingDiscoverImage4 from "@/public/images/Lodges/PhakdingLodge/Discove
 import PhakdingDiscoverImage5 from "@/public/images/Lodges/PhakdingLodge/Discover/5.webp";
 import PhakdingDiscoverImage6 from "@/public/images/Lodges/PhakdingLodge/Discover/6.webp";
 
-export const PhakdingDiscoverImages = {
+export const PhakdingDiscoverImages = [
 	PhakdingDiscoverImage1,
 	PhakdingDiscoverImage2,
 	PhakdingDiscoverImage3,
 	PhakdingDiscoverImage4,
 	PhakdingDiscoverImage5,
 	PhakdingDiscoverImage6,
-};
-/****************************************************************************** */
-//Phakding Hero Images***********************************************/
-//Requires very high quality Portrait images, preferably more than 4k res
+];
+
+//==============================================================//
+//==================== PHAKDING HERO ==========================//
+//==============================================================//
 import PhakdingHeroImage1 from "@/public/images/Lodges/PhakdingLodge/HeroImages/1.webp";
 import PhakdingHeroImage2 from "@/public/images/Lodges/PhakdingLodge/HeroImages/2.webp";
 import PhakdingHeroImage3 from "@/public/images/Lodges/PhakdingLodge/HeroImages/3.webp";
@@ -137,12 +143,18 @@ export const PhakdingHeroImages = [
 	PhakdingHeroImage3,
 	PhakdingHeroImage4,
 ];
-/****************************************************************************** */
 
+//==============================================================//
+//===================== HOTEL LOGO ============================//
+//==============================================================//
 import HotelLogo from "@/public/assets/logos/Group 49.svg";
 export const logo = HotelLogo;
 
-//********************************************************** */
+//==============================================================//
+//===================== PHAKDING ROOMS =========================//
+//==============================================================//
+
+// Phakding Lodge - Room 1 Images
 import PhakdingRoom1Image1 from "@/public/images/Lodges/PhakdingLodge/Rooms/room1/1.webp";
 import PhakdingRoom1Image2 from "@/public/images/Lodges/PhakdingLodge/Rooms/room1/2.webp";
 import PhakdingRoom1Image3 from "@/public/images/Lodges/PhakdingLodge/Rooms/room1/3.webp";
@@ -159,7 +171,7 @@ export const PhakdingRoom1Images = [
 	PhakdingRoom1Image6,
 ];
 
-//********************************************************** */
+// Phakding Lodge - Room 2 Images
 import PhakdingRoom2Image1 from "@/public/images/Lodges/PhakdingLodge/Rooms/room2/1.webp";
 import PhakdingRoom2Image2 from "@/public/images/Lodges/PhakdingLodge/Rooms/room2/2.webp";
 import PhakdingRoom2Image3 from "@/public/images/Lodges/PhakdingLodge/Rooms/room2/3.webp";
@@ -176,7 +188,7 @@ export const PhakdingRoom2Images = [
 	PhakdingRoom2Image6,
 ];
 
-//********************************************************** */
+// Phakding Lodge - Room 3 Images
 import PhakdingRoom3Image1 from "@/public/images/Lodges/PhakdingLodge/Rooms/room3/1.webp";
 import PhakdingRoom3Image2 from "@/public/images/Lodges/PhakdingLodge/Rooms/room3/2.webp";
 import PhakdingRoom3Image3 from "@/public/images/Lodges/PhakdingLodge/Rooms/room3/3.webp";
@@ -193,7 +205,11 @@ export const PhakdingRoom3Images = [
 	PhakdingRoom3Image6,
 ];
 
-//********************************************************** */
+//==============================================================//
+//=================== TYANGBOCHE ROOMS ========================//
+//==============================================================//
+
+// Tyangboche Lodge - Room 1 Images
 import TyangbocheRoom1Image1 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room1/1.webp";
 import TyangbocheRoom1Image2 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room1/2.webp";
 import TyangbocheRoom1Image3 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room1/3.webp";
@@ -210,7 +226,7 @@ export const TyangbocheRoom1Images = [
 	TyangbocheRoom1Image6,
 ];
 
-//********************************************************** */
+// Tyangboche Lodge - Room 2 Images
 import TyangbocheRoom2Image1 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room2/1.webp";
 import TyangbocheRoom2Image2 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room2/2.webp";
 import TyangbocheRoom2Image3 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room2/3.webp";
@@ -227,7 +243,7 @@ export const TyangbocheRoom2Images = [
 	TyangbocheRoom2Image6,
 ];
 
-//********************************************************** */
+// Tyangboche Lodge - Room 3 Images
 import TyangbocheRoom3Image1 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room3/1.webp";
 import TyangbocheRoom3Image2 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room3/2.webp";
 import TyangbocheRoom3Image3 from "@/public/images/Lodges/TyangbocheLodge/Rooms/room3/3.webp";

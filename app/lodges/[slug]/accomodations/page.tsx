@@ -1,5 +1,6 @@
 //dynamic accomodations page
 
+import RoomCarousal from "@/components/RoomCarousel";
 import { LodgesData } from "@/public/assets/data";
 import { LodgePageProps } from "@/public/assets/definitions";
 
@@ -13,7 +14,15 @@ const AccomodationsLodgeSpecificPage = async ({ params }: LodgePageProps) => {
 		return <div>Lodge not found</div>;
 	}
 
-	return <div>AccomodationsLodgeSpecificPage{lodge.rooms[0].name}</div>;
+	return (
+		<div>
+			{lodge.rooms.map((item, index) => (
+				<div key={index}>
+					<RoomCarousal roomItem={item} />
+				</div>
+			))}
+		</div>
+	);
 };
 
 export default AccomodationsLodgeSpecificPage;
