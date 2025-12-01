@@ -1,6 +1,7 @@
 "use client";
 
-import { navLinks } from "@/public/assets/data";
+
+import { navLinks } from "@/public/assets/nav";
 import { LucideX, Menu, Phone } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";

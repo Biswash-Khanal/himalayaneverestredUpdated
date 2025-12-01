@@ -7,7 +7,6 @@ import { useCallback } from "react";
 import { CircleArrowLeft, CircleArrowRight } from "lucide-react";
 import { Experience } from "@/public/assets/definitions";
 
-
 const EmblaCarousel = ({ imageArray }:{imageArray:Experience[]} ) => {
 	const [emblaRef, emblaApi] = useEmblaCarousel(
 		{ loop: true, align: "start" },
@@ -29,7 +28,7 @@ const EmblaCarousel = ({ imageArray }:{imageArray:Experience[]} ) => {
 					{imageArray.map((slide, index) => (
 						<div
 							key={index}
-							className="embla__slide grow-0 shrink-0 basis-full sm:basis-[50%] md:basis-1/3 lg:basis-1/4 h-[70dvh] w-100">
+							className="embla__slide grow-0 shrink-0 basis-full sm:basis-[50%] md:basis-1/4  h-[70dvh] w-100">
 							<CarouselCardExperience
 								image={slide.image}
 								name={slide.name}
