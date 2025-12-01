@@ -94,14 +94,14 @@ export const LodgesData = [
 			 our retreat blends luxury, culture, and adventure.
 			  The perfect haven before or after your Himalayan journey.`,
 		wellness: [
-			{ icon: SofaIcon, name: "23 Luxurious Rooms" },
-			{ icon: ToiletIcon, name: "Ensuite Bathrooms" },
-			{ icon: Waves, name: "UnderFloor Heating" },
-			{ icon: WineIcon, name: "Dining and Lounge with Fireplace" },
-			{ icon: BathIcon, name: "Heated Onsen and Spa" },
-			{ icon: MountainSnowIcon, name: "Everest View Suites" },
-			{ icon: Layers2Icon, name: "Double Glazed Insulated Rooms" },
-			{ icon: LibraryBigIcon, name: "Library with Fireplace" },
+			{ icon: SofaIcon, name: "23 Luxurious \nRooms" },
+			{ icon: ToiletIcon, name: "Ensuite \nBathrooms" },
+			{ icon: Waves, name: "UnderFloor \nHeating" },
+			{ icon: WineIcon, name: "Dining and Lounge \nwith Fireplace" },
+			{ icon: BathIcon, name: "Heated Onsen \nand Spa" },
+			{ icon: MountainSnowIcon, name: "Everest View \nSuites" },
+			{ icon: Layers2Icon, name: "Double Glazed \nInsulated Rooms" },
+			{ icon: LibraryBigIcon, name: "Library \nwith Fireplace" },
 		],
 
 		discover: [
@@ -130,14 +130,14 @@ export const LodgesData = [
       creating the perfect place to pause and rejuvenate along your Himalayan adventure.`,
 		heroImages: PhakdingHeroImages,
 		wellness: [
-			{ icon: SofaIcon, name: "23 Luxurious Rooms" },
-			{ icon: ToiletIcon, name: "Ensuite Bathrooms" },
-			{ icon: Waves, name: "UnderFloor Heating" },
-			{ icon: WineIcon, name: "Dining and Lounge with Fireplace" },
-			{ icon: BathIcon, name: "Heated Onsen and Spa" },
-			{ icon: MountainSnowIcon, name: "Everest View Suites" },
-			{ icon: Layers2Icon, name: "Double Glazed Insulated Rooms" },
-			{ icon: LibraryBigIcon, name: "Library with Fireplace" },
+			{ icon: SofaIcon, name: "23 Luxurious \nRooms" },
+			{ icon: ToiletIcon, name: "Ensuite \nBathrooms" },
+			{ icon: Waves, name: "UnderFloor \nHeating" },
+			{ icon: WineIcon, name: "Dining and Lounge \nwith Fireplace" },
+			{ icon: BathIcon, name: "Heated Onsen \nand Spa" },
+			{ icon: MountainSnowIcon, name: "Everest View \nSuites" },
+			{ icon: Layers2Icon, name: "Double Glazed \nInsulated Rooms" },
+			{ icon: LibraryBigIcon, name: "Library \nwith Fireplace" },
 		],
 
 		discover: [

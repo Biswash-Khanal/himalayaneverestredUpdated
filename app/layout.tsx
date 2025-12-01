@@ -34,14 +34,14 @@ export default function RootLayout({
 		<html
 			lang="en"
 			data-scroll-behavior="smooth">
-			<SmoothScroll>
+			{/* <SmoothScroll> */}
 				<body
 					className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
 					<NavBar />
 					{children}
 					<Footer />
 				</body>
-			</SmoothScroll>
+			{/* </SmoothScroll> */}
 		</html>
 	);
 }
