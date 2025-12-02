@@ -5,8 +5,8 @@ import React from "react";
 const RoomsSection = ({ lodge }: { lodge: Lodge }) => {
 	return (
 		<section
-			id="our-lodges"
-			className="w-full flex flex-col">
+			id="accomodations-rooms"
+			className="w-full flex flex-col scroll-mt-20">
 			{lodge.rooms.map((roomitem, index) => (
 				<div key={index}>
                 <RoomCarousal roomItem={roomitem} />

@@ -9,7 +9,7 @@ const ExperiencesSection = ({ lodge }: { lodge: Lodge }) => {
 	return (
 		<section
 			id="lodges-experiences"
-			className="w-full flex flex-col gap-10 my-20">
+			className="w-full flex flex-col gap-10 my-20 scroll-mt-25">
 			<div className="max-w-7xl mx-auto flex flex-col gap-3">
 				<h2 className="">Experiences</h2>
 				<SectionHeaderUnderline/>
