@@ -67,7 +67,7 @@ body {
 }
 
 h1 {
-	@apply text-4xl md:text-5xl mb-4 font-bold font-twinkle leading-loose text-theme text-center;
+	@apply text-4xl md:text-5xl mb-4 font-bold font-twinkle leading-relaxed text-theme text-center;
 }
 h2 {
 	@apply text-4xl md:text-5xl font-twinkle  text-center text-theme font-semibold tracking-widest;
@@ -79,14 +79,14 @@ h3 {
 	tracking-[6];
 }
 
-.room-carousal-information-container {
-	@apply flex-1 px-4 text-center flex flex-col space-y-1;
+.room-carousal-info-container {
+	@apply flex-1 px-4 text-center flex flex-col space-y-2;
 }
 .room-carousal-card-info-header {
 	@apply text-base md:text-xl lg:text-2xl font-[4px] tracking-widest pb-2;
 }
 .room-carousal-card-info-points {
-	@apply text-xs md:text-sm lg:text-base font-light text-center;
+	@apply text-xs md:text-sm lg:text-base font-light text-center leading-3 lg:leading-4;
 }
 @layer components {
 	.title-text {

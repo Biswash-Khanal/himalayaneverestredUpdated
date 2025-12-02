@@ -66,7 +66,7 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
         {/* Enquire Button */}
         <div className="mb-4">
           <Link href="mailto:">
-            <button className="px-4 py-2 bg-theme text-white rounded cursor-pointer hover:bg-theme/70 transition duration-500">
+            <button className="px-6 py-2 bg-theme text-background font-light tracking-widest cursor-pointer hover:bg-theme/70 transition duration-500">
               Enquire
             </button>
           </Link>
@@ -80,7 +80,7 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
 
           <div className="flex justify-between divide-x divide-theme">
             {/* Bedding */}
-            <div className="flex-1 px-4 text-center flex flex-col space-y-1">
+            <div className="room-carousal-info-container">
               <p className="room-carousal-card-info-header mb-2">Bedding</p>
               {roomItem.information.bedding.map((item, idx) => (
                 <p key={idx} className="room-carousal-card-info-points">
@@ -90,7 +90,7 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
             </div>
 
             {/* Amenities */}
-            <div className="flex-1 px-4 text-center flex flex-col space-y-1">
+            <div className="room-carousal-info-container">
               <p className="room-carousal-card-info-header mb-2">Amenities</p>
               {roomItem.information.amenities.map((item, idx) => (
                 <p key={idx} className="room-carousal-card-info-points">
@@ -100,7 +100,7 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
             </div>
 
             {/* Wellness */}
-            <div className="flex-1 px-4 text-center flex flex-col space-y-1">
+            <div className="room-carousal-info-container">
               <p className="room-carousal-card-info-header mb-2">Wellness</p>
               {roomItem.information.wellness.map((item, idx) => (
                 <p key={idx} className="room-carousal-card-info-points">

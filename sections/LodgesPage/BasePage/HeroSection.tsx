@@ -1,6 +1,7 @@
 import HotelLogo from "@/components/HotelLogo";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import { Lodge } from "@/public/assets/definitions";
+import AnimatedPulse from "@/utils/animations/AnimatedPulse";
 import AnimatedStagger from "@/utils/animations/AnimatedStagger";
 import AnimatedStaggerItem from "@/utils/animations/AnimatedStaggerItem";
 
@@ -14,10 +15,10 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 	return (
 		<section
 			id="lodges-hero"
-			className="flex flex-col mt-45 gap-10 scroll-mt-45">
+			className="flex flex-col items-center mt-45 gap-10 scroll-mt-45">
 			{/* Header and subtitle */}
-			<div className="flex flex-col items-center justify-between max-w-5xl mx-auto px-5">
-				<h1 className="w-md md:w-3xl">
+			<div className="flex flex-col items-center justify-between max-w-5xl">
+				<h1 className="w-sm md:w-2xl lg:3xl flex flex-col items-center">
 					<p className="font-normal md:text-7xl text-center leading-[138%]">
 						{lodge.name} <br /> Lodge{" "}
 					</p>
@@ -43,13 +44,13 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 					</div>
 				))}
 
-				<div className="flex-1 min-w-0 flex items-center justify-center">
+				<AnimatedPulse className="flex-1 min-w-0 flex items-center justify-center">
 					<HotelLogo
 						width={200}
 						height={200}
 						slug={lodge.slug}
 					/>
-				</div>
+				</AnimatedPulse>
 
 				{rightImages.map((img, index) => (
 					<div
@@ -87,13 +88,13 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 
 				{/* Middle row – centered logo */}
 				<div className="flex justify-center">
-					<div className="flex items-center justify-center w-[45vw] h-[30vh]">
+					<AnimatedPulse className="flex items-center justify-center w-[45vw] h-[30vh]">
 						<HotelLogo
 							width={200}
 							height={200}
 							slug={lodge.slug}
 						/>
-					</div>
+					</AnimatedPulse>
 				</div>
 
 				{/* Bottom row – last 2 images */}

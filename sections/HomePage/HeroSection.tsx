@@ -77,10 +77,10 @@ const HeroSection = () => {
 			{/* Content Section */}
 			
 				<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
-					<AnimatedSection>
+					<AnimatedSection className="flex flex-col items-center justify-center">
 						<h1>
 						
-						<p>The Himalayan</p>
+						<p className="py-2">The Himalayan</p>
 						<p className="text-xl md:text-2xl">
 							Where Journeys Become Experiences
 						</p>
