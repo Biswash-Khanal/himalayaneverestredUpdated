@@ -113,7 +113,7 @@ const NavBar = () => {
 			<div
 				className={`
     fixed inset-0 z-40
-    bg-theme/80
+    bg-theme/90
 	backdrop-blur-md 
     pt-20 text-background
     transition-all duration-500 ease-out

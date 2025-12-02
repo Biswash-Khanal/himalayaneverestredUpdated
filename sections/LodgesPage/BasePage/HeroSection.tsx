@@ -1,6 +1,8 @@
 import HotelLogo from "@/components/HotelLogo";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import { Lodge } from "@/public/assets/definitions";
+import AnimatedStagger from "@/utils/animations/AnimatedStagger";
+import AnimatedStaggerItem from "@/utils/animations/AnimatedStaggerItem";
 
 import Image from "next/image";
 import React from "react";

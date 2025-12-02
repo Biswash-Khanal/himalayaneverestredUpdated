@@ -7,6 +7,7 @@ import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/utils/ScrollToTop";
 import AnimatedSection from "@/utils/animations/AnimatedSection";
+import AnimatedPage from "@/utils/animations/AnimatedPage";
 
 // Font Declarations
 const tanTwinkle = localFont({
@@ -38,12 +39,13 @@ export default function RootLayout({
 			<SmoothScroll>
 				<body
 					className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
-					
+					<AnimatedPage>
 					<NavBar />
 
 					{children}
 
 					<Footer />
+					</AnimatedPage>
 					
 				</body>
 			</SmoothScroll>
