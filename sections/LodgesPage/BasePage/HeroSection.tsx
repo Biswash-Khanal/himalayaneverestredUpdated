@@ -29,7 +29,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 			</div>
 
 			{/* Desktop Layout */}
-			<div className="hidden md:flex w-screen">
+			<div className="hidden md:flex w-screen gap-2 px-2">
 				{leftImages.map((img, index) => (
 					<div
 						key={index}

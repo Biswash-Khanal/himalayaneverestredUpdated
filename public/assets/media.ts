@@ -2,12 +2,12 @@
 //==================== HOME PAGE HERO IMAGES ==================//
 //==============================================================//
 // Requires very high quality landscape images (6K+ recommended)
-import HeroImage1 from "@/public/images/HomePageExperiencesImages/1.webp";
-import HeroImage2 from "@/public/images/HomePageExperiencesImages/2.webp";
-import HeroImage3 from "@/public/images/HomePageExperiencesImages/3.webp";
-import HeroImage4 from "@/public/images/HomePageExperiencesImages/4.webp";
-import HeroImage5 from "@/public/images/HomePageExperiencesImages/5.webp";
-import HeroImage6 from "@/public/images/HomePageExperiencesImages/6.webp";
+import HeroImage1 from "@/public/images/HomePageHeroSectionImages/1.webp";
+import HeroImage2 from "@/public/images/HomePageHeroSectionImages/2.webp";
+import HeroImage3 from "@/public/images/HomePageHeroSectionImages/3.webp";
+import HeroImage4 from "@/public/images/HomePageHeroSectionImages/4.webp";
+import HeroImage5 from "@/public/images/HomePageHeroSectionImages/5.webp";
+import HeroImage6 from "@/public/images/HomePageHeroSectionImages/6.webp";
 
 export const HomePageHeroImages = [
 	HeroImage1,
