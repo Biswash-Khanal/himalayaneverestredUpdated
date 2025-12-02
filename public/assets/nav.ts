@@ -13,3 +13,7 @@ export const navLinks = [
 	},
 	{ name: "Contact", url: "#contact" },
 ];
+
+
+
+

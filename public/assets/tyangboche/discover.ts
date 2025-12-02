@@ -10,7 +10,7 @@ export const TyangbocheDiscover = [
           Known for its rich Sherpa Buddhist culture and the annual Mani Rimdu festival,
           Tyangboche is both a cultural and spiritual highlight of the Khumbu region.
         `,
-		image: TyangbocheImages.discover.TyangbocheDiscoverImage1,
+		image: TyangbocheImages.discover[0],
 	},
 	{
 		name: "Everest Viewpoint",
@@ -18,7 +18,7 @@ export const TyangbocheDiscover = [
           A breathtaking vantage point offering panoramic views of Mount Everest and surrounding peaks.
           Perfect for sunrise photography and quiet contemplation.
         `,
-		image: TyangbocheImages.discover.TyangbocheDiscoverImage2,
+		image: TyangbocheImages.discover[1],
 	},
 	{
 		name: "Sherpa Cultural Tour",
@@ -26,6 +26,6 @@ export const TyangbocheDiscover = [
           Immerse yourself in Sherpa traditions and lifestyle with guided cultural tours,
           exploring local villages, monasteries, and handicraft workshops.
         `,
-		image: TyangbocheImages.discover.TyangbocheDiscoverImage3,
+		image: TyangbocheImages.discover[2],
 	},
 ];

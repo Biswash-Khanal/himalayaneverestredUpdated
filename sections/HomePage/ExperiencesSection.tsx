@@ -4,7 +4,14 @@ import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 import { LodgesData } from "@/public/assets/data";
 
 
-// Merge experiences from all lodges
+
+
+const ExperiencesSection = () => {
+
+	
+
+
+	// Merge experiences from all lodges
 const Experiences = LodgesData.flatMap((lodge) => lodge.experiences);
 
 // Remove duplicates by name
@@ -12,11 +19,8 @@ const uniqueExperiences = Array.from(
 	new Map(Experiences.map((exp) => [exp.name, exp])).values()
 );
 
-console.log(uniqueExperiences);
 
-import React from "react";
 
-const ExperiencesSection = () => {
 	return (
 		<section
 			id="experiences"

@@ -8,7 +8,7 @@ export const PhakdingDiscover = [
 		  Surrounded by panoramic views of Everest, Ama Dablam, and other Himalayan peaks,
 		  it offers travelers a serene spiritual retreat along their journey.
 		`,
-		image: PhakdingImages.discover.PhakdingDiscoverImage1,
+		image: PhakdingImages.discover[0],
 	},
 	{
 		name: "River Trekking",
@@ -16,7 +16,7 @@ export const PhakdingDiscover = [
 		  Follow scenic river trails through lush landscapes, experiencing local flora, fauna,
 		  and peaceful picnic spots along the way.
 		`,
-		image: PhakdingImages.discover.PhakdingDiscoverImage2,
+		image: PhakdingImages.discover[1],
 	},
 	{
 		name: "Village Exploration",
@@ -24,6 +24,6 @@ export const PhakdingDiscover = [
 		  Wander through traditional Sherpa villages, visit local markets,
 		  and engage with the community to learn about everyday life in the Khumbu region.
 		`,
-		image: PhakdingImages.discover.PhakdingDiscoverImage3,
+		image: PhakdingImages.discover[2],
 	},
 ];

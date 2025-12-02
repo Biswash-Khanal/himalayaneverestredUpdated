@@ -3,26 +3,26 @@ import { TyangbocheImages } from "./images";
 export const TyangbocheExperiences = [
 	{
 		name: "Guided Hiking",
-		image: TyangbocheImages.experiences.TyangbocheExperienceImage1,
+		image: TyangbocheImages.experiences[0],
 	},
 	{
 		name: "Mountain Photography",
-		image: TyangbocheImages.experiences.TyangbocheExperienceImage2,
+		image: TyangbocheImages.experiences[1],
 	},
 	{
 		name: "Cultural Workshops",
-		image: TyangbocheImages.experiences.TyangbocheExperienceImage3,
+		image: TyangbocheImages.experiences[2],
 	},
 	{
 		name: "Wellness & Spa",
-		image: TyangbocheImages.experiences.TyangbocheExperienceImage4,
+		image: TyangbocheImages.experiences[3],
 	},
 	{
 		name: "Local Cuisine Tasting",
-		image: TyangbocheImages.experiences.TyangbocheExperienceImage5,
+		image: TyangbocheImages.experiences[4],
 	},
 	{
 		name: "Evening Bonfire",
-		image: TyangbocheImages.experiences.TyangbocheExperienceImage6,
+		image: TyangbocheImages.experiences[5],
 	},
 ];
