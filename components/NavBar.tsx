@@ -7,7 +7,8 @@ import { useLenis } from "lenis/react";
 import { LucideX, Menu, Phone } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import FullscreenMenuBg from "@/public/images/NavigationMenuBackgroundImage/1.webp";
+import { NavigationMenuBackgroundImage } from "@/public/assets/media";
+
 
 const NavBar = () => {
 	const [isShrunk, setIsShrunk] = useState(false);
@@ -105,7 +106,7 @@ const NavBar = () => {
 						transition={{ duration: 0.45, ease: "easeOut" }}
 						className="fixed w-dvw h-dvh inset-0 z-40"
 						style={{
-							backgroundImage: `url(${FullscreenMenuBg.src})`,
+							backgroundImage: `url(${NavigationMenuBackgroundImage[0]})`,
 							backgroundSize: "cover",
 							backgroundPosition: "center",
 						}}>

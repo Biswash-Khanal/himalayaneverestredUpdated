@@ -160,5 +160,9 @@ export const TyangbocheRoom3Images = [
 ];
 
 export const HomePageBackgroundImages = [
-	"/public/images/HomePageBackgroundImage/1.webp",
+	"/images/HomePageBackgroundImage/1.webp",
+];
+
+export const NavigationMenuBackgroundImage = [
+	"/images/NavigationMenuBackgroundImage",
 ];

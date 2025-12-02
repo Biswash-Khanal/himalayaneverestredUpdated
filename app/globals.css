@@ -114,12 +114,4 @@ h3 {
     @apply font-bold font-twinkle text-center uppercase justify-self-center cursor-pointer tracking-tight;
   }
 
-  .white-soft-fade {
-    background: linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.9) 0%,
-      rgba(255, 255, 255, 0.3) 40%,
-      rgba(255, 255, 255, 0.05) 100%
-    );
-  }
 }
