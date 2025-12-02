@@ -3,6 +3,8 @@
 import RoomCarousal from "@/components/RoomCarousel";
 import { LodgesData } from "@/public/assets/data";
 import { LodgePageProps } from "@/public/assets/definitions";
+import HeroSection from "@/sections/LodgesPage/AccomodationsPage/HeroSection";
+import RoomsSection from "@/sections/LodgesPage/AccomodationsPage/RoomsSection";
 
 const AccomodationsLodgeSpecificPage = async ({ params }: LodgePageProps) => {
 	const { slug } = await params;
@@ -15,13 +17,10 @@ const AccomodationsLodgeSpecificPage = async ({ params }: LodgePageProps) => {
 	}
 
 	return (
-		<div>
-			{lodge.rooms.map((item, index) => (
-				<div key={index}>
-					<RoomCarousal roomItem={item} />
-				</div>
-			))}
-		</div>
+		<>
+			<HeroSection lodge={lodge} />
+			<RoomsSection lodge={lodge} />
+		</>
 	);
 };
 
