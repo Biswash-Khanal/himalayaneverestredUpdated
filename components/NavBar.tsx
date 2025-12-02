@@ -7,7 +7,7 @@ import { useLenis } from "lenis/react";
 import { LucideX, Menu, Phone } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import FullscreenMenuBg from "@/public/images/NavigationMenuBackgroundImage/1.webp"; // <-- Add your image
+import FullscreenMenuBg from "@/public/images/NavigationMenuBackgroundImage/1.webp";
 
 const NavBar = () => {
 	const [isShrunk, setIsShrunk] = useState(false);
@@ -95,26 +95,25 @@ const NavBar = () => {
 				</div>
 			</nav>
 
-{/* FULLSCREEN MENU OVERLAY */}
-<AnimatePresence>
-  {menuOpen && (
-    <motion.div
-      initial={{ opacity: 0, y: -40 }}
-      animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, y: -40 }}
-      transition={{ duration: 0.45, ease: "easeOut" }}
-      className="fixed w-dvw h-dvh inset-0 z-40"
-      style={{
-        backgroundImage: `url(${FullscreenMenuBg.src})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
-    >
-      <div className="absolute inset-0 bg-theme/80" />
+			{/* FULLSCREEN MENU OVERLAY */}
+			<AnimatePresence>
+				{menuOpen && (
+					<motion.div
+						initial={{ opacity: 0, y: -40 }}
+						animate={{ opacity: 1, y: 0 }}
+						exit={{ opacity: 0, y: -40 }}
+						transition={{ duration: 0.45, ease: "easeOut" }}
+						className="fixed w-dvw h-dvh inset-0 z-40"
+						style={{
+							backgroundImage: `url(${FullscreenMenuBg.src})`,
+							backgroundSize: "cover",
+							backgroundPosition: "center",
+						}}>
+						<div className="absolute inset-0 bg-theme/80" />
 
-      {/* MENU CONTENT */}
-      <motion.div
-        className="
+						{/* MENU CONTENT */}
+						<motion.div
+							className="
           relative w-dvw h-dvh mt-20 
           flex flex-col lg:flex-row
           lg:justify-around 
@@ -124,88 +123,89 @@ const NavBar = () => {
           text-2xl lg:text-3xl xl:text-4xl
           leading-10 tracking-widest font-light text-white
         "
-        variants={{
-          hidden: { opacity: 0 },
-          show: {
-            opacity: 1,
-            transition: { staggerChildren: 0.15 },
-          },
-        }}
-        initial="hidden"
-        animate="show"
-      >
-        {navLinks.map((item) => (
-          <motion.div
-            key={item.name}
-            variants={{
-              hidden: { opacity: 0, y: 20 },
-              show: { opacity: 1, y: 0 },
-            }}
-            transition={{ duration: 0.4 }}
-            className="flex flex-col items-start w-full lg:w-auto"
-          >
-            {/* MAIN NAME */}
-            <Link
-              href={item.url}
-              onClick={() => setMenuOpen(false)}
-              className="
+							variants={{
+								hidden: { opacity: 0 },
+								show: {
+									opacity: 1,
+									transition: { staggerChildren: 0.15 },
+								},
+							}}
+							initial="hidden"
+							animate="show">
+							{navLinks.map((item) => (
+								<motion.div
+									key={item.name}
+									variants={{
+										hidden: { opacity: 0, y: 20 },
+										show: { opacity: 1, y: 0 },
+									}}
+									transition={{ duration: 0.4 }}
+									className="flex flex-col items-start w-full lg:w-auto">
+									{/* MAIN NAME */}
+									<Link
+										href={item.url}
+										onClick={() => setMenuOpen(false)}
+										className="
                 relative group 
                 text-4xl
                 inline-block cursor-pointer 
                 transition-transform duration-200
-              "
-            >
-              {item.name}
-              <span className="absolute left-0 -bottom-1 h-0.5 bg-white w-0 group-hover:w-full transition-all duration-300" />
-            </Link>
+              ">
+										{item.name}
+										<span className="absolute left-0 -bottom-1 h-0.5 bg-white w-0 group-hover:w-full transition-all duration-300" />
+									</Link>
 
-            {/* SUBTITLES */}
-{item.subtitles && (
-  <div
-    className="
+									{/* SUBTITLES */}
+									{item.subtitles && (
+										<div
+											className="
       flex flex-col
       gap-1
       mt-2
       font-extralight tracking-wider
       w-full
-    "
-  >
-    {item.subtitles.map((subtitle, i) => (
-      <div key={i} className="flex items-center">
-
-        <Link
-          href={subtitle.link}
-          onClick={() => setMenuOpen(false)}
-          className="
+    ">
+											{item.subtitles.map(
+												(subtitle, i) => (
+													<div
+														key={i}
+														className="flex items-center">
+														<Link
+															href={subtitle.link}
+															onClick={() =>
+																setMenuOpen(
+																	false
+																)
+															}
+															className="
             relative group 
             text-lg 
             inline-block cursor-pointer
             transition-transform duration-200
-          "
-        >
-          {subtitle.name}
-          <span className="absolute left-0 -bottom-1 h-px bg-white w-0 group-hover:w-full transition-all duration-300" />
-        </Link>
-      </div>
-    ))}
-  </div>
-)}
+          ">
+															{subtitle.name}
+															<span className="absolute left-0 -bottom-1 h-px bg-white w-0 group-hover:w-full transition-all duration-300" />
+														</Link>
+													</div>
+												)
+											)}
+										</div>
+									)}
+								</motion.div>
+							))}
 
-          </motion.div>
-        ))}
-
-        {/* ⭐ MOBILE-ONLY ENQUIRE BUTTON ⭐ */}
-        <motion.div
-          variants={{
-            hidden: { opacity: 0, y: 20 },
-            show: { opacity: 1, y: 0 },
-          }}
-          transition={{ duration: 0.4 }}
-          className="block lg:hidden mt-5"
-        >
-          <Link href="/contact" onClick={() => setMenuOpen(false)}>
-            <button
-              className="
+							<motion.div
+								variants={{
+									hidden: { opacity: 0, y: 20 },
+									show: { opacity: 1, y: 0 },
+								}}
+								transition={{ duration: 0.4 }}
+								className="block lg:hidden mt-5">
+								<Link
+									href="/contact"
+									onClick={() => setMenuOpen(false)}>
+									<button
+										className="
                 px-6 py-3 
                 text-lg font-light 
                 bg-white text-theme 
@@ -213,21 +213,15 @@ const NavBar = () => {
                 tracking-wider
                 hover:bg-white/80 
                 transition-all duration-300
-              "
-            >
-              Enquire
-            </button>
-          </Link>
-        </motion.div>
-
-      </motion.div>
-    </motion.div>
-  )}
-</AnimatePresence>
-
-
-
-
+              ">
+										Enquire
+									</button>
+								</Link>
+							</motion.div>
+						</motion.div>
+					</motion.div>
+				)}
+			</AnimatePresence>
 		</>
 	);
 };
