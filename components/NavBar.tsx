@@ -1,100 +1,119 @@
 "use client";
 import { motion, AnimatePresence } from "framer-motion";
-
+import { usePathname } from "next/navigation"; // to detect homepage
 import { navLinks } from "@/public/assets/nav";
 import { useLenis } from "lenis/react";
-
 import { LucideX, Menu, Phone } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { NavigationMenuBackgroundImage } from "@/public/assets/media";
 
-
 const NavBar = () => {
-	const [isShrunk, setIsShrunk] = useState(false);
-	const [menuOpen, setMenuOpen] = useState(false);
-	const lenis = useLenis();
+  const pathname = usePathname();
+  const isHome = pathname === "/"; // only run animation on homepage
 
-	// Shrink navbar on scroll
-	useEffect(() => {
-		const handleScroll = () => setIsShrunk(window.scrollY > 20);
-		handleScroll();
-		window.addEventListener("scroll", handleScroll);
-		return () => window.removeEventListener("scroll", handleScroll);
-	}, []);
+  const [isShrunk, setIsShrunk] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const lenis = useLenis();
 
-	// Lock scroll when menu is open
-	useEffect(() => {
-		if (menuOpen) {
-			lenis?.stop();
-		} else {
-			lenis?.start();
-		}
-	}, [menuOpen, lenis]);
+  const [logoLoaded, setLogoLoaded] = useState(false); // to control animation end
 
-	const shrinkNav = isShrunk || menuOpen;
+  useEffect(() => {
+    const handleScroll = () => setIsShrunk(window.scrollY > 20);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
-	return (
-		<>
-			{/* NAVBAR */}
-			<nav
-				className={`fixed top-0 left-0 w-full z-50 grid grid-cols-3 px-5 transition-all duration-500 ${
-					shrinkNav
-						? `py-2 ${menuOpen ? "bg-transparent" : "bg-theme"}`
-						: "py-10 bg-transparent"
-				}`}>
-				{/* Hamburger / X */}
-				<div className="flex items-center justify-self-start px-4">
-					{!menuOpen ? (
-						<Menu
-							onClick={() => setMenuOpen(true)}
-							className={`w-7 h-7 md:w-8 md:h-8 stroke-[1.5] cursor-pointer hover:scale-110 transition-transform duration-500 ${
-								shrinkNav ? "text-background" : "text-theme"
-							}`}
-						/>
-					) : (
-						<LucideX
-							onClick={() => setMenuOpen(false)}
-							className={`w-7 h-7 md:w-8 md:h-8 stroke-[1.5] cursor-pointer hover:scale-110 transition-transform duration-500 ${
-								shrinkNav ? "text-background" : "text-theme"
-							}`}
-						/>
-					)}
-				</div>
+  useEffect(() => {
+    if (menuOpen) lenis?.stop();
+    else lenis?.start();
+  }, [menuOpen, lenis]);
 
-				{/* Logo */}
-				<Link
-					href={"/"}
-					className={`title-text font-twinkle uppercase cursor-pointer text-center transition-all hover:scale-110 duration-500 ${
-						shrinkNav
-							? "text-sm md:text-xl text-background"
-							: "text-xl md:text-2xl text-theme"
-					}`}>
-					<p>The</p>
-					<p>Himalayan</p>
-				</Link>
+  const shrinkNav = isShrunk || menuOpen;
 
-				{/* Right Section */}
-				<div className="flex items-center justify-self-end gap-3 px-4">
-					<Phone
-						className={`w-6 h-6 stroke-[1.5] hover:scale-110 transition-all duration-500 cursor-pointer ${
-							shrinkNav
-								? "text-background hover:text-background/70"
-								: "text-theme hover:text-theme/70"
-						}`}
-					/>
-					<Link href={"/contact"}>
-						<button
-							className={`hidden lg:block px-4 py-2 text-sm font-light hover:scale-110 transition-all duration-500 cursor-pointer ${
-								shrinkNav
-									? "bg-background text-theme hover:bg-background/80"
-									: "bg-theme text-white hover:bg-theme/80"
-							}`}>
-							Enquire
-						</button>
-					</Link>
-				</div>
-			</nav>
+  return (
+    <>
+      {/* NAVBAR */}
+      <nav
+        className={`fixed top-0 left-0 w-full z-50 grid grid-cols-3 px-5 transition-all duration-500 ${
+          shrinkNav ? `py-2 ${menuOpen ? "bg-transparent" : "bg-theme"}` : "py-10 bg-transparent"
+        }`}
+      >
+        {/* Hamburger / X */}
+        <div className="flex items-center justify-self-start px-4">
+          {!menuOpen ? (
+            <Menu
+              onClick={() => setMenuOpen(true)}
+              className={`w-7 h-7 md:w-8 md:h-8 stroke-[1.5] cursor-pointer hover:scale-110 transition-transform duration-500 ${
+                shrinkNav ? "text-background" : "text-theme"
+              }`}
+            />
+          ) : (
+            <LucideX
+              onClick={() => setMenuOpen(false)}
+              className={`w-7 h-7 md:w-8 md:h-8 stroke-[1.5] cursor-pointer hover:scale-110 transition-transform duration-500 ${
+                shrinkNav ? "text-background" : "text-theme"
+              }`}
+            />
+          )}
+        </div>
+
+        {/* Logo */}
+        <div className="relative flex justify-center">
+          <AnimatePresence>
+            {isHome && !logoLoaded && (
+<motion.div
+  initial={{ scale: 5, y: "50vh", opacity: 0 }}
+  animate={{ scale: 1, y: 0, opacity: 1 }}
+  exit={{ opacity: 0 }}
+  transition={{ duration: 1.5, ease: "easeOut" }}
+  className="absolute top-0 left-1/2 transform -translate-x-1/2 z-50"
+  onAnimationComplete={() => setLogoLoaded(true)}
+>
+  <p className="title-text font-twinkle uppercase text-xl md:text-2xl text-background">
+    The Himalayan
+  </p>
+</motion.div>
+
+            )}
+          </AnimatePresence>
+
+          {/* Navbar Logo */}
+          <motion.div
+            initial={isHome && !logoLoaded ? { opacity: 0 } : {}}
+            animate={{ opacity: 1 }}
+            transition={{ delay: isHome && !logoLoaded ? 1.5 : 0, duration: 0 }}
+            className={`title-text font-twinkle uppercase cursor-pointer text-center transition-all hover:scale-110 duration-500 ${
+              shrinkNav ? "text-sm md:text-xl text-background" : "text-xl md:text-2xl text-theme"
+            }`}
+          >
+            <p>The</p>
+            <p>Himalayan</p>
+          </motion.div>
+        </div>
+
+        {/* Right Section */}
+        <div className="flex items-center justify-self-end gap-3 px-4">
+          <Phone
+            className={`w-6 h-6 stroke-[1.5] hover:scale-110 transition-all duration-500 cursor-pointer ${
+              shrinkNav ? "text-background hover:text-background/70" : "text-theme hover:text-theme/70"
+            }`}
+          />
+          <Link href={"/contact"}>
+            <button
+              className={`hidden lg:block px-4 py-2 text-sm font-light hover:scale-110 transition-all duration-500 cursor-pointer ${
+                shrinkNav ? "bg-background text-theme hover:bg-background/80" : "bg-theme text-white hover:bg-theme/80"
+              }`}
+            >
+              Enquire
+            </button>
+          </Link>
+        </div>
+      </nav>
+
+
+
 
 			{/* FULLSCREEN MENU OVERLAY */}
 			<AnimatePresence>
