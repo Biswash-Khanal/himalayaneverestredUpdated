@@ -6,7 +6,6 @@ import localFont from "next/font/local";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/utils/ScrollToTop";
-import AnimatedSection from "@/utils/animations/AnimatedSection";
 import AnimatedPage from "@/utils/animations/AnimatedPage";
 
 // Font Declarations

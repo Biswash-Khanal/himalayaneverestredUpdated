@@ -2,9 +2,6 @@ import HotelLogo from "@/components/HotelLogo";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import { Lodge } from "@/public/assets/definitions";
 import AnimatedPulse from "@/utils/animations/AnimatedPulse";
-import AnimatedStagger from "@/utils/animations/AnimatedStagger";
-import AnimatedStaggerItem from "@/utils/animations/AnimatedStaggerItem";
-
 import Image from "next/image";
 import React from "react";
 
@@ -39,7 +36,8 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 							alt={`image for ${lodge.name} lodge`}
 							fill
 							className="object-cover"
-							sizes="33vw"
+							sizes="60vw"
+							priority
 						/>
 					</div>
 				))}
@@ -61,7 +59,8 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 							alt={`image for ${lodge.name} lodge`}
 							fill
 							className="object-cover"
-							sizes="33vw"
+							sizes="60vw"
+							priority
 						/>
 					</div>
 				))}
@@ -114,7 +113,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 					))}
 				</div>
 			</div>
-				<SectionDividerLine />
+			<SectionDividerLine />
 		</section>
 	);
 };

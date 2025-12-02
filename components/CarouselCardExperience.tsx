@@ -1,4 +1,3 @@
-
 import { Experience } from "@/public/assets/definitions";
 import Image from "next/image";
 
@@ -14,17 +13,17 @@ const CarouselCardExperience = ({ image, name }: Experience) => {
 			{/* IMAGE */}
 			<Image
 				src={image}
-				sizes="100dvw"
-				alt={`Photo showing ${name}`}
+				alt={`Photo showing ${name} experience`}
 				fill
+        priority
 				className="
-          object-cover object-center
-          transition-all duration-500 
-          group-hover:scale-110 group-hover:brightness-110
-        "
+    object-cover object-center
+    transition-all duration-500 
+    group-hover:scale-110 group-hover:brightness-110
+  "
+				sizes="(max-width: 768px) 100vw, 50vw"
 			/>
 
-		
 			<div
 				className="
     absolute inset-0
@@ -35,7 +34,6 @@ const CarouselCardExperience = ({ image, name }: Experience) => {
   "
 			/>
 
-			
 			<p
 				className="
           absolute top-1/2 left-1/2

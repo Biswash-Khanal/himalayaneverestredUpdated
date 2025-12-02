@@ -1,6 +1,6 @@
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 
-const CarouselCardRoom = ({ image }: { image: StaticImageData }) => {
+const CarouselCardRoom = ({ image }: { image: string }) => {
 	return (
 		<div className="group relative w-full h-full select-none overflow-hidden">
 			<div className="w-full h-[80%] relative">
@@ -9,6 +9,7 @@ const CarouselCardRoom = ({ image }: { image: StaticImageData }) => {
 					alt="Room Image"
 					sizes="100dvw"
 					fill
+					priority
 					className="object-cover object-center"
 				/>
 			</div>

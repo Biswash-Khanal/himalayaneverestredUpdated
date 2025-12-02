@@ -9,6 +9,7 @@ const CarouselCardDiscover = ({ image, name, description }: DiscoverItem) => {
         src={image}
         alt={`Photo showing ${name}`}
         fill
+        priority
         sizes="100dvw"
         className="object-cover brightness-110 object-center transition-transform duration-500 group-hover:scale-110"
       />

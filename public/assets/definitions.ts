@@ -1,5 +1,4 @@
 import { LucideIcon } from "lucide-react";
-import { StaticImageData } from "next/image";
 
 export interface LodgePageProps {
 	params: Promise<{ slug: string }>;
@@ -15,13 +14,13 @@ export interface WellnessFeature {
 export interface DiscoverItem {
 	name: string;
 	description: string;
-	image: StaticImageData; // or StaticImageData if using Next.js Image import type
+	image: string; // or StaticImageData if using Next.js Image import type
 }
 
 // Each experience offered by a lodge
 export interface Experience {
 	name: string;
-	image: StaticImageData; // or StaticImageData
+	image: string; // or StaticImageData
 }
 
 export interface RoomInformation {
@@ -35,7 +34,7 @@ export interface Room {
 	slug: string;
 	name: string;
 	description: string | null;
-	images: StaticImageData[];
+	images: string[];
 	information: RoomInformation;
 }
 
@@ -44,13 +43,13 @@ export interface Lodge {
 	name: string;
 	slug: string;
 	url: string;
-	baseImage: StaticImageData; // or StaticImageData
-	heroImages: StaticImageData[]; // or StaticImageData[]
+	baseImage: string; // or StaticImageData
+	heroImages: string[]; // or StaticImageData[]
 	description: string;
 	wellness: WellnessFeature[];
 	discover: DiscoverItem[];
 	experiences: Experience[];
-	rooms:Room[]
+	rooms: Room[];
 }
 
 // Nav link structure

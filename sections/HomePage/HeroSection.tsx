@@ -32,10 +32,11 @@ const HeroSection = () => {
 					<Image
 						key={i}
 						src={img}
+						
 						alt="Hero"
 						priority={i === 0}
 						loading={i === 0 ? "eager" : "lazy"}
-						placeholder="blur"
+						
 						fill
 						className={`
               object-cover object-center absolute inset-0

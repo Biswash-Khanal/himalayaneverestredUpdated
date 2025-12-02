@@ -1,10 +1,9 @@
-import Image, { StaticImageData } from "next/image";
-import React from "react";
+import Image from "next/image";
 
 const HeroSection = ({
 	ContactPageImages,
 }: {
-	ContactPageImages: StaticImageData[];
+	ContactPageImages: string[];
 }) => {
 	return (
 		<section className="flex flex-col mt-45  ">

@@ -18,10 +18,7 @@ const OurLodgesSection = () => {
 				{LodgesData.map((lodge) => (
 					<LodgeCard
 						key={lodge.slug}
-						name={lodge.name}
-						description={lodge.description}
-						image={lodge.baseImage}
-						url={lodge.url}
+						lodge={lodge}
 					/>
 				))}
 			</div>
