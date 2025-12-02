@@ -2,6 +2,7 @@
 
 import SectionDividerLine from "@/components/SectionDividerLine";
 import { HomePageHeroImages } from "@/public/assets/media";
+import AnimatedSection from "@/utils/animations/AnimatedSection";
 
 import Image from "next/image";
 import { useState } from "react";
@@ -24,8 +25,7 @@ const HeroSection = () => {
 	return (
 		<section
 			id="hero"
-			className="w-dvw flex flex-col select-none "
-			>
+			className="w-dvw flex flex-col select-none ">
 			<div className="h-dvh w-full relative overflow-hidden">
 				{/* Crossfade Images */}
 				{HomePageHeroImages.map((img, i) => (
@@ -75,23 +75,30 @@ const HeroSection = () => {
 			</div>
 
 			{/* Content Section */}
-			<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
-				<h1>
-					<p>The Himalayan</p>
-					<p className="text-xl md:text-2xl">
-						Where Journeys Become Experiences
+			
+				<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
+					<AnimatedSection>
+						<h1>
+						
+						<p>The Himalayan</p>
+						<p className="text-xl md:text-2xl">
+							Where Journeys Become Experiences
+						</p>
+						
+					</h1>
+					<p className="text-center text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
+						<b>The Himalayan</b> invites you into a quieter world —{" "}
+						<b>two lodges</b> tucked along the Everest trails, where
+						comfort meets the wild. Peaks rise like ancient
+						guardians, forests breathe around you, and every window
+						opens to a view that feels almost unreal. Inside,
+						warmth, stillness, and gentle care create a refuge made
+						for rest, reflection, and awe.
 					</p>
-				</h1>
-				<p className="text-center text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
-					<b>The Himalayan</b> invites you into a quieter world —{" "}
-					<b>two lodges</b> tucked along the Everest trails, where
-					comfort meets the wild. Peaks rise like ancient guardians,
-					forests breathe around you, and every window opens to a view
-					that feels almost unreal. Inside, warmth, stillness, and
-					gentle care create a refuge made for rest, reflection, and
-					awe.
-				</p>
-			</div>
+					</AnimatedSection>
+					
+				</div>
+			
 			<SectionDividerLine />
 		</section>
 	);

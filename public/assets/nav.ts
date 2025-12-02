@@ -8,7 +8,7 @@ export const navLinks = [
 			{ name: "Discover", link: "/lodges/tyangboche#lodges-discover" },
 			{ name: "Wellness", link: "/lodges/tyangboche#lodges-wellness" },
 		],
-		url: "/lodges/tyangboche#lodges-hero",
+		url: "/lodges/tyangboche",
 	},
 	{
 		name: "Phakding Lodge",
@@ -17,7 +17,7 @@ export const navLinks = [
 			{ name: "Discover", link: "/lodges/phakding#lodges-discover" },
 			{ name: "Wellness", link: "/lodges/phakding#lodges-wellness" },
 		],
-		url: "/lodges/phakding#lodges-hero",
+		url: "/lodges/phakding",
 	},
 	{ name: "Contact", url: "/contact" },
 ];

@@ -4,10 +4,8 @@ import DiscoverSection from "@/sections/LodgesPage/BasePage/DiscoverSection";
 import ExperiencesSection from "@/sections/LodgesPage/BasePage/ExperiencesSection";
 import HeroSection from "@/sections/LodgesPage/BasePage/HeroSection";
 import WellnessSection from "@/sections/LodgesPage/BasePage/WellnessSection";
-
-
-
-
+import AnimatedPage from "@/utils/animations/AnimatedPage";
+import AnimatedSection from "@/utils/animations/AnimatedSection";
 
 const LodgeSpecificPage = async ({ params }: LodgePageProps) => {
 	const { slug } = await params;
@@ -20,13 +18,20 @@ const LodgeSpecificPage = async ({ params }: LodgePageProps) => {
 	}
 
 	return (
-		<>
-			
-			<HeroSection lodge={lodge} />
-			<WellnessSection lodge={lodge} />
-			<DiscoverSection lodge={lodge} />
-			<ExperiencesSection lodge={lodge} />
-		</>
+		<AnimatedPage duration={0.8}>
+			<AnimatedSection delay={0}>
+				<HeroSection lodge={lodge} />
+			</AnimatedSection>
+			<AnimatedSection>
+				<WellnessSection lodge={lodge} />
+			</AnimatedSection>
+			<AnimatedSection>
+				<DiscoverSection lodge={lodge} />
+			</AnimatedSection>
+			<AnimatedSection>
+				<ExperiencesSection lodge={lodge} />
+			</AnimatedSection>
+		</AnimatedPage>
 	);
 };
 
