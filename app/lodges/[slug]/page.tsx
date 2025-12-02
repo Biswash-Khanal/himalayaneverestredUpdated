@@ -5,7 +5,7 @@ import ExperiencesSection from "@/sections/LodgesPage/BasePage/ExperiencesSectio
 import HeroSection from "@/sections/LodgesPage/BasePage/HeroSection";
 import WellnessSection from "@/sections/LodgesPage/BasePage/WellnessSection";
 
-import ScrollToTop from "@/utils/ScrollToTop";
+
 
 
 
@@ -21,7 +21,7 @@ const LodgeSpecificPage = async ({ params }: LodgePageProps) => {
 
 	return (
 		<>
-			{/* <ScrollToTop /> */}
+			
 			<HeroSection lodge={lodge} />
 			<WellnessSection lodge={lodge} />
 			<DiscoverSection lodge={lodge} />

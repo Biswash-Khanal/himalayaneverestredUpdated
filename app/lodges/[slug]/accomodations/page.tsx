@@ -1,6 +1,6 @@
 //dynamic accomodations page
 
-import RoomCarousal from "@/components/RoomCarousel";
+
 import { LodgesData } from "@/public/assets/data";
 import { LodgePageProps } from "@/public/assets/definitions";
 import HeroSection from "@/sections/LodgesPage/AccomodationsPage/HeroSection";
@@ -18,6 +18,7 @@ const AccomodationsLodgeSpecificPage = async ({ params }: LodgePageProps) => {
 
 	return (
 		<>
+			
 			<HeroSection lodge={lodge} />
 			<RoomsSection lodge={lodge} />
 		</>
