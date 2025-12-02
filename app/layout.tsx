@@ -38,7 +38,9 @@ export default function RootLayout({
 				<body
 					className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
 					<NavBar />
+
 					{children}
+
 					<Footer />
 				</body>
 			</SmoothScroll>

@@ -54,9 +54,8 @@ body {
 	scroll-behavior: smooth;
 }
 
-
 *::-webkit-scrollbar {
-	width: 5px;
+	width: 0px;
 }
 
 *::-webkit-scrollbar-track {

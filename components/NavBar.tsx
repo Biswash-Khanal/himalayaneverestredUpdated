@@ -1,6 +1,8 @@
 "use client";
 
 import { navLinks } from "@/public/assets/nav";
+import { useLenis } from "lenis/react";
+
 import { LucideX, Menu, Phone } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -8,6 +10,7 @@ import { useEffect, useState } from "react";
 const NavBar = () => {
 	const [isShrunk, setIsShrunk] = useState(false);
 	const [menuOpen, setMenuOpen] = useState(false);
+	const lenis = useLenis();
 
 	// Shrink navbar on scroll
 	useEffect(() => {
@@ -19,19 +22,12 @@ const NavBar = () => {
 
 	// Lock scroll when menu is open
 	useEffect(() => {
-if (menuOpen) {
-    document.documentElement.style.overflow = "hidden"; // html
-    document.body.style.overflow = "hidden";            // body
-  } else {
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
-  }
-
-  return () => {
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
-  };
-	}, [menuOpen]);
+		if (menuOpen) {
+			lenis?.stop();
+		} else {
+			lenis?.start();
+		}
+	}, [menuOpen, lenis]);
 
 	const shrinkNav = isShrunk || menuOpen;
 
