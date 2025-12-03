@@ -1,5 +1,8 @@
+import HotelLogoRound from "@/components/HotelLogoRound";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
+import { InstagramIcon } from "lucide-react";
+import Link from "next/link";
 import React from "react";
 
 const GallerySection = () => {
@@ -7,9 +10,31 @@ const GallerySection = () => {
 		<section
 			id="instagram"
 			className="w-full flex flex-col mt-20 gap-10 ">
-			<div className="max-w-7xl mx-auto flex flex-col gap-3">
-				<h2 className="">Gallery</h2>
-				<SectionHeaderUnderline />
+			{/* Flex row below the image */}
+			<div className="flex flex-col lg:flex-row items-center justify-center gap-6 px-6">
+				{/* Logo */}
+				<HotelLogoRound
+					width={150}
+					height={150}
+				/>
+
+				{/* Instagram handle */}
+				<span className="text-lg lg:text-xl font-light">
+					thehimalayan.luxurylodges
+				</span>
+
+				{/* Follow button */}
+				<Link
+					href="https://www.instagram.com/#"
+					target="_blank"
+					rel="noopener noreferrer">
+					<button className="flex items-center gap-2 px-4 py-2 bg-theme rounded-md hover:bg-theme/80 transition-colors duration-300">
+						<InstagramIcon className="text-background w-5 h-5 cursor-pointer" />
+						<span className="text-background font-medium">
+							Follow
+						</span>
+					</button>
+				</Link>
 			</div>
 
 			<div>
