@@ -1,4 +1,11 @@
 @import "tailwindcss";
+@layer base {
+  html,
+  :host {
+    -webkit-text-size-adjust: 100%; /* older Safari/iOS */
+    text-size-adjust: 100%;         /* modern browsers */
+  }
+}
 
 /* ============================================================ */
 /* ===================== LENIS SCROLL ======================== */

@@ -15,13 +15,29 @@ export const termsContent = [
     unless stated otherwise. Unauthorized use is prohibited.`,
 	},
 	{
-		title: "Limitation of Liability",
-		body: `We are not responsible for any direct or indirect damages that may occur from using this website. 
-    Use the website at your own risk.`,
+		title: "Reservations",
+		body: `All reservations must be confirmed with valid identification and payment details. Early bookings are encouraged to secure availability.`,
+	},
+	{
+		title: "Cancellations",
+		body: `Late cancellations or no-shows may incur charges.`,
+	},
+	{
+		title: "Liability",
+		body: `While we take utmost care to ensure your safety,
+         The Himalayan is not responsible for loss of belongings, injuries, or delays due to natural conditions on the Everest Trail.`,
+	},
+	{
+		title: "Guest Responsibilities",
+		body: `Guests are expected to respect the property, staff, and local culture. Any damage caused will be charged to the guest’s account.`,
 	},
 	{
 		title: "Changes to Terms",
 		body: `We reserve the right to modify or replace these terms at any time. Continued use of the website 
     after changes implies acceptance of the updated terms.`,
+	},
+	{
+		title: "Confirmation",
+		body: `By confirming your booking, you agree to abide by these Terms and Conditions.`,
 	},
 ];

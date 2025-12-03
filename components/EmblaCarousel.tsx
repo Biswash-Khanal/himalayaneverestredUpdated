@@ -7,7 +7,7 @@ import { useCallback } from "react";
 import { CircleArrowLeft, CircleArrowRight } from "lucide-react";
 import { Experience } from "@/public/assets/definitions";
 
-const EmblaCarousel = ({ imageArray }:{imageArray:Experience[]} ) => {
+const EmblaCarousel = ({ imageArray }: { imageArray: Experience[] }) => {
 	const [emblaRef, emblaApi] = useEmblaCarousel(
 		{ loop: true, align: "start" },
 		[Autoplay()]
@@ -38,11 +38,13 @@ const EmblaCarousel = ({ imageArray }:{imageArray:Experience[]} ) => {
 				</div>
 			</div>
 			<button
+				title="previous slide button"
 				className="embla__prev absolute top-1/2 -translate-y-1/2 left-1 cursor-pointer"
 				onClick={scrollPrev}>
 				<CircleArrowLeft className="stroke-1 text-background/70 hover:text-background w-10 h-10" />
 			</button>
 			<button
+				title="next slide button"
 				className="embla__next absolute top-1/2 -translate-y-1/2 right-1 cursor-pointer"
 				onClick={scrollNext}>
 				<CircleArrowRight className="stroke-1 text-background/70 hover:text-background w-10 h-10" />

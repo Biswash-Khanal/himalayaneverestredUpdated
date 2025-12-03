@@ -16,11 +16,12 @@ const WellnessSection = ({ lodge }: { lodge: Lodge }) => {
 				<SectionHeaderUnderline />
 			</div>
 
-			<AnimatedStagger className="grid grid-cols-2 md:grid-cols-4 mx-auto gap-10 md:gap-15 max-w-[80dvw] md:max-w-[60dvw]">
+			<AnimatedStagger className=" flex flex-wrap justify-center gap-x-5 max-w-lg md:max-w-4xl  md:gap-15  mx-auto">
 				{lodge.wellness.map((item, index) => (
 					<AnimatedStaggerItem
 						key={index}
-						className="flex flex-col items-center text-center gap-5 whitespace-pre-line">
+						className=" min-w-[175] min-h-[175]  flex flex-col items-center text-center gap-5 whitespace-pre-line 
+                 ">
 						<item.icon className="w-15 h-15 stroke-[0.7] text-theme/80" />
 						{item.name}
 					</AnimatedStaggerItem>

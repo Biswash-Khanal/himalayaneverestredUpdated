@@ -42,7 +42,7 @@ const GallerySection = () => {
 					src="https://elfsightcdn.com/platform.js"
 					async></script>
 				<div
-					className="elfsight-app-60d7232e-d0f5-4bcf-bf4e-efb66f4857dd px-10"
+					className="elfsight-app-60d7232e-d0f5-4bcf-bf4e-efb66f4857dd px-20"
 					data-elfsight-app-lazy></div>
 			</div>
 
