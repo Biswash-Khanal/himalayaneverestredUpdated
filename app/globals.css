@@ -32,6 +32,10 @@ html.lenis body {
 	--foreground: #000000;
 	--theme: #692b3a;
 }
+::selection {
+  background-color: rgba(105, 43, 58, 0.5); /* Highlight background */
+  color: var(--color-foreground);           /* Highlighted text color */
+}
 
 @theme inline {
 	/* Setup the Colors */

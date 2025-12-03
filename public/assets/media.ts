@@ -164,5 +164,5 @@ export const HomePageBackgroundImages = [
 ];
 
 export const NavigationMenuBackgroundImage = [
-	"/images/NavigationMenuBackgroundImage",
+	"/images/NavigationMenuBackgroundImage/1.webp",
 ];

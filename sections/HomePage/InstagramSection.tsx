@@ -42,7 +42,7 @@ const InstagramSection = () => {
           rel="noopener noreferrer"
         >
           <button className="flex items-center gap-2 px-4 py-2 bg-theme rounded-md hover:bg-theme/80 transition-colors duration-300">
-            <InstagramIcon className="text-background w-5 h-5" />
+            <InstagramIcon className="text-background w-5 h-5 cursor-pointer" />
             <span className="text-background font-medium">Follow</span>
           </button>
         </Link>
