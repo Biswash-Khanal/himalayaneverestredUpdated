@@ -8,17 +8,17 @@ const Footer = () => {
 				{/* Top Links */}
 				<nav className="flex flex-col items-center gap-1 py-3 text-sm font-extralight px-6 md:flex-row md:justify-around">
 					<Link
-						href="#"
+						href="/english/termsandconditions"
 						className="hover:underline transition-all duration-500">
 						Terms and Conditions
 					</Link>
 					<Link
-						href="#"
+						href="/english/privacypolicy"
 						className="hover:underline">
 						Privacy Policy
 					</Link>
 					<Link
-						href="#"
+						href="/english/accessibilitystatement"
 						className="hover:underline">
 						Accessibility Statement
 					</Link>

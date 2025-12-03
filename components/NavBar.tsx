@@ -80,17 +80,21 @@ const NavBar = () => {
           </AnimatePresence>
 
           {/* Navbar Logo */}
-          <motion.div
-            initial={isHome && !logoLoaded ? { opacity: 0 } : {}}
-            animate={{ opacity: 1 }}
-            transition={{ delay: isHome && !logoLoaded ? 1.5 : 0, duration: 0 }}
-            className={`title-text font-twinkle uppercase cursor-pointer text-center transition-all hover:scale-110 duration-500 ${
-              shrinkNav ? "text-sm md:text-xl text-background" : "text-xl md:text-2xl text-theme"
-            }`}
-          >
-            <p>The</p>
-            <p>Himalayan</p>
-          </motion.div>
+<Link href="/" className="cursor-pointer">
+  <motion.div
+    initial={isHome && !logoLoaded ? { opacity: 0 } : {}}
+    animate={{ opacity: 1 }}
+    transition={{ delay: isHome && !logoLoaded ? 1.5 : 0, duration: 0 }}
+    className={`
+      title-text font-twinkle uppercase text-center 
+      transition-all hover:scale-110 duration-500
+      ${shrinkNav ? "text-sm md:text-xl text-background" : "text-xl md:text-2xl text-theme"}
+    `}
+  >
+    <p>The</p>
+    <p>Himalayan</p>
+  </motion.div>
+</Link>
         </div>
 
         {/* Right Section */}

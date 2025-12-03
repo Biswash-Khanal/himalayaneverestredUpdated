@@ -18,7 +18,7 @@ const AccomodationsLodgeSpecificPage = async ({ params }: LodgePageProps) => {
 	}
 
 	return (
-		<AnimatedPage duration={0.8}>
+		<AnimatedPage duration={0.8} className="scroll-mt-45">
 			<AnimatedSection>
 				<HeroSection lodge={lodge} />
 			</AnimatedSection>
