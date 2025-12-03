@@ -8,7 +8,7 @@ import CarouselCardDiscover from "./CarouselCardDiscover";
 
 const DiscoverCarousel = ({ imageArray }: { imageArray: DiscoverItem[] }) => {
 	const [emblaRef, emblaApi] = useEmblaCarousel(
-		{ loop: true, align: "center" },
+		{ loop: true, align: "center", duration:10 },
 		[]
 	);
 	const scrollPrev = useCallback(() => {

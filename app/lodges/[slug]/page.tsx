@@ -1,3 +1,4 @@
+
 import { LodgesData } from "@/public/assets/data";
 import { LodgePageProps } from "@/public/assets/definitions";
 import DiscoverSection from "@/sections/LodgesPage/BasePage/DiscoverSection";

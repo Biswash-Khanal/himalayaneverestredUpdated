@@ -12,6 +12,15 @@ const GallerySection = () => {
 				<SectionHeaderUnderline />
 			</div>
 
+			<div>
+				<script
+					src="https://elfsightcdn.com/platform.js"
+					async></script>
+				<div
+					className="elfsight-app-60d7232e-d0f5-4bcf-bf4e-efb66f4857dd px-10"
+					data-elfsight-app-lazy></div>
+			</div>
+
 			<SectionDividerLine />
 		</section>
 	);
