@@ -9,13 +9,18 @@ const DiscoverSection = ({ lodge }: { lodge: Lodge }) => {
 	return (
 		<section
 			id="lodges-discover"
-			className="w-full flex flex-col mt-20 gap-10 scroll-mt-40">
-			<div className="max-w-7xl mx-auto flex flex-col gap-3">
-				<h2>Discover</h2>
-				<SectionHeaderUnderline />
-			</div>
+			className="w-full flex flex-col mt-20 gap-10 scroll-mt-25 relative">
+			{/* Carousel container */}
+			<div className="relative">
+				{/* Header overlay */}
+				<div className="absolute top-1/12 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 text-center text-shadow-2xs">
+					<h2 className="text-4xl font-bold text-background">
+						Discover
+					</h2>
+					<SectionHeaderUnderline />
+				</div>
 
-			<div>
+				{/* Carousel itself */}
 				<DiscoverCarousel imageArray={lodge.discover} />
 			</div>
 
