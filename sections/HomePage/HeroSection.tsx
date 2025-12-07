@@ -38,7 +38,7 @@ const HeroSection = () => {
 	useEffect(() => {
 		startAutoSlide();
 		return () => stopAutoSlide();
-	}, []);
+	});
 
 	const prevImage = () => {
 		setIndex(

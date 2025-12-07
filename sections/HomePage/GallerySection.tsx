@@ -8,18 +8,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 
 const GallerySection = () => {
-	useEffect(() => {
-		// Inject Elfsight script only on client
-		const script = document.createElement("script");
-		script.src = "https://elfsightcdn.com/platform.js";
-		script.async = true;
-		document.body.appendChild(script);
 
-		// Cleanup optional
-		return () => {
-			document.body.removeChild(script);
-		};
-	}, []);
 
 	return (
 		<section id="instagram" className="w-full flex flex-col mt-20 gap-10">
