@@ -62,9 +62,9 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
       <div className="pointer-events-none absolute bottom-0 left-0 w-full h-full bg-linear-to-t from-white via-white/99 via-25% to-transparent to-60%" />
 
       {/* Info Panel */}
-      <div className="absolute inset-0 z-20 pointer-events-auto flex flex-col justify-end items-center py-15">
+      <div className="absolute inset-0 z-20 pointer-events-none flex flex-col justify-end items-center py-15">
         {/* Enquire Button */}
-        <div className="mb-4">
+        <div className="mb-4 pointer-events-auto">
           <Link href="mailto:">
             <button className="px-6 py-2 bg-theme text-background font-light tracking-widest cursor-pointer hover:bg-theme/70 transition duration-500">
               Enquire

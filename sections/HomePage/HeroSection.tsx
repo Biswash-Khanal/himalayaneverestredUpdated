@@ -60,9 +60,11 @@ const HeroSection = () => {
 						key={i}
 						src={img}
 						alt="Hero"
+						sizes="100svh"
 						priority={i === 0}
 						loading={i === 0 ? "eager" : "lazy"}
 						fill
+						
 						className={`
               object-cover object-center absolute inset-0
               transition-opacity duration-2000 ease-out

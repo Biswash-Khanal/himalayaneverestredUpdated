@@ -14,6 +14,7 @@ const BlankSection = () => {
 					src={HomePageBackgroundImages[0]}
 					alt="Instagram Background"
 					fill
+					sizes="()"
 					className="object-cover object-center"
 					priority
 				/>

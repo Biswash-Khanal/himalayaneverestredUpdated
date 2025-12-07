@@ -8,7 +8,7 @@ import CarouselCardDiscover from "./CarouselCardDiscover";
 
 const DiscoverCarousel = ({ imageArray }: { imageArray: DiscoverItem[] }) => {
 	const [emblaRef, emblaApi] = useEmblaCarousel(
-		{ loop: true, align: "center", duration:10 },
+		{ loop: true, align: "center" },
 		[]
 	);
 	const scrollPrev = useCallback(() => {
@@ -27,7 +27,7 @@ const DiscoverCarousel = ({ imageArray }: { imageArray: DiscoverItem[] }) => {
 					{imageArray.map((slide, index) => (
 						<div
 							key={index}
-							className="embla__slide grow-0 shrink-0 basis-full  md:basis-[99%]  h-[90svh] ">
+							className="embla__slide grow-0 shrink-0 basis-full  h-[90svh] ">
 							<CarouselCardDiscover
 								image={slide.image}
 								name={slide.name}
@@ -38,14 +38,14 @@ const DiscoverCarousel = ({ imageArray }: { imageArray: DiscoverItem[] }) => {
 				</div>
 			</div>
 			<button
-				className="embla__prev absolute top-[75%]  left-[1%] lg:left-[5%]  cursor-pointer active:opacity-0 transition-opacity duration-500"
+				className="embla__prev absolute top-[65%]  left-[1%] lg:left-[5%]  cursor-pointer active:opacity-0 transition-opacity duration-500"
 				onClick={scrollPrev}>
-				<CircleArrowLeft className="stroke-2 md:stroke-1 text-theme/70 hover:text-theme w-10 h-10 lg:w-20 lg:h-20 " />
+				<CircleArrowLeft className="stroke-2 md:stroke-1 text-theme/50 md:hover:text-theme w-10 h-10 lg:w-20 lg:h-20 " />
 			</button>
 			<button
-				className="embla__next absolute top-[75%]  right-[1%] lg:right-[5%] cursor-pointer active:opacity-0 transition-opacity duration-500"
+				className="embla__next absolute top-[65%]  right-[1%] lg:right-[5%] cursor-pointer active:opacity-0 transition-opacity duration-500"
 				onClick={scrollNext}>
-				<CircleArrowRight className="stroke-2 md:stroke-1 text-theme/70 hover:text-theme w-10 h-10 lg:w-20 lg:h-20" />
+				<CircleArrowRight className="stroke-2 md:stroke-1 text-theme/50 md:hover:text-theme w-10 h-10 lg:w-20 lg:h-20" />
 			</button>
 		</div>
 	);

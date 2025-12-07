@@ -15,13 +15,13 @@ const CarouselCardExperience = ({ image, name }: Experience) => {
 				src={image}
 				alt={`Photo showing ${name} experience`}
 				fill
-        priority
+				priority
 				className="
     object-cover object-center
     transition-all duration-500 
     group-hover:scale-110 group-hover:brightness-110
   "
-				sizes="(max-width: 768px) 100vw, 50vw"
+				sizes="(max-width: 768px) 80svh, 50dvw"
 			/>
 
 			<div
