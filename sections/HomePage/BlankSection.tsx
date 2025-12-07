@@ -1,12 +1,7 @@
-"use client";
-
-import HotelLogoRound from "@/components/HotelLogoRound";
 import SectionDividerLine from "@/components/SectionDividerLine";
 import { HomePageBackgroundImages } from "@/public/assets/media";
-import { InstagramIcon } from "lucide-react";
 
 import Image from "next/image";
-import Link from "next/link";
 
 const BlankSection = () => {
 	return (
@@ -23,8 +18,6 @@ const BlankSection = () => {
 					priority
 				/>
 			</div>
-
-
 
 			{/* Divider */}
 			<SectionDividerLine />

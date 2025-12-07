@@ -126,3 +126,70 @@ h3 {
   }
 
 }
+
+
+/* ============================================================ */
+/* =============== SAFARI / WEBKIT COMPATIBILITY ============== */
+/* ============================================================ */
+
+/* Smooth scroll fallback for older Safari */
+html,
+body {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Text size adjust fallback (already added but duplicating for completeness) */
+html,
+:host {
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Selection color fallback */
+::selection {
+  background-color: rgba(105, 43, 58, 0.5);
+  color: var(--color-foreground);
+}
+::-moz-selection {
+  background-color: rgba(105, 43, 58, 0.5);
+  color: var(--color-foreground);
+}
+
+/* Scrollbar WebKit versions (you already use these, but completing set) */
+*::-webkit-scrollbar {
+  width: 0;
+}
+*::-webkit-scrollbar-track {
+  background: var(--background);
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--theme);
+}
+
+/* WebKit font smoothing (helps Safari render thin weights better) */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Safari needs this to fully support smooth transform-based animations */
+* {
+  -webkit-transform: translateZ(0);
+}
+
+/* Lenis scroll smoothing Safari fallback */
+.lenis.lenis-smooth {
+  -webkit-scroll-behavior: auto !important;
+}
+
+/* Prevent iframe interaction during Lenis scroll in Safari */
+.lenis.lenis-smooth iframe {
+  -webkit-pointer-events: none;
+}
+
+/* For tracking-tight / letter-spacing consistency on Safari */
+h1, h2, h3,
+.room-carousal-card-info-header,
+.room-carousal-card-info-points,
+.title-text {
+  -webkit-text-stroke: 0px; /* fixes Safari bold-thin inconsistencies */
+}

@@ -5,14 +5,40 @@ import { HomePageHeroImages } from "@/public/assets/media";
 import AnimatedSection from "@/utils/animations/AnimatedSection";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const HeroSection = () => {
 	const [index, setIndex] = useState(0);
 
+	const intervalRef = useRef<NodeJS.Timeout | null>(null);
+
+	const startAutoSlide = () => {
+		stopAutoSlide();
+		intervalRef.current = setInterval(() => {
+			setIndex((prev) => (prev + 1) % HomePageHeroImages.length);
+		}, 5000);
+	};
+
+	const stopAutoSlide = () => {
+		if (intervalRef.current) {
+			clearInterval(intervalRef.current);
+			intervalRef.current = null;
+		}
+	};
+
+	const resetAutoSlide = () => {
+		startAutoSlide();
+	};
+
 	const nextImage = () => {
 		setIndex((prev) => (prev + 1) % HomePageHeroImages.length);
+		resetAutoSlide();
 	};
+
+	useEffect(() => {
+		startAutoSlide();
+		return () => stopAutoSlide();
+	}, []);
 
 	const prevImage = () => {
 		setIndex(
@@ -20,6 +46,7 @@ const HeroSection = () => {
 				(prev - 1 + HomePageHeroImages.length) %
 				HomePageHeroImages.length
 		);
+		resetAutoSlide();
 	};
 
 	return (
@@ -32,11 +59,9 @@ const HeroSection = () => {
 					<Image
 						key={i}
 						src={img}
-						
 						alt="Hero"
 						priority={i === 0}
 						loading={i === 0 ? "eager" : "lazy"}
-						
 						fill
 						className={`
               object-cover object-center absolute inset-0
@@ -76,16 +101,15 @@ const HeroSection = () => {
 			</div>
 
 			{/* Content Section */}
-			
-				<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
-					<AnimatedSection className="flex flex-col items-center justify-center">
-						<h1>
+
+			<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
+				<AnimatedSection className="flex flex-col items-center justify-center">
+					<h1>
 						<p className="text-xl font-light">Welcome to</p>
 						<p className="py-2">The Himalayan</p>
 						<p className="text-xl md:text-2xl">
 							Where Journeys Become Experiences
 						</p>
-						
 					</h1>
 					<p className="text-center text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
 						<b>The Himalayan</b> invites you into a quieter world —{" "}
@@ -96,10 +120,9 @@ const HeroSection = () => {
 						warmth, stillness, and gentle care create a refuge made
 						for rest, reflection, and awe.
 					</p>
-					</AnimatedSection>
-					
-				</div>
-			
+				</AnimatedSection>
+			</div>
+
 			<SectionDividerLine />
 		</section>
 	);
