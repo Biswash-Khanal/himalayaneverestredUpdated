@@ -4,6 +4,7 @@ import HotelLogoRound from "@/components/HotelLogoRound";
 import SectionDividerLine from "@/components/SectionDividerLine";
 
 import { InstagramIcon } from "lucide-react";
+import { ElfsightWidget } from "next-elfsight-widget";
 import Link from "next/link";
 
 
@@ -29,7 +30,9 @@ const GallerySection = () => {
 				</Link>
 			</div>
 
-			{/* Elfsight container — safe, no hydration issues */}
+			<div>
+				<ElfsightWidget widgetId="2fba3b46-e4d6-4533-8ba0-044c89ca7739"/>
+			</div>
 
 
 			<SectionDividerLine />

@@ -7,6 +7,7 @@ import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/utils/ScrollToTop";
 import AnimatedPage from "@/utils/animations/AnimatedPage";
+import { ElfsightWidget } from "@/components/ElfsightWidget";
 
 // Font Declarations
 const tanTwinkle = localFont({
@@ -39,13 +40,12 @@ export default function RootLayout({
 				<body
 					className={`${tanTwinkle.variable} ${Montserrat.variable} antialiased`}>
 					<AnimatedPage>
-					<NavBar />
-					
+						<ElfsightWidget widgetId="61a7a701-bcc5-438c-9a48-e26cb603012e" />
+						<NavBar />
 
-					{children}
-					<Footer />
+						{children}
+						<Footer />
 					</AnimatedPage>
-					
 				</body>
 			</SmoothScroll>
 		</html>
