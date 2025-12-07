@@ -27,7 +27,7 @@ const DiscoverCarousel = ({ imageArray }: { imageArray: DiscoverItem[] }) => {
 					{imageArray.map((slide, index) => (
 						<div
 							key={index}
-							className="embla__slide grow-0 shrink-0 basis-full  md:basis-[99%]  h-[90dvh] ">
+							className="embla__slide grow-0 shrink-0 basis-full  md:basis-[99%]  h-[90svh] ">
 							<CarouselCardDiscover
 								image={slide.image}
 								name={slide.name}

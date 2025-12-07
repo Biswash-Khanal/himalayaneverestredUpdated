@@ -7,7 +7,6 @@ import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/utils/ScrollToTop";
 import AnimatedPage from "@/utils/animations/AnimatedPage";
-import ElfsightWhatsappChat from "@/components/ElfsightWhatsappChat";
 
 // Font Declarations
 const tanTwinkle = localFont({

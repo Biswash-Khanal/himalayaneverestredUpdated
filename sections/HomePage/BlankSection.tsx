@@ -9,7 +9,7 @@ const BlankSection = () => {
 			id="instagram"
 			className="w-dvw flex flex-col mt-20 gap-10">
 			{/* Instagram Image */}
-			<div className="w-dvw h-dvh relative">
+			<div className="w-dvw h-svh relative">
 				<Image
 					src={HomePageBackgroundImages[0]}
 					alt="Instagram Background"

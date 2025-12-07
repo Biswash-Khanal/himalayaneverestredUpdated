@@ -1,10 +1,10 @@
 @import "tailwindcss";
 @layer base {
-  html,
-  :host {
-    -webkit-text-size-adjust: 100%; /* older Safari/iOS */
-    text-size-adjust: 100%;         /* modern browsers */
-  }
+	html,
+	:host {
+		-webkit-text-size-adjust: 100%; /* older Safari/iOS */
+		text-size-adjust: 100%; /* modern browsers */
+	}
 }
 
 /* ============================================================ */
@@ -12,23 +12,23 @@
 /* ============================================================ */
 html.lenis,
 html.lenis body {
-  height: auto;
+	height: auto;
 }
 
 .lenis.lenis-smooth {
-  scroll-behavior: auto !important;
+	scroll-behavior: auto !important;
 }
 
 .lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
+	overscroll-behavior: contain;
 }
 
 .lenis.lenis-stopped {
-  overflow: hidden;
+	overflow: hidden;
 }
 
 .lenis.lenis-smooth iframe {
-  pointer-events: none;
+	pointer-events: none;
 }
 
 /* ============================================================ */
@@ -40,8 +40,8 @@ html.lenis body {
 	--theme: #692b3a;
 }
 ::selection {
-  background-color: rgba(105, 43, 58, 0.5); /* Highlight background */
-  color: var(--color-foreground);           /* Highlighted text color */
+	background-color: rgba(105, 43, 58, 0.5); /* Highlight background */
+	color: var(--color-foreground); /* Highlighted text color */
 }
 
 @theme inline {
@@ -55,141 +55,73 @@ html.lenis body {
 	--font-montserrat: var(--font-montserrat);
 }
 
-
 /* ============================================================ */
 /* ======================= GLOBAL STYLES ===================== */
 /* ============================================================ */
 html,
 body {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: var(--font-montserrat), sans-serif;
-  @apply tracking-wider;
-  background-color: var(--background);
-  color: var(--foreground);
-  overflow-x: hidden;
-  scroll-behavior: smooth;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: var(--font-montserrat), sans-serif;
+	@apply tracking-wider;
+	background-color: var(--background);
+	color: var(--foreground);
+	overflow-x: hidden;
+	scroll-behavior: smooth;
 }
 
 /* ============================================================ */
 /* ===================== CUSTOM SCROLLBAR ==================== */
 /* ============================================================ */
 *::-webkit-scrollbar {
-  width: 0;
+	width: 0;
 }
 
 *::-webkit-scrollbar-track {
-  background: var(--background);
+	background: var(--background);
 }
 
 *::-webkit-scrollbar-thumb {
-  background: var(--theme);
+	background: var(--theme);
 }
 
 /* ============================================================ */
 /* ======================= TYPOGRAPHY ======================== */
 /* ============================================================ */
 h1 {
-  @apply text-4xl md:text-5xl mb-4 font-bold font-twinkle leading-relaxed text-theme text-center;
+	@apply text-4xl md:text-5xl mb-4 font-bold font-twinkle leading-relaxed text-theme text-center;
 }
 
 h2 {
-  @apply text-4xl md:text-5xl font-twinkle text-center text-theme font-semibold tracking-widest;
+	@apply text-4xl md:text-5xl font-twinkle text-center text-theme font-semibold tracking-widest;
 }
 
 h3 {
-  @apply text-2xl md:text-3xl lg:text-4xl font-twinkle text-theme font-semibold tracking-[6];
+	@apply text-2xl md:text-3xl lg:text-4xl font-twinkle text-theme font-semibold tracking-[6];
 }
 
 /* ============================================================ */
 /* ===================== ROOM CAROUSEL ======================= */
 /* ============================================================ */
 .room-carousal-info-container {
-  @apply flex-1 px-4 text-center flex flex-col space-y-2;
+	@apply flex-1 px-4 text-center flex flex-col space-y-2;
 }
 
 .room-carousal-card-info-header {
-  @apply text-base md:text-xl lg:text-2xl font-[4px] tracking-widest pb-2;
+	@apply text-base md:text-xl lg:text-2xl font-[4px] tracking-widest pb-2;
 }
 
 .room-carousal-card-info-points {
-  @apply text-xs md:text-sm lg:text-base font-light text-center leading-3 lg:leading-4;
+	@apply text-xs md:text-sm lg:text-base font-light text-center leading-3 lg:leading-4;
 }
 
 /* ============================================================ */
 /* ======================= COMPONENTS ======================== */
 /* ============================================================ */
 @layer components {
-  .title-text {
-    @apply font-bold font-twinkle text-center uppercase justify-self-center cursor-pointer tracking-tight;
-  }
-
+	.title-text {
+		@apply font-bold font-twinkle text-center uppercase justify-self-center cursor-pointer tracking-tight;
+	}
 }
 
-
-/* ============================================================ */
-/* =============== SAFARI / WEBKIT COMPATIBILITY ============== */
-/* ============================================================ */
-
-/* Smooth scroll fallback for older Safari */
-html,
-body {
-  -webkit-overflow-scrolling: touch;
-}
-
-/* Text size adjust fallback (already added but duplicating for completeness) */
-html,
-:host {
-  -webkit-text-size-adjust: 100%;
-}
-
-/* Selection color fallback */
-::selection {
-  background-color: rgba(105, 43, 58, 0.5);
-  color: var(--color-foreground);
-}
-::-moz-selection {
-  background-color: rgba(105, 43, 58, 0.5);
-  color: var(--color-foreground);
-}
-
-/* Scrollbar WebKit versions (you already use these, but completing set) */
-*::-webkit-scrollbar {
-  width: 0;
-}
-*::-webkit-scrollbar-track {
-  background: var(--background);
-}
-*::-webkit-scrollbar-thumb {
-  background: var(--theme);
-}
-
-/* WebKit font smoothing (helps Safari render thin weights better) */
-body {
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-/* Safari needs this to fully support smooth transform-based animations */
-* {
-  -webkit-transform: translateZ(0);
-}
-
-/* Lenis scroll smoothing Safari fallback */
-.lenis.lenis-smooth {
-  -webkit-scroll-behavior: auto !important;
-}
-
-/* Prevent iframe interaction during Lenis scroll in Safari */
-.lenis.lenis-smooth iframe {
-  -webkit-pointer-events: none;
-}
-
-/* For tracking-tight / letter-spacing consistency on Safari */
-h1, h2, h3,
-.room-carousal-card-info-header,
-.room-carousal-card-info-points,
-.title-text {
-  -webkit-text-stroke: 0px; /* fixes Safari bold-thin inconsistencies */
-}

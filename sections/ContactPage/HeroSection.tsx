@@ -19,7 +19,7 @@ const HeroSection = ({
 			</div>
 
 			{/* Image */}
-			<div className="mx-auto w-dvw h-dvh relative ">
+			<div className="mx-auto w-dvw h-svh relative ">
 				<Image
 					src={ContactPageImages[0]}
 					alt="Contact Hero"

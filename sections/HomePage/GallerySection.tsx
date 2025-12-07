@@ -5,7 +5,7 @@ import SectionDividerLine from "@/components/SectionDividerLine";
 
 import { InstagramIcon } from "lucide-react";
 import Link from "next/link";
-import { useEffect } from "react";
+
 
 const GallerySection = () => {
 
@@ -30,9 +30,7 @@ const GallerySection = () => {
 			</div>
 
 			{/* Elfsight container — safe, no hydration issues */}
-			<div
-				className="elfsight-app-2fba3b46-e4d6-4533-8ba0-044c89ca7739"
-				data-elfsight-app-lazy></div>
+
 
 			<SectionDividerLine />
 		</section>

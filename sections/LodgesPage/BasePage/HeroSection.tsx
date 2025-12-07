@@ -30,7 +30,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 				{leftImages.map((img, index) => (
 					<div
 						key={index}
-						className="flex-1 min-w-0 h-[60vh] relative">
+						className="flex-1 min-w-0 h-[60svh] relative">
 						<Image
 							src={img}
 							alt={`image for ${lodge.name} lodge`}
@@ -53,7 +53,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 				{rightImages.map((img, index) => (
 					<div
 						key={index}
-						className="flex-1 min-w-0 h-[60vh] relative">
+						className="flex-1 min-w-0 h-[60svh] relative">
 						<Image
 							src={img}
 							alt={`image for ${lodge.name} lodge`}
@@ -73,7 +73,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 					{leftImages.map((img, index) => (
 						<div
 							key={index}
-							className="w-[45vw] h-[40vh] relative">
+							className="w-[45vw] h-[40svh] relative">
 							<Image
 								src={img}
 								alt={`image for ${lodge.name} lodge`}
@@ -87,7 +87,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 
 				{/* Middle row – centered logo */}
 				<div className="flex justify-center">
-					<AnimatedPulse className="flex items-center justify-center w-[45vw] h-[30vh]">
+					<AnimatedPulse className="flex items-center justify-center w-[45vw] h-[30svh]">
 						<HotelLogo
 							width={200}
 							height={200}
@@ -101,7 +101,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 					{rightImages.map((img, index) => (
 						<div
 							key={index}
-							className="w-[45vw] h-[40vh] relative">
+							className="w-[45vw] h-[40svh] relative">
 							<Image
 								src={img}
 								alt={`image for ${lodge.name} lodge`}

@@ -33,7 +33,7 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
           {roomItem.images.map((slide, index) => (
             <div
               key={index}
-              className="embla__slide grow-0 shrink-0 basis-full h-[90dvh]"
+              className="embla__slide grow-0 shrink-0 basis-full h-[90svh]"
             >
               <CarouselCardRoom image={slide} />
             </div>

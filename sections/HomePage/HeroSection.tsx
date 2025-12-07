@@ -53,7 +53,7 @@ const HeroSection = () => {
 		<section
 			id="hero"
 			className="w-dvw flex flex-col select-none ">
-			<div className="h-dvh w-full relative overflow-hidden">
+			<div className="h-svh w-full relative overflow-hidden">
 				{/* Crossfade Images */}
 				{HomePageHeroImages.map((img, i) => (
 					<Image

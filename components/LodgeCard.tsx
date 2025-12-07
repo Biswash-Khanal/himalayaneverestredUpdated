@@ -5,7 +5,7 @@ import React from "react";
 
 const LodgeCard = ({ lodge }: { lodge: Lodge }) => {
 	return (
-		<div className="group relative w-full sm:w-1/2 h-[95dvh] overflow-hidden shadow-lg select-none">
+		<div className="group relative w-full sm:w-1/2 h-[95svh] overflow-hidden shadow-lg select-none">
 			{/* Image */}
 			<Image
 				src={lodge.baseImage}
