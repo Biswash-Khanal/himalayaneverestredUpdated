@@ -4,7 +4,7 @@ const SectionHeaderUnderline = () => {
 	return (
 		<div className="w-full flex flex-col items-center">
 			{/* Thick centered line */}
-			<hr className="border-t-2 w-[60dvw] md:w-[50dvw] border-theme rounded-2xl" />
+			<hr className="border-t-2 w-[90dvw] md:w-[50dvw] border-theme rounded-2xl" />
 		</div>
 	);
 };

@@ -81,6 +81,7 @@ const NavBar = () => {
 					{/* Navbar Logo */}
 					<Link
 						href="/"
+						onClick={() => setMenuOpen(false)}
 						className="cursor-pointer">
 						<motion.div
 							initial={
@@ -147,12 +148,12 @@ const NavBar = () => {
 						{/* MENU CONTENT */}
 						<motion.div
 							className="
-          relative w-dvw h-dvh mt-20 
+          relative border w-dvw h-dvh mt-20 
           flex flex-col lg:flex-row
           lg:justify-around 
           px-4 lg:px-5
           lg:py-20 
-          gap-10 
+          gap-4 
           text-2xl lg:text-3xl xl:text-4xl
           leading-10 tracking-widest font-light text-white
         "
@@ -180,7 +181,7 @@ const NavBar = () => {
 										onClick={() => setMenuOpen(false)}
 										className="
                 relative group 
-                text-md md:text-4xl
+                text-md lg:text-4xl
                 inline-block cursor-pointer 
                 transition-transform duration-200
               ">
@@ -194,7 +195,7 @@ const NavBar = () => {
 											className="
       flex flex-col
       gap-1
-      mt-2
+      mt-1
       font-extralight tracking-wider
       w-full
     ">
@@ -212,7 +213,7 @@ const NavBar = () => {
 															}
 															className="
             relative group 
-            text-sm md:text-lg 
+            text-sm lg:text-lg 
             inline-block cursor-pointer
             transition-transform duration-200
           ">

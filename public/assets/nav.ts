@@ -1,5 +1,10 @@
 export const navLinks = [
-  { name: "Home", url: "/" },
+  { name: "Home", url: "/", subtitles:[
+    {name:"Our Lodges", link:"/#our-lodges"},
+    {name:"Experiences", link:"/#experiences"},
+    {name:"BlankSection", link:"/#blank"},
+    {name:"Gallery", link:"/#gallery"},
+  ] },
   {
     name: "Tyangboche Lodge",
     url: "/lodges/tyangboche",
@@ -20,5 +25,8 @@ export const navLinks = [
       { name: "Accomodations", link: "/lodges/phakding/accomodations" },
     ],
   },
-  { name: "Contact", url: "/contact" },
+  { name: "Contact", url: "/contact", subtitles:[
+    {name:"Email", link:"mailto:info@himalayaneverest.com"},
+    {name:"Phone", link:"tel:+9779768908355"},
+  ] },
 ];

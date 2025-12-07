@@ -100,6 +100,9 @@ const Footer = () => {
 						support@himalayaneverest.com
 					</Link>
 					<p>&copy; 2025 The Himalayan. All rights reserved.</p>
+										<Link href="https://thebillioncodes.com/">
+						Website by: TheBillionCodes
+					</Link>
 				</div>
 			</div>
 		</footer>

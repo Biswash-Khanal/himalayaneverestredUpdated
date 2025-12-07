@@ -12,7 +12,7 @@ const GallerySection = () => {
 
 
 	return (
-		<section id="instagram" className="w-full flex flex-col mt-20 gap-10">
+		<section id="gallery" className="w-full flex flex-col mt-20 gap-10">
 			<div className="flex flex-col lg:flex-row items-center justify-center gap-6 px-6">
 				<HotelLogoRound width={150} height={150} />
 				<span className="text-lg lg:text-xl font-light">
