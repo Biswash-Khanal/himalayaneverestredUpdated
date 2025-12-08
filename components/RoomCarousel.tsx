@@ -59,10 +59,10 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
       </button>
 
       {/* Bottom White Gradient Overlay */}
-      <div className="pointer-events-none absolute bottom-0 left-0 w-full h-full bg-linear-to-t from-white via-white/99 via-25% to-transparent to-60%" />
+      <div className="pointer-events-none absolute bottom-0 left-0 w-full h-full bg-linear-to-t from-white/50 via-white/40 via-15% to-transparent to-35%" />
 
       {/* Info Panel */}
-      <div className="absolute inset-0 z-20 pointer-events-none flex flex-col justify-end items-center py-15">
+      <div className="absolute inset-0 z-20 pointer-events-none flex flex-col justify-end items-center py-5">
         {/* Enquire Button */}
         <div className="mb-4 pointer-events-auto">
           <Link href="mailto:">

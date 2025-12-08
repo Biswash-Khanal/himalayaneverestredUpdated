@@ -19,10 +19,10 @@ const CarouselCardDiscover = ({ image, name, description }: DiscoverItem) => {
           absolute inset-0 pointer-events-none
           bg-linear-to-t
           from-white from-0%
-          via-white/40 via-30%
+          via-white/40 via-20%
           to-transparent to-50%
-          md:to-50%
-          lg:to-50%
+          md:to-40%
+          lg:to-30%
         "
 			/>
 

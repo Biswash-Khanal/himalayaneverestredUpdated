@@ -17,12 +17,4 @@ export const PhakdingExperiences = [
 		name: "Wellness & Spa",
 		image: PhakdingImages.experiences[3],
 	},
-	{
-		name: "Evening Cultural Show",
-		image: PhakdingImages.experiences[4],
-	},
-	{
-		name: "Mountain Photography",
-		image: PhakdingImages.experiences[5],
-	},
 ];

@@ -18,6 +18,5 @@ export const PhakdingImages = {
 
 		room2: PhakdingRoom2Images,
 
-		room3: PhakdingRoom3Images,
 	},
 };

@@ -107,8 +107,7 @@ export const PhakdingRoom1Images = [
 	"/images/Lodges/PhakdingLodge/Rooms/room1/2.webp",
 	"/images/Lodges/PhakdingLodge/Rooms/room1/3.webp",
 	"/images/Lodges/PhakdingLodge/Rooms/room1/4.webp",
-	"/images/Lodges/PhakdingLodge/Rooms/room1/5.webp",
-	"/images/Lodges/PhakdingLodge/Rooms/room1/6.webp",
+
 ];
 
 export const PhakdingRoom2Images = [
@@ -116,8 +115,7 @@ export const PhakdingRoom2Images = [
 	"/images/Lodges/PhakdingLodge/Rooms/room2/2.webp",
 	"/images/Lodges/PhakdingLodge/Rooms/room2/3.webp",
 	"/images/Lodges/PhakdingLodge/Rooms/room2/4.webp",
-	"/images/Lodges/PhakdingLodge/Rooms/room2/5.webp",
-	"/images/Lodges/PhakdingLodge/Rooms/room2/6.webp",
+
 ];
 
 export const PhakdingRoom3Images = [
@@ -125,8 +123,7 @@ export const PhakdingRoom3Images = [
 	"/images/Lodges/PhakdingLodge/Rooms/room3/2.webp",
 	"/images/Lodges/PhakdingLodge/Rooms/room3/3.webp",
 	"/images/Lodges/PhakdingLodge/Rooms/room3/4.webp",
-	"/images/Lodges/PhakdingLodge/Rooms/room3/5.webp",
-	"/images/Lodges/PhakdingLodge/Rooms/room3/6.webp",
+
 ];
 
 //==============================================================//
@@ -137,8 +134,7 @@ export const TyangbocheRoom1Images = [
 	"/images/Lodges/TyangbocheLodge/Rooms/room1/2.webp",
 	"/images/Lodges/TyangbocheLodge/Rooms/room1/3.webp",
 	"/images/Lodges/TyangbocheLodge/Rooms/room1/4.webp",
-	"/images/Lodges/TyangbocheLodge/Rooms/room1/5.webp",
-	"/images/Lodges/TyangbocheLodge/Rooms/room1/6.webp",
+
 ];
 
 export const TyangbocheRoom2Images = [
@@ -146,8 +142,7 @@ export const TyangbocheRoom2Images = [
 	"/images/Lodges/TyangbocheLodge/Rooms/room2/2.webp",
 	"/images/Lodges/TyangbocheLodge/Rooms/room2/3.webp",
 	"/images/Lodges/TyangbocheLodge/Rooms/room2/4.webp",
-	"/images/Lodges/TyangbocheLodge/Rooms/room2/5.webp",
-	"/images/Lodges/TyangbocheLodge/Rooms/room2/6.webp",
+
 ];
 
 export const TyangbocheRoom3Images = [
@@ -155,8 +150,7 @@ export const TyangbocheRoom3Images = [
 	"/images/Lodges/TyangbocheLodge/Rooms/room3/2.webp",
 	"/images/Lodges/TyangbocheLodge/Rooms/room3/3.webp",
 	"/images/Lodges/TyangbocheLodge/Rooms/room3/4.webp",
-	"/images/Lodges/TyangbocheLodge/Rooms/room3/5.webp",
-	"/images/Lodges/TyangbocheLodge/Rooms/room3/6.webp",
+
 ];
 
 export const HomePageBackgroundImages = [

@@ -2,8 +2,8 @@ import Image from "next/image";
 
 const CarouselCardRoom = ({ image }: { image: string }) => {
 	return (
-		<div className="group relative w-full h-full select-none overflow-hidden">
-			<div className="w-full h-[80%] relative">
+		<div className="group relative w-full h-full select-none overflow-hidden mx-auto">
+			<div className="w-full h-[100%] relative">
 				<Image
 					src={image}
 					alt="Room Image"
@@ -15,7 +15,7 @@ const CarouselCardRoom = ({ image }: { image: string }) => {
 			</div>
 
 			{/* WHITE SPACE */}
-			<div className="w-full h-[20%] bg-background"></div>
+			{/* <div className="w-full h-[10%] bg-background"></div> */}
 		</div>
 	);
 };

@@ -74,7 +74,7 @@ const HeroSection = () => {
 				))}
 
 				{/* White gradient overlay */}
-				<div className="absolute inset-0 bg-linear-to-b from-white/50 via-white/10 to-white/5" />
+				<div className="absolute inset-0 bg-linear-to-b from-white/50 from-0% via-white/30 via-10% to-transparent to-17%" />
 
 				{/* Buttons */}
 				<div className="absolute inset-0 flex items-center justify-between px-6">

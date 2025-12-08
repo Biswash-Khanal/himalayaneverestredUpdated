@@ -17,12 +17,5 @@ export const TyangbocheExperiences = [
 		name: "Special Dining Experience",
 		image: TyangbocheImages.experiences[3],
 	},
-	{
-		name: "Local Cuisine Tasting",
-		image: TyangbocheImages.experiences[4],
-	},
-	{
-		name: "Evening Bonfire",
-		image: TyangbocheImages.experiences[5],
-	},
+
 ];
