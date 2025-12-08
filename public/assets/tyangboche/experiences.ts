@@ -2,19 +2,19 @@ import { TyangbocheImages } from "./images";
 
 export const TyangbocheExperiences = [
 	{
-		name: "Sunrise/Sunset",
+		name: "Mountain View",
 		image: TyangbocheImages.experiences[0],
 	},
 	{
-		name: "Mountain Photography",
+		name: "Massage Chair",
 		image: TyangbocheImages.experiences[1],
 	},
 	{
-		name: "Nature Walk",
+		name: "Luxury Dining with View",
 		image: TyangbocheImages.experiences[2],
 	},
 	{
-		name: "Special Dining Experience",
+		name: "Breakfast with Everest View",
 		image: TyangbocheImages.experiences[3],
 	},
 

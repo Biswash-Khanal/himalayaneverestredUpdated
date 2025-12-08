@@ -148,12 +148,12 @@ const NavBar = () => {
 						{/* MENU CONTENT */}
 						<motion.div
 							className="
-          relative w-dvw h-dvh mt-20 
+          relative w-dvw h-dvh mt-15 lg:mt-20 
           flex flex-col lg:flex-row
           lg:justify-around 
           px-4 lg:px-5
           lg:py-20 
-          gap-4 
+          gap-3 
           text-2xl lg:text-3xl xl:text-4xl
           leading-10 tracking-widest font-light text-white
         "
@@ -240,8 +240,8 @@ const NavBar = () => {
 									onClick={() => setMenuOpen(false)}>
 									<button
 										className="
-                px-6 py-3 
-                text-lg font-light 
+                px-6 py-1 
+                text-base font-light 
                 bg-white text-theme 
                 cursor-pointer
                 tracking-wider

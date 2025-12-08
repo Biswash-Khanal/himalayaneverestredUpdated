@@ -2,19 +2,19 @@ import { PhakdingImages } from "./images";
 
 export const PhakdingExperiences = [
 	{
-		name: "Guided Trekking",
+		name: "Jungle Hiking",
 		image: PhakdingImages.experiences[0],
 	},
 	{
-		name: "Bird Watching",
+		name: "Luxury Dining",
 		image: PhakdingImages.experiences[1],
 	},
 	{
-		name: "Local Cooking Classes",
+		name: "Mule Riding",
 		image: PhakdingImages.experiences[2],
 	},
 	{
-		name: "Wellness & Spa",
+		name: "Dining with Night View",
 		image: PhakdingImages.experiences[3],
 	},
 ];

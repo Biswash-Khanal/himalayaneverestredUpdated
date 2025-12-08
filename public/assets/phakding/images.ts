@@ -5,7 +5,7 @@ import {
 	PhakdingHeroImages,
 	PhakdingRoom1Images,
 	PhakdingRoom2Images,
-	PhakdingRoom3Images,
+	
 } from "../media";
 
 export const PhakdingImages = {

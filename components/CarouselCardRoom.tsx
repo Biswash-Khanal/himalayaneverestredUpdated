@@ -3,7 +3,7 @@ import Image from "next/image";
 const CarouselCardRoom = ({ image }: { image: string }) => {
 	return (
 		<div className="group relative w-full h-full select-none overflow-hidden mx-auto">
-			<div className="w-full h-[100%] relative">
+			<div className="w-full h-full relative">
 				<Image
 					src={image}
 					alt="Room Image"
