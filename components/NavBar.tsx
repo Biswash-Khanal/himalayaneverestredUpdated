@@ -148,7 +148,7 @@ const NavBar = () => {
 						{/* MENU CONTENT */}
 						<motion.div
 							className="
-          relative border w-dvw h-dvh mt-20 
+          relative w-dvw h-dvh mt-20 
           flex flex-col lg:flex-row
           lg:justify-around 
           px-4 lg:px-5
@@ -195,7 +195,7 @@ const NavBar = () => {
 											className="
       flex flex-col
       gap-1
-      mt-1
+      mt-1 lg:mt-3
       font-extralight tracking-wider
       w-full
     ">
