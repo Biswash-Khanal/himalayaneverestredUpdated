@@ -11,9 +11,10 @@ export const PhakdingLodge = {
 	baseImage: PhakdingImages.baseImage,
 	heroImages: PhakdingImages.hero,
 	description: `
-    Situated beside the iconic Tyangboche Monastery,
-    our retreat blends luxury, culture, and adventure.
-    The perfect haven before or after your Himalayan journey.
+    Set amid the beauty of Phakding Village, our lodge 
+	offers refined confort and a touch of tradition, 
+	creating the perfect place to pause and rejuvenate 
+	your Himalayan adventure
   `,
 	wellness: PhakdingWellness,
 	discover: PhakdingDiscover,

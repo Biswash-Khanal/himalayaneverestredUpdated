@@ -3,41 +3,41 @@ import { PhakdingImages } from "./images";
 export const PhakdingRooms = [
 	{
         id:"room1",
-		slug: "standard",
-		name: "Standard",
+		slug: "deluxe",
+		name: "Deluxe",
 		description: "",
         images: PhakdingImages.accomodations.room1,
 		information: {
 			bedding: ["2 beds", "2 Adults + 1 Child"],
 			amenities: [
-				"Ensuite Bathroom with Hot Shower",
-				"Wi-Fi Access",
-				"Tea and Coffee Table",
+				"Ensuite Bathroom",
+				"Internet Access and TV",
+				"24-hours Hot Shower",
 			],
 			wellness: [
 				"Access to Spa",
 				"Access to Onsen",
-				"Tea and Coffee Table",
+				
 			],
 		},
 	},
 	{
         id:"room2",
-		slug: "deluxe",
-		name: "Deluxe",
+		slug: "deluxe-suite",
+		name: "Deluxe Suite",
 		description: "",
         images: PhakdingImages.accomodations.room2,
 		information: {
 			bedding: ["2 beds", "2 Adults + 1 Child"],
 			amenities: [
-				"Ensuite Bathroom with Hot Shower",
-				"Wi-Fi Access",
-				"Tea and Coffee Table",
+				"Ensuite Bathroom",
+				"Internet Access and TV",
+				"24-hours Hot Shower",
 			],
 			wellness: [
 				"Access to Spa",
 				"Access to Onsen",
-				"Tea and Coffee Table",
+				
 			],
 		},
 	},

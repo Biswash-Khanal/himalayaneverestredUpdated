@@ -1,6 +1,7 @@
 "use client";
+import { div } from "framer-motion/client";
 import Link from "next/link";
-import React from "react";
+
 
 const HotelLogo = ({width, height, slug}:{width:number, height:number, slug:string}) => {
 	return (
@@ -52,6 +53,12 @@ const HotelLogo = ({width, height, slug}:{width:number, height:number, slug:stri
 			/>
 		</svg>
 	);
+
+	// return (
+	// 	<div className="text-center font-twinkle text-theme font-bold">
+	// 		<p>View <br /> Accomodations</p>
+	// 	</div>)
+	
 };
 
 export default HotelLogo;

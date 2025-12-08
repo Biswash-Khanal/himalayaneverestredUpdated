@@ -28,7 +28,7 @@ const EmblaCarousel = ({ imageArray }: { imageArray: Experience[] }) => {
 					{imageArray.map((slide, index) => (
 						<div
 							key={index}
-							className="embla__slide grow-0 shrink-0 basis-full sm:basis-[50%] md:basis-1/4  h-[70svh] w-100">
+							className="embla__slide grow-0 shrink-0 basis-full sm:basis-1/2 lg:basis-1/4  h-[70svh] w-dvw">
 							<CarouselCardExperience
 								image={slide.image}
 								name={slide.name}

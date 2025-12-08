@@ -10,15 +10,11 @@ export const TyangbocheRooms = [
 		information: {
 			bedding: ["2 beds", "2 Adults + 1 Child"],
 			amenities: [
-				"Ensuite Bathroom with Hot Shower",
+				"Ensuite Bathroom",
 				"Wi-Fi Access",
-				"Tea and Coffee Table",
+				"24-hours Hot Shower",
 			],
-			wellness: [
-				"Access to Spa",
-				"Access to Onsen",
-				"Tea and Coffee Table",
-			],
+			wellness: ["Access to Spa", "Access to Onsen"],
 		},
 	},
 	{
@@ -30,15 +26,11 @@ export const TyangbocheRooms = [
 		information: {
 			bedding: ["2 beds", "2 Adults + 1 Child"],
 			amenities: [
-				"Ensuite Bathroom with Hot Shower",
+				"Ensuite Bathroom",
 				"Wi-Fi Access",
-				"Tea and Coffee Table",
+				"24-hours Hot Shower",
 			],
-			wellness: [
-				"Access to Spa",
-				"Access to Onsen",
-				"Tea and Coffee Table",
-			],
+			wellness: ["Access to Spa", "Access to Onsen"],
 		},
 	},
 	{
@@ -50,15 +42,11 @@ export const TyangbocheRooms = [
 		information: {
 			bedding: ["2 beds", "2 Adults + 1 Child"],
 			amenities: [
-				"Ensuite Bathroom with Hot Shower",
+				"Ensuite Bathroom",
 				"Wi-Fi Access",
-				"Tea and Coffee Table",
+				"24-hours Hot Shower",
 			],
-			wellness: [
-				"Access to Spa",
-				"Access to Onsen",
-				"Tea and Coffee Table",
-			],
+			wellness: ["Access to Spa", "Access to Onsen", "Everest View"],
 		},
 	},
 ];

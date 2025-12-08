@@ -234,7 +234,7 @@ const NavBar = () => {
 									show: { opacity: 1, y: 0 },
 								}}
 								transition={{ duration: 0.4 }}
-								className="block lg:hidden mt-5">
+								className="block lg:hidden ">
 								<Link
 									href="/contact"
 									onClick={() => setMenuOpen(false)}>

@@ -66,7 +66,7 @@ const RoomCarousal = ({ roomItem }: RoomCarouselProps) => {
         {/* Enquire Button */}
         <div className="mb-4 pointer-events-auto">
           <Link href="mailto:">
-            <button className="px-6 py-2 bg-theme text-background font-light tracking-widest cursor-pointer hover:bg-theme/70 transition duration-500">
+            <button className="px-6 py-2 bg-theme/50 text-background font-light tracking-widest cursor-pointer hover:bg-theme/80 transition duration-500">
               Enquire
             </button>
           </Link>

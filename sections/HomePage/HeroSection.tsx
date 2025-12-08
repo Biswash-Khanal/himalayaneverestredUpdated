@@ -61,6 +61,7 @@ const HeroSection = () => {
 						src={img}
 						alt="Hero"
 						sizes="100svh"
+						quality={100}
 						priority={i === 0}
 						loading={i === 0 ? "eager" : "lazy"}
 						fill
@@ -74,7 +75,7 @@ const HeroSection = () => {
 				))}
 
 				{/* White gradient overlay */}
-				<div className="absolute inset-0 bg-linear-to-b from-white/50 from-0% via-white/30 via-10% to-transparent to-17%" />
+				<div className="absolute inset-0 bg-linear-to-b from-white/40 from-0% via-transparent via-20% to-transparent " />
 
 				{/* Buttons */}
 				<div className="absolute inset-0 flex items-center justify-between px-6">

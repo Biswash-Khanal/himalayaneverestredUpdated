@@ -27,7 +27,7 @@ const HeroSection = ({
 					className="object-cover object-center"
 					priority
 					loading="eager"
-					sizes="100dvw"
+					sizes="(max-width:768px) 100svh,100dvw"
 				/>
 			</div>
 		</section>
