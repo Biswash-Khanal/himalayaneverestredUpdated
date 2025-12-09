@@ -12,12 +12,22 @@ const EmblaCarousel = ({ imageArray }: { imageArray: Experience[] }) => {
 		{ loop: true, align: "start" },
 		[Autoplay()]
 	);
+	const autoplay = emblaApi?.plugins()?.autoplay;
+
 	const scrollPrev = useCallback(() => {
-		if (emblaApi) emblaApi.scrollPrev();
-	}, [emblaApi]);
+		if (emblaApi) {
+			emblaApi.scrollPrev();
+		}
+		autoplay?.reset();
+	}, [emblaApi, autoplay]);
 	const scrollNext = useCallback(() => {
-		if (emblaApi) emblaApi.scrollNext();
-	}, [emblaApi]);
+		if (emblaApi) {
+			emblaApi.scrollNext();
+		}
+		autoplay?.reset();
+	}, [emblaApi, autoplay]);
+
+
 
 	const buttonClass = imageArray.length <= 4 ? "lg:hidden" : "";
 	return (
