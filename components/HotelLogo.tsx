@@ -1,16 +1,18 @@
 "use client";
-import { div } from "framer-motion/client";
-import Link from "next/link";
+
+
 import HotelLogoRound from "./HotelLogoRound";
 
 const HotelLogo = ({
 	width,
 	height,
-	slug,
+	// slug,
+	name
 }: {
 	width: number;
 	height: number;
-	slug: string;
+	// slug: string;
+	name:string;
 }) => {
 	// const HotelLogo = ({width, height, slug}:{width:number, height:number, slug:string}) => {
 	// return (
@@ -64,16 +66,15 @@ const HotelLogo = ({
 	// );
 
 	return (
-		<div className="text-center font-twinkle text-theme font-bold flex flex-col justify-center items-center gap-10">
+		<div className="text-center font-twinkle text-theme font-bold flex flex-col justify-center items-center gap-1">
 			<HotelLogoRound
 				width={width}
 				height={height}
 			/>
-			<Link href={`/lodges/${slug}/accomodations`}>
-				<p>
-					View <br /> Accomodations
-				</p>
-			</Link>
+			<p className="lg:text-2xl ">
+				{name}
+			</p>
+
 		</div>
 	);
 };

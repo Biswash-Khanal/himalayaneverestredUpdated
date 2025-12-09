@@ -1,6 +1,7 @@
 import { TyangbocheDiscover } from "./discover";
 import { TyangbocheExperiences } from "./experiences";
 import { TyangbocheImages } from "./images";
+import { tyangbocheMetadata } from "./metadata";
 import { TyangbocheRooms } from "./rooms";
 import { TyangbocheWellness } from "./wellness";
 
@@ -19,4 +20,5 @@ export const TyangbocheLodge = {
 	discover: TyangbocheDiscover,
 	experiences: TyangbocheExperiences,
 	rooms: TyangbocheRooms,
+	metadata:tyangbocheMetadata,
 };

@@ -3,6 +3,7 @@ import SectionDividerLine from "@/components/SectionDividerLine";
 import { Lodge } from "@/public/assets/definitions";
 import AnimatedPulse from "@/utils/animations/AnimatedPulse";
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const HeroSection = ({ lodge }: { lodge: Lodge }) => {
@@ -26,7 +27,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 			</div>
 
 			{/* Desktop Layout */}
-			<div className="hidden md:flex w-screen gap-2 px-2">
+			<div className="hidden lg:flex w-screen gap-2 px-2">
 				{leftImages.map((img, index) => (
 					<div
 						key={index}
@@ -42,13 +43,21 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 					</div>
 				))}
 
-				<AnimatedPulse className="flex-1 min-w-0 flex items-center justify-center">
+				<div className="flex-1 flex-col gap-10 min-w-0 flex items-center justify-around">
 					<HotelLogo
-						width={200}
-						height={200}
-						slug={lodge.slug}
+						width={150}
+						height={150}
+						// slug={lodge.slug}
+						name={lodge.name}
 					/>
-				</AnimatedPulse>
+					<AnimatedPulse>
+						<Link href={`/lodges/${lodge.slug}/accomodations`}>
+							<p className="text-theme text-center  text-xl">
+								View <br /> Accomodations
+							</p>
+						</Link>
+					</AnimatedPulse>
+				</div>
 
 				{rightImages.map((img, index) => (
 					<div
@@ -67,7 +76,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 			</div>
 
 			{/* Mobile Layout */}
-			<div className="flex flex-col md:hidden justify-around">
+			<div className="flex flex-col lg:hidden justify-around">
 				{/* Top row – first 2 images */}
 				<div className="flex justify-center gap-4">
 					{leftImages.map((img, index) => (
@@ -86,13 +95,21 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 				</div>
 
 				{/* Middle row – centered logo */}
-				<div className="flex justify-center">
-					<AnimatedPulse className="flex items-center justify-center w-[45vw] h-[30svh]">
+				<div className="flex justify-around items-center ">
+					<div className="flex items-center justify-center p-5 ">
 						<HotelLogo
-							width={200}
-							height={200}
-							slug={lodge.slug}
+							width={150}
+							height={150}
+							// slug={lodge.slug}
+							name={lodge.name}
 						/>
+					</div>
+					<AnimatedPulse>
+						<Link href={`/lodges/${lodge.slug}/accomodations`}>
+							<p className="font-montserrat text-theme text-center  text-xl ">
+								View <br /> Accomodations
+							</p>
+						</Link>
 					</AnimatedPulse>
 				</div>
 

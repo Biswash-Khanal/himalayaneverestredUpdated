@@ -38,6 +38,13 @@ export interface Room {
 	information: RoomInformation;
 }
 
+export interface LodgeMetadata {
+	title: string; // Page title for SEO
+	description: string; // Meta description
+	keywords: string[]; // Array of SEO keywords
+	ogImage: string; // Open Graph / social share image
+}
+
 // Lodges data structure
 export interface Lodge {
 	name: string;
@@ -50,6 +57,7 @@ export interface Lodge {
 	discover: DiscoverItem[];
 	experiences: Experience[];
 	rooms: Room[];
+	metadata: LodgeMetadata; // SEO / metadata info
 }
 
 // Nav link structure
@@ -64,4 +72,5 @@ export interface ContactInfoItem {
 	name: string;
 	icon: LucideIcon;
 	text: string;
+	link?: string;
 }

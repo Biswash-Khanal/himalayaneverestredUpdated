@@ -1,4 +1,5 @@
 import { ContactInfoItem } from "@/public/assets/definitions";
+import Link from "next/link";
 import React from "react";
 
 const ContactSection = ({
@@ -14,9 +15,17 @@ const ContactSection = ({
 						key={item.name}
 						className="flex flex-col items-center">
 						<item.icon className="text-theme w-10 h-10" />
-						<p className="text-center font-light whitespace-pre-line tracking-wider">
-							{item.text}
-						</p>
+						{item.link ? (
+							<Link
+								href={item.link}
+								className="text-center font-light whitespace-pre-line tracking-wider">
+								{item.text}
+							</Link>
+						) : (
+							<p className="text-center font-light whitespace-pre-line tracking-wider">
+								{item.text}
+							</p>
+						)}
 					</div>
 				))}
 			</div>

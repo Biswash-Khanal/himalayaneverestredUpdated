@@ -46,7 +46,7 @@ const NavBar = () => {
 					{!menuOpen ? (
 						<Menu
 							onClick={() => setMenuOpen(true)}
-							className={`w-7 h-7 md:w-8 md:h-8 stroke-[1.5] cursor-pointer hover:scale-110 transition-transform duration-500 ${
+							className={`w-7 h-7 md:w-8 md:h-8 stroke-[1.5] cursor-pointer hover:scale-110 hover:text-background/70 transition-all duration-500 ${
 								shrinkNav ? "text-background" : "text-theme"
 							}`}
 						/>
@@ -71,7 +71,12 @@ const NavBar = () => {
 								transition={{ duration: 1.5, ease: "easeOut" }}
 								className="absolute top-0 left-1/2 transform -translate-x-1/2 z-50"
 								onAnimationComplete={() => setLogoLoaded(true)}>
-								<p className="title-text font-twinkle uppercase text-xl md:text-2xl text-background">
+								<p
+									className={`title-text font-twinkle uppercase        ${
+										shrinkNav
+											? "text-sm md:text-xl text-theme"
+											: "text-xl md:text-2xl text-background"
+									}`}>
 									The Himalayan
 								</p>
 							</motion.div>
@@ -109,14 +114,16 @@ const NavBar = () => {
 
 				{/* Right Section */}
 				<div className="flex items-center justify-self-end gap-3 px-4">
-					<Phone
-						className={`w-6 h-6 stroke-[1.5] hover:scale-110 transition-all duration-500 cursor-pointer ${
-							shrinkNav
-								? "text-background hover:text-background/70"
-								: "text-theme hover:text-theme/70"
-						}`}
-					/>
-					<Link href={"/contact"}>
+					<Link href="tel:+9779768908355">
+						<Phone
+							className={`w-6 h-6 stroke-[1.5] hover:scale-110 transition-all duration-500 ${
+								shrinkNav
+									? "text-background hover:text-background/70"
+									: "text-theme hover:text-theme/70"
+							}`}
+						/>
+					</Link>
+					<Link href={"mailto:info@himalayaneverest.com"}>
 						<button
 							className={`hidden lg:block px-4 py-2 text-sm font-light hover:scale-110 transition-all duration-500 cursor-pointer ${
 								shrinkNav

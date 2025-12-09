@@ -66,12 +66,12 @@ const Footer = () => {
 							<p>Connect With Us</p>
 							<div className="flex gap-3 mt-1">
 								<Link
-									href="#"
+									href="https://www.facebook.com/profile.php?id=61573917135560#"
 									aria-label="Facebook">
 									<Facebook className="w-6 h-6 stroke-1 cursor-pointer hover:text-background/70 transition" />
 								</Link>
 								<Link
-									href="#"
+									href="https://www.instagram.com/thehimalayan.luxurylodges/"
 									aria-label="Instagram">
 									<Instagram className="w-6 h-6 stroke-1 cursor-pointer hover:text-background/70 transition" />
 								</Link>
@@ -100,7 +100,7 @@ const Footer = () => {
 						support@himalayaneverest.com
 					</Link>
 					<p>&copy; 2025 The Himalayan. All rights reserved.</p>
-										<Link href="https://thebillioncodes.com/">
+					<Link href="https://thebillioncodes.com/">
 						Website by: TheBillionCodes
 					</Link>
 				</div>

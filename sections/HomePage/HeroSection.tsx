@@ -61,11 +61,9 @@ const HeroSection = () => {
 						src={img}
 						alt="Hero"
 						sizes="100svh"
-						quality={100}
 						priority={i === 0}
 						loading={i === 0 ? "eager" : "lazy"}
 						fill
-						
 						className={`
               object-cover object-center absolute inset-0
               transition-opacity duration-2000 ease-out
@@ -107,13 +105,16 @@ const HeroSection = () => {
 
 			<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
 				<AnimatedSection className="flex flex-col items-center justify-center">
-					<h1>
-						<p className="text-xl font-light">Welcome to</p>
-						<p className="py-2">The Himalayan</p>
-						<p className="text-xl md:text-2xl">
+					<h1 className="h1">
+						<span className="block text-xl font-light">
+							Welcome to
+						</span>
+						<span className="block py-2">The Himalayan</span>
+						<span className="block text-xl md:text-2xl">
 							Where Journeys Become Experiences
-						</p>
+						</span>
 					</h1>
+
 					<p className="text-center text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
 						<b>The Himalayan</b> invites you into a quieter world —{" "}
 						<b>two lodges</b> tucked along the Everest trails, where

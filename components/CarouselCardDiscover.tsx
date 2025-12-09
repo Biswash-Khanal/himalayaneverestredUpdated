@@ -10,7 +10,7 @@ const CarouselCardDiscover = ({ image, name, description }: DiscoverItem) => {
 				alt={`Photo showing ${name}`}
 				fill
 				sizes="(max-width:768px) 100svh, 90dvw"
-				className="object-cover brightness-110 object-center"
+				className="object-cover object-center"
 			/>
 
 			{/* CONSTANT GRADIENT OVERLAY */}

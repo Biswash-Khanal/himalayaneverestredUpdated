@@ -7,33 +7,36 @@ import { InstagramIcon } from "lucide-react";
 import { ElfsightWidget } from "next-elfsight-widget";
 import Link from "next/link";
 
-
 const GallerySection = () => {
-
-
 	return (
-		<section id="gallery" className="w-full flex flex-col mt-20 gap-10">
+		<section
+			id="gallery"
+			className="w-full flex flex-col mt-20 gap-10">
 			<div className="flex flex-col lg:flex-row items-center justify-center gap-6 px-6">
-				<HotelLogoRound width={150} height={150} />
+				<HotelLogoRound
+					width={150}
+					height={150}
+				/>
 				<span className="text-lg lg:text-xl font-light">
 					thehimalayan.luxurylodges
 				</span>
 
 				<Link
-					href="https://www.instagram.com/#"
+					href="https://www.instagram.com/thehimalayan.luxurylodges/"
 					target="_blank"
 					rel="noopener noreferrer">
-					<button className="flex items-center gap-2 px-4 py-2 bg-theme rounded-md hover:bg-theme/80 transition-colors duration-300">
+					<button className="flex items-center gap-2 px-4 py-2 bg-theme rounded-md hover:bg-theme/80 transition-colors duration-500 cursor-pointer">
 						<InstagramIcon className="text-background w-5 h-5" />
-						<span className="text-background font-medium">Follow</span>
+						<span className="text-background font-medium">
+							Follow
+						</span>
 					</button>
 				</Link>
 			</div>
 
 			<div>
-				<ElfsightWidget widgetId="2fba3b46-e4d6-4533-8ba0-044c89ca7739"/>
+				<ElfsightWidget widgetId="2fba3b46-e4d6-4533-8ba0-044c89ca7739" />
 			</div>
-
 
 			<SectionDividerLine />
 		</section>
