@@ -55,22 +55,31 @@ const HeroSection = () => {
 			className="w-dvw flex flex-col select-none ">
 			<div className="h-svh w-full relative overflow-hidden">
 				{/* Crossfade Images */}
-				{HomePageHeroImages.map((img, i) => (
-					<Image
-						key={i}
-						src={img}
-						alt="Hero"
-						sizes="100svh"
-						priority={i === 0}
-						loading={i === 0 ? "eager" : "lazy"}
-						fill
-						className={`
-              object-cover object-center absolute inset-0
-              transition-opacity duration-2000 ease-out
-              ${i === index ? "opacity-100" : "opacity-0"}
-            `}
-					/>
-				))}
+{/* First image for LCP */}
+<Image
+  src={HomePageHeroImages[0]}
+  alt="Hero"
+  priority
+  loading="eager"
+  sizes="100svh"
+  fill
+  className="object-cover object-center absolute inset-0"
+/>
+
+{/* The rest of the images */}
+{HomePageHeroImages.slice(1).map((img, i) => (
+  <Image
+    key={i + 1}
+    src={img}
+    alt="Hero"
+    sizes="100svh"
+    loading="lazy"
+    fill
+    className={`object-cover object-center absolute inset-0 transition-opacity duration-2000 ease-out ${
+      i + 1 === index ? "opacity-100" : "opacity-0"
+    }`}
+  />
+))}
 
 				{/* White gradient overlay */}
 				<div className="absolute inset-0 bg-linear-to-b from-white/40 from-0% via-transparent via-20% to-transparent " />

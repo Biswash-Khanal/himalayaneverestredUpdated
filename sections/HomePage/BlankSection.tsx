@@ -19,7 +19,7 @@ const BlankSection = () => {
 					alt="Instagram Background"
 					fill
 					sizes="(max-width:768px) 100svh, 100dvw"
-					className="object-cover object-center"
+					className="object-cover object-center brightness-90"
 					priority
 				/>
 
