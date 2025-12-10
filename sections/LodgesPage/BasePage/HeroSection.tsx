@@ -14,17 +14,22 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 		<section
 			id="lodges-hero"
 			className="flex flex-col items-center mt-45 gap-10 scroll-mt-45">
-			{/* Header and subtitle */}
-			<div className="flex flex-col items-center justify-between max-w-5xl">
-				<h1 className="w-sm md:w-2xl lg:w-3xl flex flex-col items-center">
-					<p className="font-normal text-3xl md:text-7xl text-center leading-[138%]">
-						{lodge.name} <br /> Lodge{" "}
-					</p>
-					<p className="text-center font-montserrat font-extralight text-sm md:text-base text-foreground py-1 px-2">
-						{lodge.description}
-					</p>
-				</h1>
-			</div>
+{/* Header and subtitle */}
+<div className="flex flex-col items-center justify-between max-w-5xl">
+  <span className="block text-lg md:text-xl font-light tracking-widest font-twinkle text-theme/70">
+    At our
+  </span>
+  
+  <h1 className="flex flex-col items-center text-center mt-2 text-shadow-2xs">
+    <span className="block text-4xl md:text-6xl lg:text-7xl font-normal leading-snug">
+      {lodge.name} <br /> Lodge
+    </span>
+    <span className="block mt-2 text-sm md:text-base font-extralight font-montserrat text-foreground max-w-md md:max-w-xl lg:max-w-2xl">
+      {lodge.description}
+    </span>
+  </h1>
+</div>
+
 
 			{/* Desktop Layout */}
 			<div className="hidden lg:flex w-screen gap-2 px-2">

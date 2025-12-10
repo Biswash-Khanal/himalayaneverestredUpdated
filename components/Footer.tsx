@@ -57,7 +57,7 @@ const Footer = () => {
 					{/* Newsletter + Socials */}
 					<section className="max-w-sm flex flex-col items-center justify-between gap-2 ">
 						<Link
-							href="#"
+							href="mailto:info@himalayaneverest.com"
 							className="text-sm font-light border-2 border-background px-6 py-3 rounded-md hover:bg-background/10 transition">
 							Sign Up For The Newsletter
 						</Link>
@@ -95,7 +95,7 @@ const Footer = () => {
 				<hr className="h-px bg-background/20 border-0" />
 
 				{/* Copyright */}
-				<div className="flex flex-col items-center gap-2 py-5 text-sm font-extralight text-center md:flex-row md:justify-between md:px-2 ">
+				<div className="flex flex-col items-center gap-2 py-5 text-sm font-extralight text-center md:flex-row md:justify-between md:items-start md:px-2 ">
 					<Link href="mailto:support@himalayaneverest.com">
 						support@himalayaneverest.com
 					</Link>

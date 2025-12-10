@@ -12,13 +12,14 @@ export const TyangbocheLodge = {
 	baseImage: TyangbocheImages.baseImage,
 	heroImages: TyangbocheImages.hero,
 	description: `
-    Situated beside the iconic Tyangboche Monastery,
-    our retreat blends luxury, culture, and adventure.
-    The perfect haven before or after your Himalayan journey.
-  `,
+  Located near the iconic Tyangboche Monastery, this lodge 
+  blends luxury, culture, and adventure—a perfect haven 
+  before or after your Himalayan trek.
+`,
+
 	wellness: TyangbocheWellness,
 	discover: TyangbocheDiscover,
 	experiences: TyangbocheExperiences,
 	rooms: TyangbocheRooms,
-	metadata:tyangbocheMetadata,
+	metadata: tyangbocheMetadata,
 };

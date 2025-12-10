@@ -62,6 +62,7 @@ html,
 body {
 	margin: 0;
 	padding: 0;
+	
 	box-sizing: border-box;
 	font-family: var(--font-montserrat), sans-serif;
 	@apply tracking-wider;
@@ -94,7 +95,7 @@ h1 {
 }
 
 h2 {
-	@apply text-4xl md:text-5xl font-twinkle text-center text-theme font-semibold tracking-widest;
+	@apply text-4xl md:text-5xl font-twinkle text-center text-theme font-semibold tracking-widest text-shadow-2xs;
 }
 
 h3 {

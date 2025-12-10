@@ -55,31 +55,31 @@ const HeroSection = () => {
 			className="w-dvw flex flex-col select-none ">
 			<div className="h-svh w-full relative overflow-hidden">
 				{/* Crossfade Images */}
-{/* First image for LCP */}
-<Image
-  src={HomePageHeroImages[0]}
-  alt="Hero"
-  priority
-  loading="eager"
-  sizes="100svh"
-  fill
-  className="object-cover object-center absolute inset-0"
-/>
+				{/* First image for LCP */}
+				<Image
+					src={HomePageHeroImages[0]}
+					alt="Hero"
+					priority
+					loading="eager"
+					sizes="100svh"
+					fill
+					className="object-cover object-center absolute inset-0"
+				/>
 
-{/* The rest of the images */}
-{HomePageHeroImages.slice(1).map((img, i) => (
-  <Image
-    key={i + 1}
-    src={img}
-    alt="Hero"
-    sizes="100svh"
-    loading="lazy"
-    fill
-    className={`object-cover object-center absolute inset-0 transition-opacity duration-2000 ease-out ${
-      i + 1 === index ? "opacity-100" : "opacity-0"
-    }`}
-  />
-))}
+				{/* The rest of the images */}
+				{HomePageHeroImages.slice(1).map((img, i) => (
+					<Image
+						key={i + 1}
+						src={img}
+						alt="Hero"
+						sizes="100svh"
+						loading="lazy"
+						fill
+						className={`object-cover object-center absolute inset-0 transition-opacity duration-2000 ease-out ${
+							i + 1 === index ? "opacity-100" : "opacity-0"
+						}`}
+					/>
+				))}
 
 				{/* White gradient overlay */}
 				<div className="absolute inset-0 bg-linear-to-b from-white/40 from-0% via-transparent via-20% to-transparent " />
@@ -114,24 +114,26 @@ const HeroSection = () => {
 
 			<div className="w-full flex flex-col justify-center items-center px-6 text-center py-20">
 				<AnimatedSection className="flex flex-col items-center justify-center">
-					<h1 className="h1">
-						<span className="block text-xl font-light">
-							Welcome to
+					<span className="block text-xl font-light tracking-widest font-twinkle text-theme/70">
+						Welcome to
+					</span>
+					<br />
+					<h1 className="h1 text-shadow-2xs">
+						<span className="block py-2 tracking-tighter">
+							THE <br /> HIMALAYAN
 						</span>
-						<span className="block py-2">The Himalayan</span>
-						<span className="block text-xl md:text-2xl">
-							Where Journeys Become Experiences
+						<span className="block text-xl md:text-2xl font-light tracking-normal">
+							Luxury Lodges On Everest
 						</span>
 					</h1>
 
 					<p className="text-center text-sm md:text-base font-extralight leading-relaxed max-w-md md:max-w-xl lg:max-w-2xl">
-						<b>The Himalayan</b> invites you into a quieter world —{" "}
-						<b>two lodges</b> tucked along the Everest trails, where
-						comfort meets the wild. Peaks rise like ancient
-						guardians, forests breathe around you, and every window
-						opens to a view that feels almost unreal. Inside,
-						warmth, stillness, and gentle care create a refuge made
-						for rest, reflection, and awe.
+						At <strong>The Himalayan</strong>, comfort meets
+						Everest. Our <strong>Luxury Lodges</strong> in{" "}
+						<strong>Phakding</strong> and{" "}
+						<strong>Tyangboche</strong> blend warm comfort with
+						sweeping mountain views, transforming your journey into
+						an unforgettable experience.
 					</p>
 				</AnimatedSection>
 			</div>

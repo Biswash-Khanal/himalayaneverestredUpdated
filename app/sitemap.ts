@@ -36,21 +36,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		},
 	];
 
-	// Current dynamic lodge slugs
 	const lodgeSlugs = ["phakding", "tyangboche"];
 
 	const lodgeRoutes: MetadataRoute.Sitemap = lodgeSlugs.flatMap((slug) => [
 		{
 			url: `${baseUrl}/lodges/${slug}`,
 			lastModified: new Date(),
-			changeFrequency: "monthly",
+			changeFrequency: "weekly",
 			priority: 0.9,
 		},
 		{
 			url: `${baseUrl}/lodges/${slug}/accomodations`,
 			lastModified: new Date(),
-			changeFrequency: "monthly",
-			priority: 0.8,
+			changeFrequency: "weekly",
+			priority: 0.7,
 		},
 	]);
 

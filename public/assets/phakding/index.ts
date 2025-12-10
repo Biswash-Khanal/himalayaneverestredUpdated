@@ -12,14 +12,14 @@ export const PhakdingLodge = {
 	baseImage: PhakdingImages.baseImage,
 	heroImages: PhakdingImages.hero,
 	description: `
-    Set amid the beauty of Phakding Village, our lodge 
-	offers refined confort and a touch of tradition, 
-	creating the perfect place to pause and rejuvenate 
-	your Himalayan adventure
-  `,
+  Nestled in Phakding Village, our lodge combines refined comfort 
+  with traditional charm, offering a serene retreat to rest, 
+  recharge, and savor the Himalayan journey.
+`,
+
 	wellness: PhakdingWellness,
 	discover: PhakdingDiscover,
 	experiences: PhakdingExperiences,
 	rooms: PhakdingRooms,
-	metadata:phakdingMetadata,
+	metadata: phakdingMetadata,
 };
