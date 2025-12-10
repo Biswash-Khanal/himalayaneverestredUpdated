@@ -13,7 +13,7 @@ export const TyangbocheLodge = {
 	heroImages: TyangbocheImages.hero,
 	description: `
   Located near the iconic Tyangboche Monastery, this lodge 
-  blends luxury, culture, and adventure—a perfect haven 
+  blends luxury, culture, and adventure perfect haven 
   before or after your Himalayan trek.
 `,
 

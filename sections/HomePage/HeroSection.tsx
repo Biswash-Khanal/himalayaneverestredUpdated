@@ -119,7 +119,7 @@ const HeroSection = () => {
 					</span>
 					<br />
 					<h1 className="h1 text-shadow-2xs">
-						<span className="block py-2 tracking-tighter">
+						<span className="block py-2 tracking-tighter ">
 							THE <br /> HIMALAYAN
 						</span>
 						<span className="block text-xl md:text-2xl font-light tracking-normal">

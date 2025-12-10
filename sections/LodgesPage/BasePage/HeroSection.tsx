@@ -19,7 +19,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
   <span className="block text-lg md:text-xl font-light tracking-widest font-twinkle text-theme/70">
     At our
   </span>
-  
+  <br />
   <h1 className="flex flex-col items-center text-center mt-2 text-shadow-2xs">
     <span className="block text-4xl md:text-6xl lg:text-7xl font-normal leading-snug">
       {lodge.name} <br /> Lodge
