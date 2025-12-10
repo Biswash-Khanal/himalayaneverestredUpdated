@@ -12,7 +12,7 @@ const RoomsSection = ({ lodge }: { lodge: Lodge }) => {
                 <RoomCarousal roomItem={roomitem} />
                 </div>
 			))}
-            <hr className="mb-10 border-theme border-t-2" />
+            <hr className="mb-10 border-theme border-t-2 w-[90dvw] mx-auto" />
 		</section>
 	);
 };

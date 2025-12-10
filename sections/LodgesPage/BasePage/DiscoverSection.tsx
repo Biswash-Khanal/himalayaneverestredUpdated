@@ -1,5 +1,5 @@
 import DiscoverCarousel from "@/components/DiscoverCarousel";
-import SectionDividerLine from "@/components/SectionDividerLine";
+// import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 
 import { Lodge } from "@/public/assets/definitions";
@@ -24,7 +24,7 @@ const DiscoverSection = ({ lodge }: { lodge: Lodge }) => {
 				<DiscoverCarousel imageArray={lodge.discover} />
 			</div>
 
-			<SectionDividerLine />
+			{/* <SectionDividerLine /> */}
 		</section>
 	);
 };

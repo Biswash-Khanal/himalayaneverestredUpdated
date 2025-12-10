@@ -1,5 +1,5 @@
 "use client"
-import SectionDividerLine from "@/components/SectionDividerLine";
+// import SectionDividerLine from "@/components/SectionDividerLine";
 import { HomePageBackgroundImages } from "@/public/assets/media";
 import { ElfsightWidget } from "next-elfsight-widget";
 
@@ -9,7 +9,7 @@ const BlankSection = () => {
 	return (
 		<section
 			id="instagram"
-			className="w-dvw flex flex-col ">
+			className="w-dvw flex flex-col mt-20">
 
 			{/* Instagram Background + Widget Overlay */}
 			<div className="w-dvw h-svh relative">
@@ -30,7 +30,7 @@ const BlankSection = () => {
 			</div>
 
 			{/* Divider */}
-			<SectionDividerLine />
+			{/* <SectionDividerLine /> */}
 		</section>
 	);
 };

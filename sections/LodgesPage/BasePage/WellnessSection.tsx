@@ -1,4 +1,4 @@
-import SectionDividerLine from "@/components/SectionDividerLine";
+// import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 import { Lodge } from "@/public/assets/definitions";
 import AnimatedStagger from "@/utils/animations/AnimatedStagger";
@@ -28,7 +28,7 @@ const WellnessSection = ({ lodge }: { lodge: Lodge }) => {
 				))}
 			</AnimatedStagger>
 
-			<SectionDividerLine />
+			{/* <SectionDividerLine /> */}
 		</section>
 	);
 };

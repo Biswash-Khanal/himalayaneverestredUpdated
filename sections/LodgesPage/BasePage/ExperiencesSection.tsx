@@ -1,5 +1,5 @@
 import ExperiencesCorousel from "@/components/EmblaCarousel";
-import SectionDividerLine from "@/components/SectionDividerLine";
+// import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 import { Lodge } from "@/public/assets/definitions";
 
@@ -17,7 +17,8 @@ const ExperiencesSection = ({ lodge }: { lodge: Lodge }) => {
 			<div className="flex justify-center">
 				<ExperiencesCorousel imageArray={lodge.experiences} />
 			</div>
-			<SectionDividerLine />
+			{/* <SectionDividerLine /> */}
+			<hr className="border-theme border-t-2 w-[90dvw] mx-auto" />
 		</section>
 	);
 };

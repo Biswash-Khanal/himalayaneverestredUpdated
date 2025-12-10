@@ -1,5 +1,5 @@
 import HotelLogo from "@/components/HotelLogo";
-import SectionDividerLine from "@/components/SectionDividerLine";
+// import SectionDividerLine from "@/components/SectionDividerLine";
 import { Lodge } from "@/public/assets/definitions";
 import AnimatedPulse from "@/utils/animations/AnimatedPulse";
 import Image from "next/image";
@@ -130,7 +130,7 @@ const HeroSection = ({ lodge }: { lodge: Lodge }) => {
 					))}
 				</div>
 			</div>
-			<SectionDividerLine />
+			{/* <SectionDividerLine /> */}
 		</section>
 	);
 };

@@ -40,6 +40,7 @@ const AccessibilitySection = () => {
 						</motion.div>
 					))}
 				</div>
+				
 			</div>
 		</section>
 	);

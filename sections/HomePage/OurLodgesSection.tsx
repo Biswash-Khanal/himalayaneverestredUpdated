@@ -1,5 +1,5 @@
 import LodgeCard from "@/components/LodgeCard";
-import SectionDividerLine from "@/components/SectionDividerLine";
+// import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 import { LodgesData } from "@/public/assets/data";
 
@@ -9,7 +9,7 @@ const OurLodgesSection = () => {
 	return (
 		<section
 			id="our-lodges"
-			className="w-full flex flex-col mt-20 gap-10 ">
+			className="w-full flex flex-col mt-20 gap-10 scroll-mt-30">
 			<div className="max-w-7xl mx-auto flex flex-col gap-3">
 				<h2 className="">Our Lodges</h2>
 				<SectionHeaderUnderline />
@@ -23,7 +23,7 @@ const OurLodgesSection = () => {
 				))}
 			</div>
 
-			<SectionDividerLine />
+			{/* <SectionDividerLine /> */}
 		</section>
 	);
 };

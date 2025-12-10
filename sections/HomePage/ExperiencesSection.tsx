@@ -1,5 +1,5 @@
 import ExperiencesCorousel from "@/components/EmblaCarousel";
-import SectionDividerLine from "@/components/SectionDividerLine";
+// import SectionDividerLine from "@/components/SectionDividerLine";
 import SectionHeaderUnderline from "@/components/SectionHeaderUnderline";
 import { LodgesData } from "@/public/assets/data";
 
@@ -24,7 +24,7 @@ const uniqueExperiences = Array.from(
 	return (
 		<section
 			id="experiences"
-			className="w-full flex flex-col gap-10 mt-20">
+			className="w-full flex flex-col gap-10 mt-20 scroll-mt-30">
 			<div className="max-w-7xl mx-auto flex flex-col gap-3">
 				<h2 className="">Experiences</h2>
 				<SectionHeaderUnderline />
@@ -32,7 +32,7 @@ const uniqueExperiences = Array.from(
 			<div className="flex justify-center">
 				<ExperiencesCorousel imageArray={uniqueExperiences} />
 			</div>
-			<SectionDividerLine />
+			{/* <SectionDividerLine /> */}
 		</section>
 	);
 };
