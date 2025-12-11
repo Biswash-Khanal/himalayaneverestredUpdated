@@ -76,11 +76,12 @@ body {
 /* ===================== CUSTOM SCROLLBAR ==================== */
 /* ============================================================ */
 *::-webkit-scrollbar {
-	width: 0;
+	width: 5px;
 }
 
 *::-webkit-scrollbar-track {
-	background: var(--background);
+	background: lightgray;
+	
 }
 
 *::-webkit-scrollbar-thumb {
