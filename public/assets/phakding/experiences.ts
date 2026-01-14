@@ -17,4 +17,8 @@ export const PhakdingExperiences = [
 		name: "Dining with Night View",
 		image: PhakdingImages.experiences[3],
 	},
+	{
+		name: "Camp Fire",
+		image: PhakdingImages.experiences[4],
+	},
 ];

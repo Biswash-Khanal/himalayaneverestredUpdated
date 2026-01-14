@@ -17,5 +17,10 @@ export const TyangbocheExperiences = [
 		name: "Breakfast with Everest View",
 		image: TyangbocheImages.experiences[3],
 	},
+	{
+		name: "Spa-Bath Experience",
+		image: TyangbocheImages.experiences[4],
+	},
+
 
 ];
