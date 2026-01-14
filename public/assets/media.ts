@@ -152,6 +152,13 @@ export const TyangbocheRoom3Images = [
 	"/images/Lodges/TyangbocheLodge/Rooms/room3/4.webp",
 
 ];
+export const TyangbocheRoom4Images = [
+	"/images/Lodges/TyangbocheLodge/Rooms/room4/1.webp",
+	"/images/Lodges/TyangbocheLodge/Rooms/room4/2.webp",
+	"/images/Lodges/TyangbocheLodge/Rooms/room4/3.webp",
+	"/images/Lodges/TyangbocheLodge/Rooms/room4/4.webp",
+
+];
 
 export const HomePageBackgroundImages = [
 	"/images/HomePageBackgroundImage/2.webp",
