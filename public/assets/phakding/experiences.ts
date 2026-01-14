@@ -10,7 +10,7 @@ export const PhakdingExperiences = [
 		image: PhakdingImages.experiences[1],
 	},
 	{
-		name: "Mule Riding",
+		name: "Horse Riding",
 		image: PhakdingImages.experiences[2],
 	},
 	{
