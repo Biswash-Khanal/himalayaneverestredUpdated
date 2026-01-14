@@ -123,7 +123,7 @@ const HeroSection = () => {
 							THE <br /> HIMALAYAN
 						</span>
 						<span className="block text-xl md:text-2xl font-light tracking-normal">
-							Luxury Lodges On Everest
+							Luxury Lodges Of Everest
 						</span>
 					</h1>
 

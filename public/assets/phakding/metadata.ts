@@ -8,6 +8,12 @@ export const phakdingMetadata = {
 		"Luxury Lodges on Everest",
 		"Everest Lodge",
 		"Ama Dablam Lodge",
+		"Luxury Lodges",
+		"Luxury",
+		"Lodges in Everest",
+		"Luxury Lodges of Everest",
+		"Luxurious Lodges",
+		"Everest Lodges",
 	],
 	ogImage: "/og-image.jpg",
 };
