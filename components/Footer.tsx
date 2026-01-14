@@ -47,8 +47,8 @@ const Footer = () => {
 							<address className="not-italic">
 								<p className="font-medium">The Himalayan</p>
 								<span className="font-extralight text-sm">
-									by The Himalayan Chain Resort <br />{" "}
-									Tyangboche, Everest, Nepal
+									By The Himalayan Chain Resort <br />{" "}
+									Private Limited
 								</span>
 							</address>
 						</div>
